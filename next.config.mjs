@@ -22,6 +22,11 @@ const nextConfig = {
         formats: ['image/avif', 'image/webp'],
     },
     compress: true,
+    async redirects() {
+        return [
+            { source: '/:locale(en|es)/luxor-pay', destination: '/:locale/sterling-pay', permanent: true },
+        ];
+    },
     async headers() {
         return [
             // Solana Actions CORS — required for Blinks to work

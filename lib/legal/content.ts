@@ -160,7 +160,7 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                     `Private sale contributions are not refundable, even if the soft cap was not reached. Tokens are delivered gradually through vesting and are not available all at once.`,
                 ]},
                 { heading: 'Products under development', paragraphs: [
-                    `The utility of LXR depends on Luxor applications (such as Roosevelt Super Intelligence (RSI), Royalty, Sterling, Luxor Pay and the smart glasses) that are still in development. They may be delayed, change or never launch. XLS, USDX and Luxor Origin (LXRO) are not issued or available.`,
+                    `The utility of LXR depends on Luxor applications (such as Roosevelt Super Intelligence (RSI), Royalty, Sterling Pay and RSI Glasses) that are still in development. They may be delayed, change or never launch. XLS, USDX and Luxor Origin (LXRO) are not issued or available.`,
                 ]},
                 { heading: 'Token powers held by the multisig', paragraphs: [
                     `The Luxor multisig (4 of 6 signatures) holds the mint authority, the authority to change the transfer fee (public commitment: never above 2%), and the token metadata. A scheduled issuance of 50,625,000 LXR every 5 years from 2030 increases the supply. Tools such as Jupiter or RugCheck may show these powers as warnings.`,
@@ -311,7 +311,7 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                     `Los aportes a la venta privada no son reembolsables, aunque no se haya alcanzado el soft cap. Los tokens se entregan poco a poco mediante vesting y no están disponibles de una sola vez.`,
                 ]},
                 { heading: 'Productos en desarrollo', paragraphs: [
-                    `La utilidad de LXR depende de aplicaciones de Luxor (como Roosevelt Super Intelligence (RSI), Royalty, Sterling, Luxor Pay y las gafas inteligentes) que siguen en desarrollo. Pueden retrasarse, cambiar o no lanzarse nunca. XLS, USDX y Luxor Origin (LXRO) no están emitidos ni disponibles.`,
+                    `La utilidad de LXR depende de aplicaciones de Luxor (como Roosevelt Super Intelligence (RSI), Royalty, Sterling Pay y las gafas RSI) que siguen en desarrollo. Pueden retrasarse, cambiar o no lanzarse nunca. XLS, USDX y Luxor Origin (LXRO) no están emitidos ni disponibles.`,
                 ]},
                 { heading: 'Poderes del token en el multisig', paragraphs: [
                     `El multisig de Luxor (4 de 6 firmas) tiene la autoridad de emisión, la de cambiar la comisión de transferencia (compromiso público: nunca más del 2%) y la de la metadata del token. Una emisión programada de 50.625.000 LXR cada 5 años desde 2030 aumenta el supply. Herramientas como Jupiter o RugCheck pueden mostrar estos poderes como alertas.`,

@@ -36,7 +36,7 @@ export function getLuxorCopy(locale: string): Copy {
 const en = (l: 'en'): Copy => ({
     eyebrow: 'Live on Solana mainnet since December 3, 2026',
     title: 'Luxor Standard',
-    subtitle: 'LXR is the utility token of the Luxor Intelligence ecosystem: a means of payment and access for Roosevelt super intelligence, Royalty and Sterling. It is a standard Token-2022 token with no custom code, controlled by a 4-of-6 multisig.',
+    subtitle: 'LXR is the utility token of the Luxor Intelligence ecosystem: a means of payment and access for Roosevelt super intelligence, Royalty and Sterling Pay. It is a standard Token-2022 token with no custom code, controlled by a 4-of-6 multisig.',
     mintLabel: 'Official token address (mint)', copy: 'Copy', copied: 'Copied', viewSolscan: 'View on Solscan',
     status: { active: 'Active', launch: 'At launch', planned: 'Planned', development: 'In development', pending: 'Pending' },
     facts: { title: 'Token facts', rows: [
@@ -126,7 +126,7 @@ const en = (l: 'en'): Copy => ({
     utility: { title: 'What LXR is for', subtitle: 'LXR is used inside Luxor applications. Prices are set in dollars and the app calculates the LXR equivalent at payment time. Luxor pays the network gas (SOL) for its users.', items: [
         { title: 'Roosevelt super intelligence', desc: 'Pay for usage, with discounts and priority for LXR holders.', status: 'development' },
         { title: 'Royalty', desc: 'Crypto wallet and financial app of the ecosystem.', status: 'development' },
-        { title: 'Sterling', desc: 'Crypto payment gateway with multisig, token launcher and POS.', status: 'development' },
+        { title: 'Sterling Pay', desc: 'Crypto payment gateway with multisig, token launcher and POS.', status: 'development' },
         { title: 'Future Luxor apps', desc: 'New applications will accept LXR as they launch.', status: 'planned' },
     ]},
     addresses: { title: 'Official addresses', subtitle: 'Always compare the full address, not only the first and last characters.', multisig: 'Squads multisig (4 of 6)', vault0: 'Vault #0 — treasury and token authorities', feeVault: 'Vault #7 — fee collection', emissionVault: 'Vault #30 — New Generation emission', treasury: 'Private sale treasury (vault #23)', scam: 'There is no other official LXR token. Luxor will never ask you for funds, seed phrases or private keys by direct message.' },
@@ -135,7 +135,7 @@ const en = (l: 'en'): Copy => ({
 const es = (l: 'es'): Copy => ({
     eyebrow: 'En Solana mainnet desde el 3 de diciembre de 2026',
     title: 'Luxor Standard',
-    subtitle: 'LXR es el token de utilidad del ecosistema Luxor Intelligence: medio de pago y de acceso para la superinteligencia Roosevelt, Royalty y Sterling. Es un token Token-2022 estándar, sin código propio, controlado por un multisig de 4 de 6 firmas.',
+    subtitle: 'LXR es el token de utilidad del ecosistema Luxor Intelligence: medio de pago y de acceso para la superinteligencia Roosevelt, Royalty y Sterling Pay. Es un token Token-2022 estándar, sin código propio, controlado por un multisig de 4 de 6 firmas.',
     mintLabel: 'Dirección oficial del token (mint)', copy: 'Copiar', copied: 'Copiado', viewSolscan: 'Ver en Solscan',
     status: { active: 'Activo', launch: 'En el lanzamiento', planned: 'Previsto', development: 'En desarrollo', pending: 'Pendiente' },
     facts: { title: 'Datos del token', rows: [
@@ -225,7 +225,7 @@ const es = (l: 'es'): Copy => ({
     utility: { title: 'Para qué sirve LXR', subtitle: 'LXR se usa dentro de las aplicaciones de Luxor. Los precios se fijan en dólares y la app calcula el equivalente en LXR al pagar. Luxor paga el gas de la red (SOL) de sus usuarios.', items: [
         { title: 'Superinteligencia Roosevelt', desc: 'Pagar el uso, con descuentos y prioridad para quien tiene LXR.', status: 'development' },
         { title: 'Royalty', desc: 'Wallet y app financiera cripto del ecosistema.', status: 'development' },
-        { title: 'Sterling', desc: 'Pasarela de pagos cripto con multisig, lanzador de tokens y POS.', status: 'development' },
+        { title: 'Sterling Pay', desc: 'Pasarela de pagos cripto con multisig, lanzador de tokens y POS.', status: 'development' },
         { title: 'Futuras apps de Luxor', desc: 'Las nuevas aplicaciones aceptarán LXR a medida que se lancen.', status: 'planned' },
     ]},
     addresses: { title: 'Direcciones oficiales', subtitle: 'Compara siempre la dirección completa, no solo los primeros y últimos caracteres.', multisig: 'Multisig de Squads (4 de 6)', vault0: 'Vault #0: tesorería y autoridades del token', feeVault: 'Vault #7: cobro de comisiones', emissionVault: 'Vault #30: emisión Nueva Generación', treasury: 'Tesorería de la venta privada (vault #23)', scam: 'No existe otro token LXR oficial. Luxor nunca te pedirá fondos, frases semilla ni claves privadas por mensaje directo.' },

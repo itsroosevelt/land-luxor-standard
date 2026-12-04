@@ -5,14 +5,14 @@ import { getTranslations } from 'next-intl/server';
 // Static integrations for an informative landing page
 const staticIntegrations = [
     {
-        id: 'luxor-pay-pos',
-        title: { en: 'Luxor Pay POS', es: 'Luxor Pay POS' },
+        id: 'sterling-pay-pos',
+        title: { en: 'Sterling Pay POS', es: 'Sterling Pay POS' },
         description: { en: 'Point of sale system integrated with Solana Pay, in development.', es: 'Sistema de punto de venta integrado con Solana Pay, en desarrollo.' },
         imageUrl: '/images/token-dark.png'
     },
     {
         id: 'intelligent-glasses-v1',
-        title: { en: 'Intelligent Glasses', es: 'Gafas inteligentes' },
+        title: { en: 'RSI Glasses', es: 'Gafas inteligentes' },
         description: { en: 'Smart glasses connected to Roosevelt Super Intelligence (RSI), in development.', es: 'Gafas inteligentes conectadas a Roosevelt Super Intelligence (RSI), en desarrollo.' },
         imageUrl: '/images/token-dark.png'
     }

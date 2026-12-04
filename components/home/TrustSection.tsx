@@ -36,15 +36,15 @@ export function TrustSection() {
     const c = COPY[locale === 'es' ? 'es' : 'en'];
 
     return (
-        <section className="relative w-full bg-black px-4 sm:px-6 py-24 md:py-32">
+        <section className="relative w-full bg-black px-4 sm:px-6 py-24 md:py-32 border-t border-white/5">
             <div className="max-w-6xl mx-auto">
-                <p className="text-[10px] uppercase tracking-[0.3em] text-blue-400 mb-4 text-center">{c.eyebrow}</p>
-                <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-white text-center mb-14">{c.title}</h2>
+                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-blue-400 mb-4 text-center">{c.eyebrow}</p>
+                <h2 className="text-3xl md:text-5xl font-semibold tracking-tight text-white text-center mb-14 leading-[1.08]">{c.title}</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     {c.cards.map(({ icon: Icon, title, desc, href }) => (
                         <Link key={title} href={href} className="group p-6 rounded-3xl bg-white/[0.03] border border-white/10 hover:border-blue-400/40 hover:bg-white/[0.05] transition-all">
                             <Icon size={22} className="text-blue-400 mb-5" />
-                            <h3 className="text-white font-medium mb-2">{title}</h3>
+                            <h3 className="text-white font-semibold mb-2">{title}</h3>
                             <p className="text-sm text-white/55 leading-relaxed font-light">{desc}</p>
                         </Link>
                     ))}

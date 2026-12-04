@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect, useRef } from 'react';
 import { Link } from '@/i18n/routing';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import { useWallet } from '@solana/wallet-adapter-react';
 import { useWalletModal } from '@solana/wallet-adapter-react-ui';
 import {
@@ -29,6 +29,8 @@ export default function Navbar() {
     const t = useTranslations('Navbar');
     const tf = useTranslations('Footer');
     const tc = useTranslations('Common');
+    const isEs = useLocale() === 'es';
+    const L = (en: string, es: string) => (isEs ? es : en);
     const socialLinks = getSocialLinks(t('docs'));
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
     const [activeMega, setActiveMega] = useState<string | null>(null);
@@ -129,24 +131,25 @@ export default function Navbar() {
     const megaMenus: Record<string, MegaMenuItem[]> = {
         project: [
             { icon: Sparkles, title: t('team'), desc: t('mega.team_desc'), href: '/team' },
-            { icon: Route, title: t('roadmap'), desc: t('mega.eco_desc_3'), href: '/roadmap' },
-            { icon: BookOpen, title: t('docs'), desc: t('mega.eco_desc_2'), href: '/coming-soon' },
-            { icon: Building2, title: t('mega.eco_title_4'), desc: t('mega.eco_desc_4'), href: '/coming-soon' },
+            { icon: Route, title: t('roadmap'), desc: L('The path of the Luxor ecosystem', 'El camino del ecosistema Luxor'), href: '/roadmap' },
+            { icon: BookOpen, title: L('LXR technical sheet', 'Ficha técnica de LXR'), desc: L('Token facts and official addresses', 'Datos del token y direcciones oficiales'), href: '/luxor' },
             { icon: HeartHandshake, title: t('transparency'), desc: t('transparency_desc'), href: '/transparency' },
-            { icon: Lock, title: "Private Sale", desc: "Access the private sale details.", href: '/private-sale' },
+            { icon: Rocket, title: 'Airdrop', desc: L('Community airdrop on Streamflow', 'Airdrop comunitario en Streamflow'), href: '/airdrop' },
+            { icon: Lock, title: L('Private sale (closed)', 'Venta privada (cerrada)'), desc: L('Summary of the closed private sale', 'Resumen de la venta privada cerrada'), href: '/private-sale' },
             {
                 icon: Users,
                 image: 'https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/Ecosystem%2Froosevelt-logo.jpeg?alt=media&token=df9c2c0d-2063-4fa2-a7dc-35a1561f3f81',
-                title: 'Founder',
-                desc: 'Founder of Luxor Intelligence.',
+                title: L('Founder', 'Fundador'),
+                desc: L('Founder of Luxor Intelligence', 'Fundador de Luxor Intelligence'),
                 href: '/team',
             },
         ],
         ecosystem: [
-            { icon: UsersRound, title: t('mega.eco_title_1'), desc: t('mega.eco_desc_1'), href: '/coming-soon' },
-            { icon: Cpu, title: t('mega.eco_title_2'), desc: t('mega.eco_desc_2'), href: '/coming-soon' },
-            { icon: Compass, title: t('mega.eco_title_3'), desc: t('mega.eco_desc_3'), href: '/coming-soon' },
-            { icon: Github, title: t('github'), desc: t('github_desc'), href: 'https://github.com', external: true },
+            { icon: Cpu, title: 'Roosevelt Super Intelligence (RSI)', desc: L('Super intelligence for people and businesses', 'Superinteligencia para personas y empresas'), href: 'https://www.byroosevelt.com/', external: true },
+            { icon: Wallet, title: 'Royalty', desc: L('Crypto wallet and financial app', 'Wallet y app financiera cripto'), href: '/coming-soon' },
+            { icon: Store, title: 'Sterling Pay', desc: L('Crypto payments, POS and token launcher', 'Pagos cripto, POS y lanzador de tokens'), href: '/sterling-pay' },
+            { icon: Compass, title: L('RSI Glasses', 'Gafas RSI'), desc: L('Smart glasses connected to RSI', 'Gafas inteligentes conectadas a RSI'), href: '/intelligent-glasses' },
+            { icon: Sparkles, title: 'Luxor Origin (LXRO)', desc: L('Future token, in design', 'Token futuro, en diseño'), href: '/lux-origin' },
         ],
         tokenomics: [
             { icon: PieChart, title: t('mega.tok_title_1'), desc: t('mega.tok_desc_1'), href: '/luxor#distribution' },
@@ -160,14 +163,14 @@ export default function Navbar() {
             { icon: Telescope, title: t('mega.util_title_3'), desc: t('solscan_desc'), href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', external: true },
         ],
         business: [
-            { icon: Wallet, title: t('business'), desc: t('mega.eco_desc_2'), href: '/coming-soon' },
-            { icon: Handshake, title: t('mega.eco_title_1'), desc: 'Partner with Luxor.', href: '/coming-soon' },
-            { icon: Store, title: t('mega.eco_title_3'), desc: 'Merchant directory.', href: '/coming-soon' },
+            { icon: Store, title: 'Sterling Pay', desc: L('Accept crypto in your business', 'Acepta cripto en tu negocio'), href: '/sterling-pay' },
+            { icon: Handshake, title: L('Partnerships', 'Alianzas'), desc: 'partners@luxorstandard.com', href: 'mailto:partners@luxorstandard.com', external: true },
+            { icon: Briefcase, title: L('Careers', 'Empleo'), desc: L('Open positions at Luxor', 'Vacantes en Luxor'), href: '/careers' },
         ],
         security: [
             { icon: ShieldCheck, title: t('mega.tok_title_2'), desc: t('mega.tok_desc_2'), href: '/risks' },
-            { icon: Award, title: t('certificates'), desc: t('certificates_desc'), href: '/luxor#addresses' },
-            { icon: FileBadge, title: t('contract_verified'), desc: t('contract_verified_desc'), href: '/coming-soon' },
+            { icon: Award, title: L('Official addresses', 'Direcciones oficiales'), desc: L('Mint, multisig and vaults', 'Mint, multisig y vaults'), href: '/luxor#addresses' },
+            { icon: FileBadge, title: L('Risks and legal', 'Riesgos y legal'), desc: L('Terms, privacy and risk disclosure', 'Términos, privacidad y riesgos'), href: '/risks' },
         ],
         onchain: [
             { icon: Wallet, title: "Phantom", desc: t('phantom_desc'), href: 'https://phantom.app/', external: true },
@@ -181,37 +184,37 @@ export default function Navbar() {
     const ecosystemAssets = [
         {
             image: 'https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/Ecosystem%2Flxr_logo.png?alt=media&token=6c98c336-e417-4b75-8d5c-729233c5097b',
-            title: 'LUXOR UTILITY ASSET | $LXR',
+            title: 'LUXOR STANDARD | $LXR',
             href: 'https://luxorstandard.com/',
             external: true,
         },
         {
             image: 'https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/Ecosystem%2FWhatsApp%20Image%202026-07-27%20at%209.35.45%20AM.jpeg?alt=media&token=b09d84e7-061b-45e6-972b-f02d3cbb19dc',
-            title: 'EXCELSIOR REAL WORLD ASSET | $XLS',
+            title: L('EXCELSIOR | $XLS · FUTURE', 'EXCELSIOR | $XLS · FUTURO'),
             href: 'https://excelsiorstandard.com/',
             external: true,
         },
         {
             image: 'https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/Ecosystem%2FWhatsApp%20Image%202026-07-09%20at%209.44.56%20AM.jpeg?alt=media&token=531b81b9-652c-4aa0-8652-c2de6c531e6e',
-            title: 'STABLECOIN | $USDX',
+            title: L('STABLECOIN | $USDX · FUTURE', 'STABLECOIN | $USDX · FUTURO'),
             href: 'https://occidentstandard.com/',
             external: true,
         },
         {
             image: 'https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/Ecosystem%2Frai-logo.jpg?alt=media&token=a091e66f-596e-451b-bd46-b3672d352d9e',
-            title: 'ROOSEVELT SUPER INTELLIGENCE',
+            title: 'ROOSEVELT SUPER INTELLIGENCE | RSI',
             href: 'https://itsroosevelt.com/',
             external: true,
         },
         {
             image: 'https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/Ecosystem%2FWhatsApp%20Image%202026-08-23%20at%207.04.34%20AM.jpeg?alt=media&token=e577ab9e-4bde-465f-9d0c-b3f7ae93961c',
-            title: 'ROYALTY | DIGITAL FINANCIAL INSTITUTION',
+            title: L('ROYALTY | CRYPTO WALLET & FINANCIAL APP', 'ROYALTY | WALLET Y APP FINANCIERA CRIPTO'),
             href: 'https://itsroyalty.us/',
             external: true,
         },
         {
             image: 'https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/Ecosystem%2FWhatsApp%20Image%202026-07-09%20at%209.44.55%20AM%20(1).jpeg?alt=media&token=88e66557-972f-4081-8583-fd1f772d83b9',
-            title: 'STERLING | MULTISIG - TOKEN LAUNCHER - PAYMENT GATEWAY',
+            title: L('STERLING PAY | PAYMENTS · POS · TOKEN LAUNCHER', 'STERLING PAY | PAGOS · POS · LANZADOR DE TOKENS'),
             href: 'https://itssterling.com/',
             external: true,
         },

@@ -18,7 +18,10 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
     const locale = useLocale();
     const badgeText = locale === 'es' ? 'Lanzamiento oficial' : 'Official launch';
     const launchLabel = locale === 'es' ? 'Lanzamiento del token' : 'Token Launch';
-    const launchDateText = locale === 'es' ? '1 de enero de 2027 · 11:59 PM (MST)' : 'January 1, 2027 · 11:59 PM (MST)';
+    const launchDateText = locale === 'es' ? '1 de enero de 2027, 11:59 PM (MST)' : 'January 1, 2027, 11:59 PM (MST)';
+    const communityText = locale === 'es' ? 'Únete a la comunidad' : 'Join the community';
+    const units = locale === 'es' ? ['Días', 'Horas', 'Min', 'Seg'] : ['Days', 'Hours', 'Min', 'Sec'];
+    const copyTitle = locale === 'es' ? 'Copiar dirección' : 'Copy address';
 
     const bgVideoUrl = "https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/New%20Video%20Luxor.mp4?alt=media&token=a5cd5a16-be9f-43df-bd1e-e702012fa88d";
 
@@ -95,12 +98,12 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                     className="flex flex-col items-start text-left max-w-2xl lg:-mb-10"
                 >
                     {eyebrow && (
-                        <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-blue-400 mb-5 font-sans">
+                        <span className="text-xs font-semibold uppercase tracking-[0.18em] text-blue-400 mb-5 font-sans">
                             {eyebrow}
                         </span>
                     )}
 
-                    <h1 className="text-3xl md:text-4xl lg:text-5xl font-normal text-white mb-5 tracking-tight leading-[1.1] font-sans whitespace-pre-line">
+                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-white mb-6 tracking-tight leading-[1.05] font-sans whitespace-pre-line">
                         {title.split('Luxor').map((part, i, arr) => (
                             <Fragment key={i}>
                                 {part}
@@ -111,9 +114,18 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                         ))}
                     </h1>
 
-                    <p className="text-xs md:text-sm lg:text-[15px] text-white/60 mb-8 lg:mb-0 max-w-xl leading-relaxed font-sans font-light text-justify">
+                    <p className="text-sm md:text-base lg:text-lg text-white/65 max-w-xl leading-relaxed font-sans">
                         {subtitle}
                     </p>
+
+                    <div className="mt-8 flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+                        <Link href={ctaLink} className="inline-flex items-center justify-center gap-2 px-7 h-12 rounded-full bg-white text-black text-sm font-semibold hover:bg-zinc-200 transition-colors">
+                            {ctaText} <ArrowRight size={16} />
+                        </Link>
+                        <Link href="/community" className="inline-flex items-center justify-center px-7 h-12 rounded-full border border-white/25 text-white text-sm font-semibold hover:border-white/60 transition-colors">
+                            {communityText}
+                        </Link>
+                    </div>
 
                 </motion.div>
 
@@ -144,22 +156,22 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                                 <div className="flex items-center gap-1.5 sm:gap-3 lg:gap-4 group-hover:drop-shadow-[0_0_20px_rgba(96,165,250,0.4)] transition-all">
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
                                         <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg tabular-nums">{timeLeft.days}</span>
-                                        <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">Days</span>
+                                        <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">{units[0]}</span>
                                     </div>
                                     <div className="text-2xl md:text-3xl lg:text-5xl mb-4 md:mb-6 font-light text-white/30 animate-pulse">:</div>
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
                                         <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg tabular-nums">{String(timeLeft.hours).padStart(2, '0')}</span>
-                                        <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">Hours</span>
+                                        <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">{units[1]}</span>
                                     </div>
                                     <div className="text-2xl md:text-3xl lg:text-5xl mb-4 md:mb-6 font-light text-white/30 animate-pulse">:</div>
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
                                         <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg tabular-nums">{String(timeLeft.minutes).padStart(2, '0')}</span>
-                                        <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">Mins</span>
+                                        <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">{units[2]}</span>
                                     </div>
                                     <div className="text-2xl md:text-3xl lg:text-5xl mb-4 md:mb-6 font-light text-white/30 animate-pulse">:</div>
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
                                         <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg tabular-nums">{String(timeLeft.seconds).padStart(2, '0')}</span>
-                                        <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">Secs</span>
+                                        <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">{units[3]}</span>
                                     </div>
                                 </div>
                             ) : (
@@ -180,7 +192,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                                     <button
                                         onClick={handleCopyContract}
                                         type="button"
-                                        title="Copiar dirección"
+                                        title={copyTitle}
                                         className="p-0.5 text-white/50 hover:text-white transition-colors cursor-pointer"
                                     >
                                         {copied ? (
@@ -190,10 +202,10 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                                         )}
                                     </button>
                                     <a
-                                        href="https://luxorstandard.com/"
+                                        href={`https://solscan.io/token/${contractAddress}`}
                                         target="_blank"
                                         rel="noopener noreferrer"
-                                        title="Visitar Luxor Standard"
+                                        title="Solscan"
                                         className="p-0.5 text-white/50 hover:text-blue-400 transition-colors cursor-pointer"
                                     >
                                         <ExternalLink size={14} />

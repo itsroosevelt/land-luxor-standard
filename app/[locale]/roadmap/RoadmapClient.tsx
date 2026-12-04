@@ -521,7 +521,7 @@ export default function RoadmapPage() {
                                                                     />
                                                                 </div>
                                                                 <span className="text-sm md:text-base font-medium text-white/40 whitespace-nowrap">
-                                                                    Luxor Pay
+                                                                    Sterling Pay
                                                                 </span>
                                                             </div>
                                                         </div>

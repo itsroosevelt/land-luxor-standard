@@ -15,7 +15,7 @@ const staticSections = [
     '/lux-origin',
     '/airdrop',
     '/luxor',
-    '/luxor-pay',
+    '/sterling-pay',
     '/roadmap',
     '/stablecoin',
     '/team',

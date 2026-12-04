@@ -10,5 +10,6 @@ export const EMAIL = {
     partners: 'partners@luxorstandard.com', // merchants, integrations, business
 } as const;
 
-export const PHONE = '+13859779375';
+export const PHONE = '+13858653535';
+export const PHONE_DISPLAY = '+1 (385) 865-3535';
 export const ADDRESS = '470 W 200 N, Salt Lake City, UT 84103';

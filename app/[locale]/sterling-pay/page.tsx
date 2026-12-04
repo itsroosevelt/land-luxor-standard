@@ -1,5 +1,5 @@
 import { getTranslations } from 'next-intl/server';
-import LuxorPayClient from './LuxorPayClient';
+import SterlingPayClient from './SterlingPayClient';
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
     const { locale } = await params;
@@ -10,6 +10,6 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     };
 }
 
-export default function LuxorPayPage() {
-    return <LuxorPayClient />;
+export default function SterlingPayPage() {
+    return <SterlingPayClient />;
 }

@@ -19,9 +19,9 @@ export interface Job {
     es: JobDetails;
 }
 
-const ABOUT_LUXOR_EN = "Luxor Intelligence LLC is a technology company based in Salt Lake City, Utah. We build Luxor Standard (LXR), a utility token on Solana, and the products where it is used: Roosevelt Super Intelligence (RSI), Royalty (a crypto wallet and financial app), Sterling, Luxor Pay (payments on Solana) and the Luxor smart glasses. Several of these products are still in development. We care more about real experience, ownership and willingness to learn than about degrees or titles.";
+const ABOUT_LUXOR_EN = "Luxor Intelligence LLC is a technology company based in Salt Lake City, Utah. We build Luxor Standard (LXR), a utility token on Solana, and the products where it is used: Roosevelt Super Intelligence (RSI), Royalty (a crypto wallet and financial app), Sterling Pay (crypto payments, POS and token launcher on Solana) and RSI Glasses. Several of these products are still in development. We care more about real experience, ownership and willingness to learn than about degrees or titles.";
 
-const ABOUT_LUXOR_ES = "Luxor Intelligence LLC es una empresa de tecnología con sede en Salt Lake City, Utah. Construimos Luxor Standard (LXR), un token de utilidad en Solana, y los productos donde se usa: Roosevelt Super Intelligence (RSI), Royalty (una wallet y app financiera cripto), Sterling, Luxor Pay (pagos en Solana) y las gafas inteligentes de Luxor. Varios de estos productos siguen en desarrollo. Valoramos más la experiencia real, la responsabilidad y las ganas de aprender que los títulos.";
+const ABOUT_LUXOR_ES = "Luxor Intelligence LLC es una empresa de tecnología con sede en Salt Lake City, Utah. Construimos Luxor Standard (LXR), un token de utilidad en Solana, y los productos donde se usa: Roosevelt Super Intelligence (RSI), Royalty (una wallet y app financiera cripto), Sterling Pay (pagos cripto, POS y lanzador de tokens en Solana) y las gafas RSI. Varios de estos productos siguen en desarrollo. Valoramos más la experiencia real, la responsabilidad y las ganas de aprender que los títulos.";
 
 // Pay is agreed in writing before starting and is always paid in USD or USDC, at least the legal minimum
 // that applies where the person works. LXR is never offered as a salary, an investment or a reason to apply.
@@ -43,7 +43,7 @@ export const JOBS_DATA: Job[] = [
             title: "Lead Solana / Rust Developer",
             compensation: COMPENSATION_EN,
             about: ABOUT_LUXOR_EN,
-            role: "You will lead the on-chain engineering of Luxor. LXR is a standard Token-2022 token, so your work is around it: the Solana programs our products need (Luxor Pay, Royalty, future modules), integrations with Meteora, Streamflow and Squads, and the security reviews before anything reaches mainnet.\n\n" + PAY_NOTE_EN,
+            role: "You will lead the on-chain engineering of Luxor. LXR is a standard Token-2022 token, so your work is around it: the Solana programs our products need (Sterling Pay, Royalty, future modules), integrations with Meteora, Streamflow and Squads, and the security reviews before anything reaches mainnet.\n\n" + PAY_NOTE_EN,
             own: [
                 "Architect and write secure Solana programs using Rust and the Anchor framework",
                 "Integrate the products with Meteora (liquidity), Streamflow (vesting and locks) and Squads (multisig)",
@@ -64,7 +64,7 @@ export const JOBS_DATA: Job[] = [
             title: "Desarrollador Líder Solana / Rust",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
-            role: "Liderarás la ingeniería on-chain de Luxor. LXR es un token Token-2022 estándar, así que tu trabajo gira a su alrededor: los programas de Solana que necesitan nuestros productos (Luxor Pay, Royalty, módulos futuros), las integraciones con Meteora, Streamflow y Squads, y las revisiones de seguridad antes de que algo llegue a mainnet.\n\n" + PAY_NOTE_ES,
+            role: "Liderarás la ingeniería on-chain de Luxor. LXR es un token Token-2022 estándar, así que tu trabajo gira a su alrededor: los programas de Solana que necesitan nuestros productos (Sterling Pay, Royalty, módulos futuros), las integraciones con Meteora, Streamflow y Squads, y las revisiones de seguridad antes de que algo llegue a mainnet.\n\n" + PAY_NOTE_ES,
             own: [
                 "Diseñar y escribir programas seguros en Solana usando Rust y el framework Anchor",
                 "Integrar los productos con Meteora (liquidez), Streamflow (vesting y bloqueos) y Squads (multisig)",
@@ -279,7 +279,7 @@ export const JOBS_DATA: Job[] = [
             title: "Senior Full-Stack Developer (Payments)",
             compensation: COMPENSATION_EN,
             about: ABOUT_LUXOR_EN,
-            role: "You will own the payment infrastructure for Luxor Pay. Your focus will be transaction stability, split fees, webhooks, and preventing network drops (like 403 errors). You will write clean, robust code across both frontend and backend layers.\n\n" + PAY_NOTE_EN,
+            role: "You will own the payment infrastructure for Sterling Pay. Your focus will be transaction stability, split fees, webhooks, and preventing network drops (like 403 errors). You will write clean, robust code across both frontend and backend layers.\n\n" + PAY_NOTE_EN,
             own: [
                 "Implement secure payment flows using Stripe, traditional rails, and Solana Pay",
                 "Design resilient webhook systems and retry queues for transaction finalization",
@@ -298,7 +298,7 @@ export const JOBS_DATA: Job[] = [
             title: "Desarrollador Full-Stack Senior (Pagos)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
-            role: "Liderarás la infraestructura de pagos para Luxor Pay. Tu enfoque será la estabilidad de transacciones, comisiones divididas, webhooks y previniendo caídas de red (errores 403). Escribirás código limpio y robusto en frontend y backend.\n\n" + PAY_NOTE_ES,
+            role: "Liderarás la infraestructura de pagos para Sterling Pay. Tu enfoque será la estabilidad de transacciones, comisiones divididas, webhooks y previniendo caídas de red (errores 403). Escribirás código limpio y robusto en frontend y backend.\n\n" + PAY_NOTE_ES,
             own: [
                 "Implementar flujos de pago seguros usando Stripe, pasarelas tradicionales y Solana Pay",
                 "Diseñar sistemas de webhooks resilientes y colas de reintento para la finalización de transacciones",
@@ -325,7 +325,7 @@ export const JOBS_DATA: Job[] = [
             title: "Mobile / Wallet Developer",
             compensation: COMPENSATION_EN,
             about: ABOUT_LUXOR_EN,
-            role: "You will build the mobile wallet application for our Royalty Decentralized Institution. You will handle secure local key management, biometric authentication, and transaction signatures on Solana.\n\n" + PAY_NOTE_EN,
+            role: "You will build the mobile wallet application for our Royalty. You will handle secure local key management, biometric authentication, and transaction signatures on Solana.\n\n" + PAY_NOTE_EN,
             own: [
                 "Build fluid mobile interfaces for non-custodial wallet administration",
                 "Implement local cryptographic key generation, secure storage, and transaction signing",
@@ -344,7 +344,7 @@ export const JOBS_DATA: Job[] = [
             title: "Desarrollador Móvil / Wallet",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
-            role: "Construirás la aplicación móvil de la wallet para Royalty Decentralized Institution. Manejarás la administración segura de claves locales, autenticación biométrica y firmas de transacciones en Solana.\n\n" + PAY_NOTE_ES,
+            role: "Construirás la aplicación móvil de la wallet para Royalty. Manejarás la administración segura de claves locales, autenticación biométrica y firmas de transacciones en Solana.\n\n" + PAY_NOTE_ES,
             own: [
                 "Construir interfaces móviles fluidas para la administración de wallets non-custodial",
                 "Implementar generación de claves criptográficas locales, almacenamiento seguro y firmas",
@@ -693,10 +693,10 @@ export const JOBS_DATA: Job[] = [
             title: "Chief Financial Officer (CFO) / Web3 Finance Director",
             compensation: COMPENSATION_EN,
             about: ABOUT_LUXOR_EN,
-            role: "You will act as our financial strategist, managing our global budget, revenue projections for Luxor Pay, stablecoin arbitrage models, risk management, and the macroeconomics of our tokens.\n\n" + PAY_NOTE_EN,
+            role: "You will act as our financial strategist, managing our global budget, revenue projections for Sterling Pay, stablecoin arbitrage models, risk management, and the macroeconomics of our tokens.\n\n" + PAY_NOTE_EN,
             own: [
                 "Prepare the reserve and treasury model for the future USDX module, together with legal",
-                "Model cash flows and budgets for Luxor Pay and the other products",
+                "Model cash flows and budgets for Sterling Pay and the other products",
                 "Ensure robust hedging and risk management strategies against digital asset volatility"
             ],
             requirements: [
@@ -710,10 +710,10 @@ export const JOBS_DATA: Job[] = [
             title: "Director Financiero (CFO)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
-            role: "Actuarás como nuestro estratega financiero, gestionando el presupuesto global, las proyecciones de ingresos de Luxor Pay, los modelos de arbitraje de stablecoins, la gestión de riesgos y la macroeconomía de nuestros tokens.\n\n" + PAY_NOTE_ES,
+            role: "Actuarás como nuestro estratega financiero, gestionando el presupuesto global, las proyecciones de ingresos de Sterling Pay, los modelos de arbitraje de stablecoins, la gestión de riesgos y la macroeconomía de nuestros tokens.\n\n" + PAY_NOTE_ES,
             own: [
                 "Preparar el modelo de reservas y tesorería del futuro módulo USDX, junto con legal",
-                "Modelar flujos de caja y presupuestos de Luxor Pay y los demás productos",
+                "Modelar flujos de caja y presupuestos de Sterling Pay y los demás productos",
                 "Garantizar estrategias robustas de cobertura y gestión de riesgos contra la volatilidad de criptoactivos"
             ],
             requirements: [
@@ -990,7 +990,7 @@ export const JOBS_DATA: Job[] = [
             role: "You will serve as our principal legal strategist. You will design the legal frameworks for our 3 tokens, structure stablecoin reserve operations, and manage compliance across global regulatory environments.\n\n" + PAY_NOTE_EN,
             own: [
                 "Define the regulatory strategy for LXR and for the future XLS, USDX and LXRO modules",
-                "Structure the terms and licenses of Luxor Pay, Royalty and the other products",
+                "Structure the terms and licenses of Sterling Pay, Royalty and the other products",
                 "Represent the company in regulatory inquiries and establish legal defense standards"
             ],
             requirements: [
@@ -1007,7 +1007,7 @@ export const JOBS_DATA: Job[] = [
             role: "Servirás como nuestro principal estratega legal. Diseñarás los marcos legales para nuestros 3 tokens, estructurarás las operaciones de reserva de stablecoins y gestionarás el cumplimiento normativo internacional.\n\n" + PAY_NOTE_ES,
             own: [
                 "Definir la estrategia regulatoria de LXR y de los futuros módulos XLS, USDX y LXRO",
-                "Estructurar los términos y licencias de Luxor Pay, Royalty y los demás productos",
+                "Estructurar los términos y licencias de Sterling Pay, Royalty y los demás productos",
                 "Representar a la empresa en consultas regulatorias y establecer estándares de cumplimiento legal"
             ],
             requirements: [
@@ -1046,7 +1046,7 @@ export const JOBS_DATA: Job[] = [
             title: "Responsable de Cumplimiento (KYC/AML)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
-            role: "Diseñarás e implementarás los procesos de verificación de identidad (KYC) y prevención de lavado de dinero (AML) para los usuarios de Royalty y de la pasarela de pagos Luxor Pay.\n\n" + PAY_NOTE_ES,
+            role: "Diseñarás e implementarás los procesos de verificación de identidad (KYC) y prevención de lavado de dinero (AML) para los usuarios de Royalty y de la pasarela de pagos Sterling Pay.\n\n" + PAY_NOTE_ES,
             own: [
                 "Establecer y auditar los procedimientos de verificación e incorporación (onboarding) de KYC",
                 "Monitorear patrones de transacciones y garantizar el cumplimiento de las directivas AML",
@@ -1113,9 +1113,9 @@ export const JOBS_DATA: Job[] = [
             title: "Head of Business Development (BD)",
             compensation: COMPENSATION_EN,
             about: ABOUT_LUXOR_EN,
-            role: "You will acquire corporate and institutional clients, looking for merchants to integrate Luxor Pay, companies that want to integrate Roosevelt Super Intelligence (RSI), and technology partners for the ecosystem.\n\n" + PAY_NOTE_EN,
+            role: "You will acquire corporate and institutional clients, looking for merchants to integrate Sterling Pay, companies that want to integrate Roosevelt Super Intelligence (RSI), and technology partners for the ecosystem.\n\n" + PAY_NOTE_EN,
             own: [
-                "Lead outbound outreach and close partnerships with corporate merchants for Luxor Pay",
+                "Lead outbound outreach and close partnerships with corporate merchants for Sterling Pay",
                 "Establish commercial relationships with technology partners for RSI integrations",
                 "Find partners and merchants that want to accept LXR as a payment method"
             ],
@@ -1130,9 +1130,9 @@ export const JOBS_DATA: Job[] = [
             title: "Director de Desarrollo de Negocio",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
-            role: "Adquirirás clientes corporativos e institucionales, buscando comercios que quieran integrar Luxor Pay, empresas que quieran integrar Roosevelt Super Intelligence (RSI) y socios tecnológicos para el ecosistema.\n\n" + PAY_NOTE_ES,
+            role: "Adquirirás clientes corporativos e institucionales, buscando comercios que quieran integrar Sterling Pay, empresas que quieran integrar Roosevelt Super Intelligence (RSI) y socios tecnológicos para el ecosistema.\n\n" + PAY_NOTE_ES,
             own: [
-                "Liderar la prospección saliente y cerrar alianzas con comercios corporativos para Luxor Pay",
+                "Liderar la prospección saliente y cerrar alianzas con comercios corporativos para Sterling Pay",
                 "Establecer relaciones comerciales con socios tecnológicos para integraciones de RSI",
                 "Encontrar socios y comercios que quieran aceptar LXR como medio de pago"
             ],

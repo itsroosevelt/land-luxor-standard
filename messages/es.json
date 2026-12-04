@@ -1,83 +1,10 @@
 {
     "HomePage": {
-        "title": "Luxor es Igual a Inteligencia,\nFinanzas y Seguridad Web3",
-        "subtitle": "Luxor Standard ($LXR) es el utility token nativo del ecosistema Luxor Intelligence. Diseñado para maximizar la accesibilidad en la economía descentralizada, $LXR actúa como el vehículo preferente de pagos y tarifas, otorgando descuentos significativos y acceso exclusivo a los pilares de la plataforma: la suite analítica Roosevelt Super Intelligence, los servicios financieros de Royalty y la infraestructura multifirma y de pagos de Sterling, con un portafolio creciente de nuevas aplicaciones en camino.",
-        "cta_main": "Tokenomics",
-        "cta_secondary": "Leer el Whitepaper",
-        "eyebrow": "ECOSISTEMA EN SOLANA",
-        "slogan": "Luxor · Un Token · Un Ecosistema · Un futuro para todos",
-        "innovation": {
-            "title": "¿Qué es exactamente Luxor?",
-            "p1": "Luxor (LXR) es un utility token que funciona como la llave de acceso al Ecosistema Luxor.",
-            "p2": "El ecosistema reúne aplicaciones, servicios y herramientas diseñadas para ayudar a personas, emprendedores, negocios y empresas a acceder a una nueva economía digital con productos y servicios más eficientes y accesibles.",
-            "p3": "LXR conecta al usuario con las diferentes soluciones del ecosistema: la superinteligencia Roosevelt, Royalty (nuestra wallet y app financiera cripto), Sterling (pagos cripto con multisig, lanzador de tokens y POS), servicios para empresas y futuras aplicaciones."
-        },
-        "philosophy": {
-            "title": "¿Para qué sirve Luxor?",
-            "subtitle": "LXR permite acceder y utilizar las diferentes aplicaciones y servicios del Ecosistema Luxor.",
-            "intro": "Con Luxor podrás:",
-            "items": [
-                {
-                    "title": "",
-                    "desc": "Acceder a productos y servicios del ecosistema a precios más eficientes."
-                },
-                {
-                    "title": "",
-                    "desc": "Usar Royalty, nuestra wallet y app financiera cripto (en desarrollo)."
-                },
-                {
-                    "title": "",
-                    "desc": "Pagar con LXR dentro de las aplicaciones de Luxor, con precios en dólares y el gas pagado por Luxor."
-                },
-                {
-                    "title": "",
-                    "desc": "Usar la superinteligencia Roosevelt para uso personal y empresarial (en desarrollo)."
-                },
-                {
-                    "title": "",
-                    "desc": "Crear, administrar y escalar proyectos y negocios mediante nuestras herramientas digitales."
-                },
-                {
-                    "title": "",
-                    "desc": "Usar Sterling, nuestra pasarela de pagos cripto, POS y lanzador de tokens (en desarrollo)."
-                },
-                {
-                    "title": "",
-                    "desc": "Obtener descuentos, prioridad y acceso exclusivo por tener LXR."
-                },
-                {
-                    "title": "",
-                    "desc": "Usar LXR como el activo de utilidad que conecta las diferentes aplicaciones y servicios de Luxor."
-                }
-            ],
-            "outro": "En pocas palabras: LXR es el token que te da acceso al ecosistema y a sus diferentes utilities."
-        },
-        "architecture": {
-            "title": "¿Cómo adquirir Luxor?",
-            "subtitle": "Luxor puede adquirirse desde cualquier wallet que soporte luxor o que compatible con la red Solana o cualquier blockain donde el token este desplegado.",
-            "intro": "Para obtener LXR:",
-            "items": [
-                {
-                    "title": "1. Crea o utiliza una wallet compatible con Solana.",
-                    "desc": "Puedes utilizar una wallet que permita almacenar y operar con tokens SPL."
-                },
-                {
-                    "title": "2. Adquiere LXR.",
-                    "desc": "Cuando abra el pool LXR/USDC en Meteora (previsto para el lanzamiento oficial, 1–5 de enero de 2027), podrás cambiar USDC (o cualquier otro token, a través de Jupiter) por LXR desde wallets como Phantom o Royalty. Verifica siempre la dirección oficial: LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM."
-                },
-                {
-                    "title": "3. Conecta tu wallet al Ecosistema Luxor.",
-                    "desc": "Una vez que tengas LXR, podrás utilizarlo para acceder a las aplicaciones, productos y servicios disponibles dentro del ecosistema."
-                }
-            ],
-            "outro": "LXR: un token, un ecosistema, una nueva economía digital."
-        },
-        "cta": {
-            "title": "LXR se lanza en enero de 2027",
-            "desc": "El token ya está en Solana mainnet. El pool LXR/USDC está previsto en Meteora para el lanzamiento oficial. Mientras tanto, revisa la dirección oficial, la seguridad del lanzamiento y los datos on-chain en vivo.",
-            "btn_join": "Ver el token LXR",
-            "btn_buy": "Transparencia en vivo"
-        }
+        "title": "El token de utilidad del ecosistema Luxor",
+        "subtitle": "Paga y accede a Roosevelt Super Intelligence, Royalty, Sterling Pay y las gafas RSI con un solo token. Token-2022 estándar, controlado por un multisig de 4 de 6 y verificable on-chain.",
+        "cta_main": "Ver el token LXR",
+        "cta_secondary": "Únete a la comunidad",
+        "eyebrow": "Luxor Standard ($LXR) en Solana"
     },
     "IntegrationsPage": {
         "eyebrow": "Expansión del Ecosistema",
@@ -251,7 +178,7 @@
         "col_onchain_title": "Enlaces On-Chain",
         "col_onchain_desc": "Monitorea Luxor en tiempo real.",
         "link_holders": "Holders (Orb)",
-        "link_integra": "Integra Luxor Pay",
+        "link_integra": "Sterling Pay",
         "link_verified": "Contrato Verificado",
         "link_jupiter": "Jupiter (Swap)",
         "link_certificates": "Certificados",
@@ -260,17 +187,17 @@
         "newsletter_desc": "Los anuncios se publican solo en los canales oficiales que figuran en la metadata del token LXR.",
         "newsletter_placeholder": "Tu correo electrónico",
         "newsletter_cta": "Todos los canales",
-        "link_autonomous": "Roosevelt SI",
-        "link_glasses": "Gafas Inteligentes",
+        "link_autonomous": "Roosevelt Super Intelligence (RSI)",
+        "link_glasses": "Gafas RSI",
         "col_assets_title": "Activos",
         "col_ecosystem_subtitle": "Ecosistema",
         "asset_lxr": "$LXR | Luxor Standard · token de utilidad",
         "asset_xls": "$XLS | Excelsior · futuro",
         "asset_usdx": "$USDX | Stablecoin · futuro",
-        "eco_luxor_pay": "Luxor Pay",
-        "eco_royalty": "Institución Descentralizada de Regalías",
-        "eco_glasses": "Gafas Inteligentes",
-        "eco_rai": "Roosevelt Super Intelligence (SI)",
+        "eco_luxor_pay": "Sterling Pay",
+        "eco_royalty": "Royalty",
+        "eco_glasses": "Gafas RSI",
+        "eco_rai": "Roosevelt Super Intelligence (RSI)",
         "asset_lxro": "$LXRO | Luxor Origin · en diseño"
     },
     "PrivateSale": {
@@ -307,7 +234,7 @@
                 },
                 {
                     "title": "Ecosistema de Productos",
-                    "desc": "Estamos construyendo la capa física y digital de nuestra red. Actualmente desarrollamos la superinteligencia Roosevelt (SI), accesible a través de byroosevelt.com. En paralelo, construimos Luxor Pay (nuestra pasarela de pagos inteligente) y las Smart Glasses avanzadas. Estos productos se conectan de forma nativa con Roosevelt para unificar la experiencia del ecosistema."
+                    "desc": "Estamos construyendo la capa física y digital de nuestra red. Actualmente desarrollamos la superinteligencia Roosevelt (SI), accesible a través de byroosevelt.com. En paralelo, construimos Sterling Pay (nuestra pasarela de pagos cripto) y las gafas RSI avanzadas. Estos productos se conectan de forma nativa con Roosevelt para unificar la experiencia del ecosistema."
                 }
             ]
         },
@@ -487,7 +414,7 @@
                 },
                 {
                     "q": "¿Cómo se conectan la superinteligencia y el hardware con el token?",
-                    "a": "LXR es el medio de pago dentro de las aplicaciones de Luxor: con LXR pagas los servicios de la superinteligencia Roosevelt, Royalty y Sterling. El gas de la red (SOL) lo paga Luxor por sus usuarios, así que solo necesitas LXR."
+                    "a": "LXR es el medio de pago dentro de las aplicaciones de Luxor: con LXR pagas los servicios de la superinteligencia Roosevelt, Royalty y Sterling Pay. El gas de la red (SOL) lo paga Luxor por sus usuarios, así que solo necesitas LXR."
                 },
                 {
                     "q": "¿Cuándo terminó la venta privada?",
@@ -608,14 +535,14 @@
     },
     "Metadata": {
         "title": "Luxor Standard | $LXR",
-        "description": "Conectando usuarios, negocios del mundo real y tecnología web3. Descubre el ecosistema de Luxor Intelligence en Solana: Luxor Pay POS, Royalty Wallet, Intelligent Glasses, Token $LXR, Stablecoin $USDX, Roosevelt SI y Excelsior RWA ($XLS).",
+        "description": "Conectando usuarios, negocios del mundo real y tecnología web3. Descubre el ecosistema de Luxor Intelligence en Solana: Sterling Pay POS, Royalty, gafas RSI, Token $LXR, Stablecoin $USDX, Roosevelt Super Intelligence (RSI) y Excelsior RWA ($XLS).",
         "luxorPay": {
-            "title": "Luxor Pay - Pagos Descentralizados | Luxor Standard",
-            "description": "Revolucionando los pagos globales con Luxor Pay. Soluciones de pago POS seguras, instantáneas y descentralizadas integradas en la red Solana."
+            "title": "Sterling Pay - Pagos cripto | Luxor Standard",
+            "description": "Sterling Pay: pasarela de pagos cripto, POS y lanzador de tokens en Solana, con seguridad multisig. En desarrollozadas integradas en la red Solana."
         },
         "intelligentGlasses": {
-            "title": "Luxor Intelligent Glasses - Gafas Inteligentes con Superinteligencia | Luxor Standard",
-            "description": "Explora la próxima generación de hardware portátil con superinteligencia. Gafas Inteligentes conectadas a Roosevelt SI en Solana."
+            "title": "Gafas RSI - Superinteligencia que se lleva puesta | Luxor Standard",
+            "description": "Explora la próxima generación de hardware portátil con superinteligencia. Las gafas RSI se conectan a Roosevelt Super Intelligence (RSI)."
         },
         "stablecoin": {
             "title": "Stablecoin USDX (no activa) | Luxor Standard",
@@ -683,9 +610,9 @@
             "launch": "Seguridad del lanzamiento (Meteora)",
             "vesting": "Vesting (Streamflow)",
             "addresses": "Direcciones oficiales",
-            "pay_roosevelt": "Pagar Roosevelt SI",
+            "pay_roosevelt": "Pagar Roosevelt Super Intelligence (RSI)",
             "pay_royalty": "Wallet Royalty",
-            "pay_sterling": "Pagos con Sterling",
+            "pay_sterling": "Pagos con Sterling Pay",
             "holder_benefits": "Descuentos y prioridad para holders"
         },
         "f": {
