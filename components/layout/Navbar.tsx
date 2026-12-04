@@ -484,7 +484,7 @@ export default function Navbar() {
                                     <div className="flex items-center justify-between">
                                         <div className="flex items-center gap-2">
                                             <div className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-                                            <span className="text-[10px] text-white/40 font-bold uppercase tracking-[0.2em]">{t('mobile_stats.live_stats')}</span>
+                                            <span className="text-[10px] text-white/40 font-semibold uppercase tracking-[0.2em]">{t('mobile_stats.live_stats')}</span>
                                         </div>
                                     </div>
 
@@ -540,7 +540,7 @@ export default function Navbar() {
                                             initial={{ opacity: 0, scale: 0.95 }}
                                             animate={{ opacity: 1, scale: 1 }}
                                             transition={{ delay: 0.2 }}
-                                            className="w-full bg-blue-600 text-white rounded-full h-16 flex items-center justify-center font-bold text-lg active:scale-95 transition-all shadow-2xl shadow-blue-600/20"
+                                            className="w-full bg-blue-600 text-white rounded-full h-16 flex items-center justify-center font-semibold text-lg active:scale-95 transition-all shadow-2xl shadow-blue-600/20"
                                         >
                                             {t('token_cta')}
                                         </motion.button>
@@ -551,7 +551,7 @@ export default function Navbar() {
                                         animate={{ opacity: 1, scale: 1 }}
                                         transition={{ delay: 0.3 }}
                                         onClick={handleConnectPhantom}
-                                        className="w-full bg-[#AB9FF2] border border-transparent text-white rounded-full h-16 flex items-center justify-center gap-2 font-bold text-lg active:scale-95 transition-all shadow-2xl shadow-[#AB9FF2]/30"
+                                        className="w-full bg-[#AB9FF2] border border-transparent text-white rounded-full h-16 flex items-center justify-center gap-2 font-semibold text-lg active:scale-95 transition-all shadow-2xl shadow-[#AB9FF2]/30"
                                     >
                                         <Wallet size={20} />
                                         {connected ? (publicKey ? `${publicKey.toBase58().slice(0, 4)}...${publicKey.toBase58().slice(-4)}` : 'CONNECTED') : 'CONNECT PHANTOM'}
@@ -563,7 +563,7 @@ export default function Navbar() {
                                 <div className="flex flex-col gap-6 pt-4 border-t border-white/5">
                                     <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-6">
                                         <div className="flex-1 min-w-0">
-                                            <span className="text-[9px] text-white/20 uppercase font-bold tracking-widest block mb-4">
+                                            <span className="text-[9px] text-white/20 uppercase font-semibold tracking-widest block mb-4">
                                                 {tf('followUs')}
                                             </span>
                                             <div className="flex flex-wrap gap-3">

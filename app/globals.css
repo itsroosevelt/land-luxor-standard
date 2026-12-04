@@ -246,3 +246,5 @@ div.wallet-pill-container button.wallet-adapter-button:not([disabled]):hover {
     display: none;
   }
 }
+/* Premium weight: never heavier than semibold */
+b, strong { font-weight: 600; }

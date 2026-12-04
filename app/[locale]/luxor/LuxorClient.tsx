@@ -125,7 +125,7 @@ export default function LuxorPage() {
                     </motion.p>
 
                     <div className="mt-10 p-5 rounded-3xl bg-white border border-[#F0F0F0] shadow-sm">
-                        <div className="text-[10px] uppercase font-bold text-[#AAAAAA] tracking-widest mb-2">{c.mintLabel}</div>
+                        <div className="text-[10px] uppercase font-semibold text-[#AAAAAA] tracking-widest mb-2">{c.mintLabel}</div>
                         <div className="flex flex-col sm:flex-row sm:items-center gap-3">
                             <span className="font-mono text-sm md:text-base text-[#111111] break-all flex-1 select-all">{LXR.mint}</span>
                             <div className="flex gap-2">
@@ -211,7 +211,7 @@ export default function LuxorPage() {
                                     </li>
                                 ))}
                             </ul>
-                            <h3 className="mt-8 mb-4 text-[10px] uppercase font-bold text-[#AAAAAA] tracking-widest">{c.fee.splitTitle}</h3>
+                            <h3 className="mt-8 mb-4 text-[10px] uppercase font-semibold text-[#AAAAAA] tracking-widest">{c.fee.splitTitle}</h3>
                             <ul className="space-y-3">
                                 {FEE_SPLIT.map((share) => (
                                     <li key={share.id} className="flex items-center gap-4 p-4 rounded-2xl bg-[#FAFAFA]">
@@ -228,7 +228,7 @@ export default function LuxorPage() {
                         </Card>
                         <Card id="emission" icon={<Clock size={24} />} title={c.emission.title} subtitle={c.emission.subtitle}>
                             <div className="mb-6 p-5 rounded-2xl bg-[#FAFAFA]">
-                                <div className="text-[10px] uppercase font-bold text-[#AAAAAA] tracking-widest mb-1">{c.emission.nextLabel}</div>
+                                <div className="text-[10px] uppercase font-semibold text-[#AAAAAA] tracking-widest mb-1">{c.emission.nextLabel}</div>
                                 <div className="text-xl font-semibold text-[#111111]">{nextEmissionText} (Salt Lake City, MST)</div>
                                 <div className="text-sm text-[#888888]">+{EMISSION.amount.toLocaleString(numberLocale)} LXR</div>
                             </div>

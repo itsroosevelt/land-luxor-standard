@@ -29,7 +29,7 @@ export default async function IntegrationsPage({ params }: { params: Promise<{ l
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(165,189,224,0.1)_0%,transparent_70%)] pointer-events-none" />
 
             <div className="max-w-7xl w-full relative z-10 text-center mb-20">
-                <span className="inline-block px-4 py-1.5 rounded-full bg-[#a5bde0]/10 border border-[#a5bde0]/20 text-[#a5bde0] font-bold uppercase tracking-[0.3em] text-[10px] mb-8">
+                <span className="inline-block px-4 py-1.5 rounded-full bg-[#a5bde0]/10 border border-[#a5bde0]/20 text-[#a5bde0] font-semibold uppercase tracking-[0.3em] text-[10px] mb-8">
                     {t('eyebrow')}
                 </span>
                 
@@ -69,7 +69,7 @@ export default async function IntegrationsPage({ params }: { params: Promise<{ l
                                 <p className="text-white/40 text-sm font-light leading-relaxed mb-8 flex-grow">
                                     {item.description[L]}
                                 </p>
-                                <div className="flex items-center text-[#a5bde0] font-bold text-[10px] tracking-[0.3em] uppercase mt-auto">
+                                <div className="flex items-center text-[#a5bde0] font-semibold text-[10px] tracking-[0.3em] uppercase mt-auto">
                                     <span>{L === 'es' ? 'Ver integración' : 'Explore integration'}</span>
                                     <svg className="ml-2 w-4 h-4 transform group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
@@ -82,7 +82,7 @@ export default async function IntegrationsPage({ params }: { params: Promise<{ l
             </div>
             
             <div className="mt-20 relative z-10">
-                <a href="/" className="px-10 py-3.5 bg-white/5 border border-white/10 rounded-full text-white/50 hover:text-white hover:bg-white/10 transition-all font-bold text-[10px] tracking-[0.4em] uppercase">
+                <a href="/" className="px-10 py-3.5 bg-white/5 border border-white/10 rounded-full text-white/50 hover:text-white hover:bg-white/10 transition-all font-semibold text-[10px] tracking-[0.4em] uppercase">
                     {t('cta')}
                 </a>
             </div>

@@ -19,7 +19,7 @@ export default function IntelligentGlassesClient() {
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 1.5, ease: [0.19, 1, 0.22, 1] }}
                 >
-                    <span className="text-purple-500 font-bold uppercase tracking-[0.3em] text-[10px] mb-8 block">{es ? 'Hardware en desarrollo' : 'Hardware in development'}</span>
+                    <span className="text-purple-500 font-semibold uppercase tracking-[0.3em] text-[10px] mb-8 block">{es ? 'Hardware en desarrollo' : 'Hardware in development'}</span>
                     <h1 className="text-white text-5xl md:text-7xl lg:text-8xl font-medium tracking-tighter leading-[1.05]">
                         {t('link_glasses')} <br/> 
                         <span className="text-white/20">{es ? 'Próximamente.' : 'Coming soon.'}</span>

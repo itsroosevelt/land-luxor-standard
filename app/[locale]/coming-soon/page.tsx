@@ -38,7 +38,7 @@ export default function ComingSoonPage() {
                     className="mt-16 inline-flex items-center gap-4 px-6 py-2 border border-white/10 rounded-full"
                 >
                     <div className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
-                    <p className="text-white text-[10px] uppercase font-bold tracking-[0.4em] pt-0.5">
+                    <p className="text-white text-[10px] uppercase font-semibold tracking-[0.4em] pt-0.5">
                         {c('dev_tag')}
                     </p>
                 </motion.div>
@@ -53,7 +53,7 @@ export default function ComingSoonPage() {
                         href="/"
                         className="inline-flex items-center gap-2 group px-6 py-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-full text-white/70 hover:text-white transition-all duration-300"
                     >
-                        <span className="text-xs uppercase tracking-widest font-bold">{es ? 'Volver al inicio' : 'Back to home'}</span>
+                        <span className="text-xs uppercase tracking-widest font-semibold">{es ? 'Volver al inicio' : 'Back to home'}</span>
                     </Link>
                 </motion.div>
             </div>

@@ -34,7 +34,7 @@ function MemberVisual({ member }: { member: TeamMemberItem }) {
             className="absolute inset-0 flex items-center justify-center"
             style={{ background: `linear-gradient(135deg, ${from} 0%, ${to} 55%, #1a1a1a 100%)` }}
         >
-            <span className="text-[72px] sm:text-[100px] font-bold text-white/10 select-none">
+            <span className="text-[72px] sm:text-[100px] font-semibold text-white/10 select-none">
                 {member.initials}
             </span>
         </div>

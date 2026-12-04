@@ -64,7 +64,7 @@ export default function CareersPage() {
                             <ArrowLeft size={18} className="group-hover:-translate-x-1 transition-transform" />
                             {activeLocale === 'es' ? 'Volver a posiciones' : 'Back to positions'}
                         </button>
-                        <span className="text-xl font-bold tracking-tight bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent font-[var(--font-outfit)] select-none">
+                        <span className="text-xl font-semibold tracking-tight bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent font-[var(--font-outfit)] select-none">
                             LUXOR
                         </span>
                     </div>
@@ -72,48 +72,48 @@ export default function CareersPage() {
                     <div className="w-full max-w-5xl grid grid-cols-1 lg:grid-cols-3 gap-12 font-sans">
                         {/* Sidebar: Details Grid */}
                         <div className="lg:col-span-1 flex flex-col gap-6 border-b lg:border-b-0 lg:border-r border-gray-100 pb-8 lg:pb-0 lg:pr-8">
-                            <h1 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight leading-tight font-[var(--font-outfit)]">
+                            <h1 className="text-3xl md:text-4xl font-semibold text-gray-900 tracking-tight leading-tight font-[var(--font-outfit)]">
                                 {details.title}
                             </h1>
 
                             <div className="flex flex-col gap-6 mt-4">
                                 <div className="space-y-1">
-                                    <span className="text-xs uppercase font-bold text-gray-400 tracking-wider">
+                                    <span className="text-xs uppercase font-semibold text-gray-400 tracking-wider">
                                         {t('location')}
                                     </span>
                                     <p className="text-sm font-semibold text-gray-800">{locationLabel}</p>
                                 </div>
 
                                 <div className="space-y-1">
-                                    <span className="text-xs uppercase font-bold text-gray-400 tracking-wider">
+                                    <span className="text-xs uppercase font-semibold text-gray-400 tracking-wider">
                                         {t('employee_time')}
                                     </span>
                                     <p className="text-sm font-semibold text-gray-800">{employeeTimeLabel}</p>
                                 </div>
 
                                 <div className="space-y-1">
-                                    <span className="text-xs uppercase font-bold text-gray-400 tracking-wider">
+                                    <span className="text-xs uppercase font-semibold text-gray-400 tracking-wider">
                                         {t('location_type') || 'Location Type'}
                                     </span>
                                     <p className="text-sm font-semibold text-gray-800">{locationTypeLabel}</p>
                                 </div>
 
                                 <div className="space-y-1">
-                                    <span className="text-xs uppercase font-bold text-gray-400 tracking-wider">
+                                    <span className="text-xs uppercase font-semibold text-gray-400 tracking-wider">
                                         {t('department')}
                                     </span>
                                     <p className="text-sm font-semibold text-gray-800">{deptLabel}</p>
                                 </div>
 
                                 <div className="space-y-1">
-                                    <span className="text-xs uppercase font-bold text-gray-400 tracking-wider">
+                                    <span className="text-xs uppercase font-semibold text-gray-400 tracking-wider">
                                         {t('language') || 'Language'}
                                     </span>
                                     <p className="text-sm font-semibold text-gray-800">{languageLabel}</p>
                                 </div>
 
                                 <div className="space-y-1">
-                                    <span className="text-xs uppercase font-bold text-gray-400 tracking-wider">
+                                    <span className="text-xs uppercase font-semibold text-gray-400 tracking-wider">
                                         {activeLocale === 'es' ? 'Compensación' : 'Compensation'}
                                     </span>
                                     <p className="text-sm font-semibold text-blue-600">{details.compensation}</p>
@@ -125,7 +125,7 @@ export default function CareersPage() {
                         <div className="lg:col-span-2 space-y-8">
                             {/* Tab Indicator mockup */}
                             <div className="flex border-b border-gray-100 pb-3 gap-8 text-sm">
-                                <span className="font-bold border-b-2 border-blue-600 pb-3 text-blue-600 cursor-default">
+                                <span className="font-semibold border-b-2 border-blue-600 pb-3 text-blue-600 cursor-default">
                                     {activeLocale === 'es' ? 'Descripción' : 'Overview'}
                                 </span>
                                 <a
@@ -140,7 +140,7 @@ export default function CareersPage() {
 
                             {/* About Section */}
                             <div className="space-y-3">
-                                <h3 className="text-lg font-bold text-gray-800 font-[var(--font-outfit)]">
+                                <h3 className="text-lg font-semibold text-gray-800 font-[var(--font-outfit)]">
                                     {activeLocale === 'es' ? 'Sobre Luxor' : 'About Luxor'}
                                 </h3>
                                 <p className="text-sm text-gray-600 leading-relaxed">{details.about}</p>
@@ -148,7 +148,7 @@ export default function CareersPage() {
 
                             {/* Role Section */}
                             <div className="space-y-3">
-                                <h3 className="text-lg font-bold text-gray-800 font-[var(--font-outfit)]">
+                                <h3 className="text-lg font-semibold text-gray-800 font-[var(--font-outfit)]">
                                     {activeLocale === 'es' ? 'El Rol' : 'The Role'}
                                 </h3>
                                 <p className="text-sm text-gray-600 leading-relaxed whitespace-pre-line">{details.role}</p>
@@ -156,7 +156,7 @@ export default function CareersPage() {
 
                             {/* What You'll Own Section */}
                             <div className="space-y-3">
-                                <h3 className="text-lg font-bold text-gray-800 font-[var(--font-outfit)]">
+                                <h3 className="text-lg font-semibold text-gray-800 font-[var(--font-outfit)]">
                                     {activeLocale === 'es' ? 'Responsabilidades' : "What You'll Own"}
                                 </h3>
                                 <ul className="list-disc pl-5 space-y-2 text-sm text-gray-600 leading-relaxed">
@@ -168,7 +168,7 @@ export default function CareersPage() {
 
                             {/* Requirements Section */}
                             <div className="space-y-3">
-                                <h3 className="text-lg font-bold text-gray-800 font-[var(--font-outfit)]">
+                                <h3 className="text-lg font-semibold text-gray-800 font-[var(--font-outfit)]">
                                     {activeLocale === 'es' ? 'Requisitos' : 'Requirements'}
                                 </h3>
                                 <ul className="list-disc pl-5 space-y-2 text-sm text-gray-600 leading-relaxed">
@@ -180,7 +180,7 @@ export default function CareersPage() {
 
                             {/* Why Section */}
                             <div className="space-y-3">
-                                <h3 className="text-lg font-bold text-gray-800 font-[var(--font-outfit)]">
+                                <h3 className="text-lg font-semibold text-gray-800 font-[var(--font-outfit)]">
                                     {activeLocale === 'es' ? 'Por qué este rol es interesante' : 'Why This Might Be Interesting'}
                                 </h3>
                                 <p className="text-sm text-gray-600 leading-relaxed">{details.why}</p>
@@ -192,7 +192,7 @@ export default function CareersPage() {
                                     href={getGmailLink(details.title)}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white text-sm font-bold rounded-xl transition-all shadow-lg shadow-blue-600/10 cursor-pointer"
+                                    className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-4 bg-blue-600 hover:bg-blue-700 active:scale-95 text-white text-sm font-semibold rounded-xl transition-all shadow-lg shadow-blue-600/10 cursor-pointer"
                                 >
                                     {activeLocale === 'es' ? 'Aplicar a este trabajo' : 'Apply for this Job'}
                                     <ArrowRight size={16} />
@@ -209,7 +209,7 @@ export default function CareersPage() {
         <div className="min-h-screen bg-white text-black pt-16 pb-24 px-6 flex flex-col items-center">
             {/* Header / Title Area */}
             <div className="w-full max-w-4xl text-center mt-12 mb-16">
-                <h1 className="text-5xl md:text-7xl font-bold tracking-tight bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent font-[var(--font-outfit)] select-none">
+                <h1 className="text-5xl md:text-7xl font-semibold tracking-tight bg-gradient-to-r from-blue-400 via-blue-500 to-blue-600 bg-clip-text text-transparent font-[var(--font-outfit)] select-none">
                     LUXOR
                 </h1>
                 <p className="text-xs md:text-sm text-gray-400 tracking-[0.15em] uppercase mt-3 font-semibold font-[var(--font-montserrat)]">
@@ -221,7 +221,7 @@ export default function CareersPage() {
             <div className="w-full max-w-4xl font-sans">
                 {/* Heading */}
                 <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-6">
-                    <h2 className="text-2xl font-bold text-gray-800 tracking-tight font-[var(--font-outfit)]">
+                    <h2 className="text-2xl font-semibold text-gray-800 tracking-tight font-[var(--font-outfit)]">
                         {t('open_positions')} ({filteredJobs.length})
                     </h2>
                     <p className="text-sm text-gray-500 font-medium">
@@ -233,7 +233,7 @@ export default function CareersPage() {
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
                     {/* Department Filter */}
                     <div className="flex flex-col gap-1.5">
-                        <label className="text-xs font-bold text-gray-400 uppercase tracking-wider pl-1">
+                        <label className="text-xs font-semibold text-gray-400 uppercase tracking-wider pl-1">
                             {t('department')}
                         </label>
                         <div className="relative">
@@ -257,7 +257,7 @@ export default function CareersPage() {
 
                     {/* Employee Time Filter */}
                     <div className="flex flex-col gap-1.5">
-                        <label className="text-xs font-bold text-gray-400 uppercase tracking-wider pl-1">
+                        <label className="text-xs font-semibold text-gray-400 uppercase tracking-wider pl-1">
                             {t('employee_time')}
                         </label>
                         <div className="relative">
@@ -276,7 +276,7 @@ export default function CareersPage() {
 
                     {/* Location Filter */}
                     <div className="flex flex-col gap-1.5">
-                        <label className="text-xs font-bold text-gray-400 uppercase tracking-wider pl-1">
+                        <label className="text-xs font-semibold text-gray-400 uppercase tracking-wider pl-1">
                             {t('location')}
                         </label>
                         <div className="relative">
@@ -295,7 +295,7 @@ export default function CareersPage() {
 
                     {/* Language Filter */}
                     <div className="flex flex-col gap-1.5">
-                        <label className="text-xs font-bold text-gray-400 uppercase tracking-wider pl-1">
+                        <label className="text-xs font-semibold text-gray-400 uppercase tracking-wider pl-1">
                             {t('language')}
                         </label>
                         <div className="relative">
@@ -335,7 +335,7 @@ export default function CareersPage() {
                                     <div className="space-y-4 max-w-2xl">
                                         {/* Department and Tags */}
                                         <div className="flex flex-wrap items-center gap-2">
-                                            <span className="text-[10px] font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-1 rounded-full">
+                                            <span className="text-[10px] font-semibold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-1 rounded-full">
                                                 {deptLabel}
                                             </span>
                                             <span className="flex items-center gap-1 text-xs text-gray-400 pl-1">
@@ -354,7 +354,7 @@ export default function CareersPage() {
 
                                         {/* Job Title & Desc */}
                                         <div>
-                                            <h3 className="text-xl font-bold text-gray-800 tracking-tight font-[var(--font-outfit)] group-hover:text-blue-600 transition-colors">
+                                            <h3 className="text-xl font-semibold text-gray-800 tracking-tight font-[var(--font-outfit)] group-hover:text-blue-600 transition-colors">
                                                 {details.title}
                                             </h3>
                                             <p className="text-sm text-gray-500 mt-2 leading-relaxed line-clamp-2">
@@ -370,7 +370,7 @@ export default function CareersPage() {
                                             e.stopPropagation();
                                             setSelectedJobId(job.id);
                                         }}
-                                        className="w-full md:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-gray-50 group-hover:bg-blue-600 group-hover:text-white active:scale-95 text-gray-700 text-xs font-bold rounded-xl transition-all shrink-0"
+                                        className="w-full md:w-auto inline-flex items-center justify-center gap-2 px-6 py-3 bg-gray-50 group-hover:bg-blue-600 group-hover:text-white active:scale-95 text-gray-700 text-xs font-semibold rounded-xl transition-all shrink-0"
                                     >
                                         {activeLocale === 'es' ? 'Ver Detalles' : 'View Details'}
                                         <ArrowRight size={14} />

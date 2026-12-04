@@ -449,7 +449,7 @@ export default function RoadmapPage() {
                                 {roadmapData.map((era, eraIndex) => (
                                     <div key={eraIndex} className="relative h-full flex flex-row" style={{ width: `${era.phases.length * phaseWidth}px` }}>
                                         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[1600px] pointer-events-none z-0">
-                                            <span className="text-[80px] md:text-[140px] font-black tracking-[0.3em] uppercase text-white/5 whitespace-nowrap">
+                                            <span className="text-[80px] md:text-[140px] font-semibold tracking-[0.3em] uppercase text-white/5 whitespace-nowrap">
                                                 {era.era}
                                             </span>
                                         </div>
@@ -497,7 +497,7 @@ export default function RoadmapPage() {
                                                                     className="w-full h-full object-contain mix-blend-screen opacity-90"
                                                                 />
                                                             </div>
-                                                            <span className="text-base md:text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-white to-white/60 whitespace-nowrap">
+                                                            <span className="text-base md:text-xl font-semibold bg-clip-text text-transparent bg-gradient-to-r from-white to-white/60 whitespace-nowrap">
                                                                 Roosevelt
                                                             </span>
                                                         </div>
@@ -555,7 +555,7 @@ export default function RoadmapPage() {
                                                             </div>
                                                         </div>
                                                         <div className="flex flex-col justify-center gap-1 items-center text-center">
-                                                            <span className="text-lg md:text-xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-blue-600 whitespace-nowrap">
+                                                            <span className="text-lg md:text-xl font-semibold bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-blue-600 whitespace-nowrap">
                                                                 05/01/2026 - 05/30/2026
                                                             </span>
                                                             <span className="text-xs md:text-sm font-medium text-blue-400/60 tracking-wider whitespace-nowrap">
@@ -619,7 +619,7 @@ export default function RoadmapPage() {
                     </div>
 
                     <div className="absolute left-8 bottom-8 px-4 py-2 bg-black/80 border border-white/10 rounded-full backdrop-blur-xl z-30 pointer-events-none shadow-2xl">
-                        <span className="text-white/50 text-[10px] font-bold font-mono tracking-widest">{Math.round(zoomDisplay * 100)}% ZOOM</span>
+                        <span className="text-white/50 text-[10px] font-semibold font-mono tracking-widest">{Math.round(zoomDisplay * 100)}% ZOOM</span>
                     </div>
                 </div>
             </div>
@@ -660,7 +660,7 @@ export default function RoadmapPage() {
                                 <span className="text-blue-500 font-medium tracking-widest uppercase text-sm md:text-base">
                                     {eraDetails[activeEraTab].subtitle}
                                 </span>
-                                <h2 className="text-3xl md:text-5xl font-bold text-gray-900 tracking-tight">
+                                <h2 className="text-3xl md:text-5xl font-semibold text-gray-900 tracking-tight">
                                     {eraDetails[activeEraTab].title}
                                 </h2>
                                 <p className="text-lg md:text-xl text-gray-600 leading-relaxed font-normal">
@@ -703,7 +703,7 @@ export default function RoadmapPage() {
                                     <div className="absolute top-0 right-0 w-[200px] md:w-[400px] h-[200px] md:h-[400px] bg-gradient-to-bl from-blue-50 to-transparent rounded-bl-full pointer-events-none opacity-50" />
                                     
                                     <div className="relative z-10 w-full max-w-5xl flex flex-col items-center text-center">
-                                        <span className="text-blue-500 text-xs md:text-sm font-bold tracking-widest uppercase mb-4">{ui.detail(activePhase)}</span>
+                                        <span className="text-blue-500 text-xs md:text-sm font-semibold tracking-widest uppercase mb-4">{ui.detail(activePhase)}</span>
                                         <h3 className="text-3xl md:text-5xl lg:text-6xl font-light text-gray-900 mb-8 md:mb-12 tracking-tight">
                                             {eraDetails[activeEraTab].phases.find(p => p.id === activePhase)?.name}
                                         </h3>

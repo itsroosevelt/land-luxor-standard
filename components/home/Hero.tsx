@@ -143,11 +143,11 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                                 href="/luxor"
                                 className="mb-5 flex items-center justify-center gap-2 sm:gap-3 whitespace-nowrap opacity-90 transition-opacity hover:opacity-100"
                             >
-                                <span className="inline-flex items-center gap-1.5 text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-blue-400">
+                                <span className="inline-flex items-center gap-1.5 text-[9px] md:text-[10px] uppercase tracking-wider font-semibold text-blue-400">
                                     <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(96,165,250,0.8)] animate-pulse" />
                                     {badgeText}
                                 </span>
-                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-white/80">
+                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-semibold text-white/80">
                                     $LXR
                                 </span>
                             </Link>
@@ -178,13 +178,13 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                                 <div className="flex items-center gap-1.5 sm:gap-3 lg:gap-4 opacity-0">
                                     {/* Placeholder */}
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
-                                        <span className="text-4xl md:text-5xl lg:text-7xl font-bold font-sans tracking-tighter">0</span>
+                                        <span className="text-4xl md:text-5xl lg:text-7xl font-semibold font-sans tracking-tighter">0</span>
                                     </div>
                                 </div>
                             )}
 
                             <div className="mt-4 flex items-center justify-center gap-2">
-                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-white/80">CA</span>
+                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-semibold text-white/80">CA</span>
                                 <span className="text-white/90 font-mono text-[9px] md:text-[10px] tracking-tight break-all">
                                     {contractAddress}
                                 </span>
@@ -214,7 +214,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                             </div>
 
                             <div className="mt-4 flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3 text-center">
-                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-white/80">
+                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-semibold text-white/80">
                                     {launchLabel}
                                 </span>
                                 <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-medium text-white/50 whitespace-nowrap">

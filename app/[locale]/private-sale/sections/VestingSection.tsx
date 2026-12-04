@@ -47,7 +47,7 @@ export function VestingSection() {
                         }`}>
                             {plan.recommended && (
                                 <div className="absolute -top-4 left-1/2 -translate-x-1/2">
-                                    <span className="bg-blue-600 text-white text-[10px] uppercase tracking-widest font-bold px-4 py-1.5 rounded-full shadow-lg">
+                                    <span className="bg-blue-600 text-white text-[10px] uppercase tracking-widest font-semibold px-4 py-1.5 rounded-full shadow-lg">
                                         {t('plans.growth.recommended')}
                                     </span>
                                 </div>

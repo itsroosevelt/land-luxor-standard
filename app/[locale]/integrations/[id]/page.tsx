@@ -82,7 +82,7 @@ export default async function Page({ params }: Props) {
             <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(165,189,224,0.15)_0%,transparent_70%)] pointer-events-none" />
 
             <div className="max-w-4xl w-full text-center relative z-10">
-                <span className="inline-block px-4 py-1.5 rounded-full bg-[#a5bde0]/10 border border-[#a5bde0]/20 text-[#a5bde0] font-bold uppercase tracking-[0.3em] text-[10px] mb-8">
+                <span className="inline-block px-4 py-1.5 rounded-full bg-[#a5bde0]/10 border border-[#a5bde0]/20 text-[#a5bde0] font-semibold uppercase tracking-[0.3em] text-[10px] mb-8">
                     {L === 'es' ? 'Integración' : 'Integration'}
                 </span>
                 
@@ -106,10 +106,10 @@ export default async function Page({ params }: Props) {
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-                    <a href={`/${locale}/integrations`} className="w-full sm:w-auto px-10 py-4 bg-white/5 border border-white/10 rounded-full text-white/50 hover:text-white hover:bg-white/10 hover:border-white/30 transition-all font-bold text-[11px] tracking-[0.4em] uppercase">
+                    <a href={`/${locale}/integrations`} className="w-full sm:w-auto px-10 py-4 bg-white/5 border border-white/10 rounded-full text-white/50 hover:text-white hover:bg-white/10 hover:border-white/30 transition-all font-semibold text-[11px] tracking-[0.4em] uppercase">
                         {L === 'es' ? 'Volver a la lista' : 'Back to list'}
                     </a>
-                    <a href={`mailto:${EMAIL.partners}`} className="w-full sm:w-auto px-12 py-4 bg-white text-black rounded-full hover:bg-[#a5bde0] transition-all font-bold text-[11px] tracking-[0.4em] uppercase shadow-[0_0_40px_rgba(255,255,255,0.1)]">
+                    <a href={`mailto:${EMAIL.partners}`} className="w-full sm:w-auto px-12 py-4 bg-white text-black rounded-full hover:bg-[#a5bde0] transition-all font-semibold text-[11px] tracking-[0.4em] uppercase shadow-[0_0_40px_rgba(255,255,255,0.1)]">
                         {L === 'es' ? 'Contactar' : 'Contact us'}
                     </a>
                 </div>

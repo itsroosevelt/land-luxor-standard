@@ -112,7 +112,7 @@ export default function Footer() {
                 <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-20 pb-16 border-b border-white/5">
                     {/* Left side: Socials */}
                     <div className="flex items-center gap-8 mb-2 lg:mb-0">
-                        <span className="text-white/30 font-sans text-[10px] tracking-[0.2em] uppercase font-bold">{tf('followUs')}</span>
+                        <span className="text-white/30 font-sans text-[10px] tracking-[0.2em] uppercase font-semibold">{tf('followUs')}</span>
                         <div className="flex items-center gap-6">
                             {socialLinks.map((social, i) => (
                                 <a
@@ -136,13 +136,13 @@ export default function Footer() {
                             <p className="text-white/40 text-xs leading-relaxed">{tf('newsletter_desc')}</p>
                         </div>
                         <div className="flex flex-wrap gap-2 w-full">
-                            <a href="https://t.me/luxorstandard" target="_blank" rel="noopener noreferrer" className="bg-white text-black rounded-full px-7 py-2.5 text-xs font-bold hover:bg-white/90 active:scale-95 transition-all">
+                            <a href="https://t.me/luxorstandard" target="_blank" rel="noopener noreferrer" className="bg-white text-black rounded-full px-7 py-2.5 text-xs font-semibold hover:bg-white/90 active:scale-95 transition-all">
                                 Telegram
                             </a>
-                            <a href="https://x.com/luxor_standard" target="_blank" rel="noopener noreferrer" className="border border-white/15 text-white rounded-full px-7 py-2.5 text-xs font-bold hover:border-white/40 transition-all">
+                            <a href="https://x.com/luxor_standard" target="_blank" rel="noopener noreferrer" className="border border-white/15 text-white rounded-full px-7 py-2.5 text-xs font-semibold hover:border-white/40 transition-all">
                                 X
                             </a>
-                            <Link href="/community" className="border border-white/15 text-white rounded-full px-7 py-2.5 text-xs font-bold hover:border-white/40 transition-all">
+                            <Link href="/community" className="border border-white/15 text-white rounded-full px-7 py-2.5 text-xs font-semibold hover:border-white/40 transition-all">
                                 {tf('newsletter_cta')}
                             </Link>
                         </div>
@@ -180,7 +180,7 @@ export default function Footer() {
                                                             href={link.href}
                                                             target={link.target}
                                                             className={`${isHighlight
-                                                                ? 'bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent font-bold'
+                                                                ? 'bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent font-semibold'
                                                                 : 'text-white/60 hover:text-white'
                                                                 } text-sm font-sans transition-colors flex items-center gap-2 group decoration-transparent`}
                                                         >
@@ -221,7 +221,7 @@ export default function Footer() {
                                                                     href={link.href}
                                                                     target={link.target}
                                                                     className={`${isHighlight
-                                                                        ? 'bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent font-bold'
+                                                                        ? 'bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent font-semibold'
                                                                         : 'text-white/60 hover:text-white'
                                                                         } text-sm font-sans transition-colors`}
                                                                 >
@@ -240,15 +240,15 @@ export default function Footer() {
 
                         {/* Accepted In Ecosystem Section */}
                         <div className="mt-28 pt-16 border-t border-white/5">
-                            <h4 className="text-white/30 text-[10px] tracking-[0.2em] uppercase font-bold mb-10">
+                            <h4 className="text-white/30 text-[10px] tracking-[0.2em] uppercase font-semibold mb-10">
                                 {tf('accepted_in')}
                             </h4>
                             <div className="flex flex-wrap items-center gap-x-16 gap-y-10">
-                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">METEORA</span>
-                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">SOLANA</span>
-                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">STREAMFLOW</span>
-                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">SQUADS</span>
-                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">TOKEN-2022</span>
+                                <span className="text-white/20 text-2xl font-semibold tracking-tighter hover:text-white transition-colors cursor-default select-none">METEORA</span>
+                                <span className="text-white/20 text-2xl font-semibold tracking-tighter hover:text-white transition-colors cursor-default select-none">SOLANA</span>
+                                <span className="text-white/20 text-2xl font-semibold tracking-tighter hover:text-white transition-colors cursor-default select-none">STREAMFLOW</span>
+                                <span className="text-white/20 text-2xl font-semibold tracking-tighter hover:text-white transition-colors cursor-default select-none">SQUADS</span>
+                                <span className="text-white/20 text-2xl font-semibold tracking-tighter hover:text-white transition-colors cursor-default select-none">TOKEN-2022</span>
                             </div>
                         </div>
                     </div>
