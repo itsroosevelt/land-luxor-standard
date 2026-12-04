@@ -1,7 +1,7 @@
 {
     "HomePage": {
-        "title": "Luxor Equals Intelligence,\nFinance, and Web3 Security\nat the Lowest Cost",
-        "subtitle": "Luxor ($LXR) is the native utility token of the Luxor Intelligence ecosystem. Designed to maximize accessibility in the decentralized economy, $LXR acts as the preferential vehicle for payments and fees, granting significant discounts and exclusive access across the platform's pillars: the Roosevelt Super Intelligence analytics suite, Royalty's financial services, and Sterling's multisig and payment infrastructure.",
+        "title": "Luxor Equals Intelligence,\nFinance, and Web3 Security",
+        "subtitle": "Luxor Standard ($LXR) is the native utility token of the Luxor Intelligence ecosystem. Designed to maximize accessibility in the decentralized economy, $LXR serves as the preferred vehicle for payments and fees, unlocking significant discounts and exclusive access across the platform's core pillars: the Roosevelt Super Intelligence analytics suite, Royalty's financial services, and Sterling's multisig and payment infrastructure, with a growing portfolio of new applications on the way.",
         "cta_main": "Tokenomics",
         "cta_secondary": "Read the Whitepaper",
         "features": {
@@ -906,7 +906,7 @@
         }
     },
     "Metadata": {
-        "title": "LUXOR UTILITY ASSET | $LXR",
+        "title": "Luxor Standard | $LXR",
         "description": "Connecting users, real world businesses & web3 technology. Discover the Luxor Intelligence DAO ecosystem on Solana: Luxor Pay POS, Royalty Wallet, Intelligent Glasses, $LXR, $USDX, Roosevelt AI, and Excelsior RWA ($XLS).",
         "luxorPay": {
             "title": "Luxor Pay - Decentralized Payments | Luxor DAO",

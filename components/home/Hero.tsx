@@ -16,12 +16,14 @@ interface HeroProps {
 
 export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) => {
     const locale = useLocale();
-    const badgeText = locale === 'es' ? 'Preventa' : 'Presale';
+    const badgeText = locale === 'es' ? 'Preventa activa' : 'Presale Now';
     const presaleDetailText = locale === 'es' ? 'Leer el anuncio' : 'Read the announcement';
+    const launchLabel = locale === 'es' ? 'Lanzamiento del token' : 'Token Launch';
+    const launchDateText = locale === 'es' ? '1 de enero de 2027 · 11:59 PM (MST)' : 'January 1, 2027 · 11:59 PM (MST)';
 
     const bgVideoUrl = "https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/New%20Video%20Luxor.mp4?alt=media&token=a5cd5a16-be9f-43df-bd1e-e702012fa88d";
 
-    const contractAddress = '7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth';
+    const contractAddress = 'LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM';
     const [copied, setCopied] = useState(false);
 
     const handleCopyContract = (e: React.MouseEvent) => {
@@ -48,7 +50,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
 
     useEffect(() => {
         setIsMounted(true);
-        const targetDate = new Date('2026-11-01T12:00:00-06:00').getTime();
+        const targetDate = new Date('2027-01-01T23:59:00-07:00').getTime();
         const updateCountdown = () => {
             const now = new Date().getTime();
             const difference = targetDate - now;
@@ -68,15 +70,6 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
         return () => clearInterval(interval);
     }, []);
 
-    const CountdownUnit = ({ value, label }: { value: number; label: string }) => (
-        <div className="flex flex-col items-center min-w-[64px]">
-            <span suppressHydrationWarning className="text-5xl lg:text-6xl font-medium font-sans tracking-tight tabular-nums">
-                {String(value).padStart(2, '0')}
-            </span>
-            <span className="text-[9px] uppercase tracking-widest text-white/40 mt-1 font-medium">{label}</span>
-        </div>
-    );
-
     return (
         <section ref={sectionRef} className="relative w-full h-[100svh] flex flex-col justify-end overflow-hidden bg-black">
 
@@ -85,7 +78,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                 <video
                     ref={bgVideoRef}
                     autoPlay muted loop playsInline preload="metadata"
-                    className="w-full h-full object-cover object-center brightness-50 -translate-y-16 md:-translate-y-24 lg:-translate-y-32"
+                    className="w-full h-full object-cover object-center brightness-50 scale-[1.2] -translate-y-8 md:-translate-y-12 lg:-translate-y-16"
                     src={bgVideoUrl}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
@@ -100,7 +93,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 1, ease: "easeOut" }}
-                    className="flex flex-col items-start text-left max-w-2xl"
+                    className="flex flex-col items-start text-left max-w-2xl lg:-mb-10"
                 >
                     {eyebrow && (
                         <span className="text-[10px] font-bold uppercase tracking-[0.4em] text-blue-400 mb-5 font-sans">
@@ -119,7 +112,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                         ))}
                     </h1>
 
-                    <p className="text-xs md:text-sm lg:text-[15px] text-white/60 mb-8 max-w-xl leading-relaxed font-sans font-light text-justify">
+                    <p className="text-xs md:text-sm lg:text-[15px] text-white/60 mb-8 lg:mb-0 max-w-xl leading-relaxed font-sans font-light text-justify">
                         {subtitle}
                     </p>
 
@@ -134,25 +127,42 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                 >
                     <div className="group flex flex-col items-center justify-center text-white">
 
+
+                            <Link
+                                href="/presale"
+                                className="mb-5 flex items-center justify-center gap-2 sm:gap-3 whitespace-nowrap opacity-90 transition-opacity hover:opacity-100"
+                            >
+                                <span className="inline-flex items-center gap-1.5 text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-blue-400">
+                                    <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(96,165,250,0.8)] animate-pulse" />
+                                    {badgeText}
+                                </span>
+                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-white/80">
+                                    $LXR
+                                </span>
+                                <span className="text-[8px] md:text-[9px] text-white/50 uppercase tracking-wider font-medium">
+                                    Nov 1, 2026 — Jan 1, 2027
+                                </span>
+                            </Link>
+
                             {isMounted ? (
                                 <div className="flex items-center gap-1.5 sm:gap-3 lg:gap-4 group-hover:drop-shadow-[0_0_20px_rgba(96,165,250,0.4)] transition-all">
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
-                                        <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg">{timeLeft.days}</span>
+                                        <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg tabular-nums">{timeLeft.days}</span>
                                         <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">Days</span>
                                     </div>
                                     <div className="text-2xl md:text-3xl lg:text-5xl mb-4 md:mb-6 font-light text-white/30 animate-pulse">:</div>
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
-                                        <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg">{timeLeft.hours}</span>
+                                        <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg tabular-nums">{String(timeLeft.hours).padStart(2, '0')}</span>
                                         <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">Hours</span>
                                     </div>
                                     <div className="text-2xl md:text-3xl lg:text-5xl mb-4 md:mb-6 font-light text-white/30 animate-pulse">:</div>
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
-                                        <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg">{timeLeft.minutes}</span>
+                                        <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg tabular-nums">{String(timeLeft.minutes).padStart(2, '0')}</span>
                                         <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">Mins</span>
                                     </div>
                                     <div className="text-2xl md:text-3xl lg:text-5xl mb-4 md:mb-6 font-light text-white/30 animate-pulse">:</div>
                                     <div className="flex flex-col items-center min-w-[40px] md:min-w-[50px] lg:min-w-[60px]">
-                                        <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg">{timeLeft.seconds}</span>
+                                        <span suppressHydrationWarning className="text-4xl md:text-5xl lg:text-7xl font-medium font-sans tracking-tighter drop-shadow-lg tabular-nums">{String(timeLeft.seconds).padStart(2, '0')}</span>
                                         <span className="text-[8px] md:text-[10px] lg:text-xs uppercase tracking-widest text-white/50 mt-1 font-semibold">Secs</span>
                                     </div>
                                 </div>
@@ -165,23 +175,8 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                                 </div>
                             )}
 
-                            <Link
-                                href="/presale"
-                                className="mt-4 flex items-center justify-center gap-2 sm:gap-3 whitespace-nowrap opacity-90 transition-opacity hover:opacity-100"
-                            >
-                                <span className="inline-flex items-center gap-1.5 text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-blue-400">
-                                    <span className="w-1.5 h-1.5 rounded-full bg-blue-400 shadow-[0_0_8px_rgba(96,165,250,0.8)] animate-pulse" />
-                                    {badgeText}
-                                </span>
-                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-white/80">
-                                    $LXR
-                                </span>
-                                <span className="text-[8px] md:text-[9px] text-white/50 uppercase tracking-wider font-medium">
-                                    Nov 1 — Dec 31, 2026
-                                </span>
-                            </Link>
-                            <div className="mt-3 flex items-center justify-center gap-2">
-                                <span className="text-[9px] md:text-[10px] uppercase tracking-widest text-white/50 font-medium">CA</span>
+                            <div className="mt-4 flex items-center justify-center gap-2">
+                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-white/80">CA</span>
                                 <span className="text-white/90 font-mono text-[9px] md:text-[10px] tracking-tight break-all">
                                     {contractAddress}
                                 </span>
@@ -209,6 +204,16 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                                     </a>
                                 </div>
                             </div>
+
+                            <div className="mt-4 flex flex-wrap items-baseline justify-center gap-x-2 sm:gap-x-3 text-center">
+                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-white/80">
+                                    {launchLabel}
+                                </span>
+                                <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-medium text-white/50 whitespace-nowrap">
+                                    {launchDateText}
+                                </span>
+                            </div>
+
                     </div>
                 </motion.div>
 

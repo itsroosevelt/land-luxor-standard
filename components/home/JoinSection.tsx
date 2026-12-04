@@ -26,7 +26,7 @@ export function JoinSection() {
                     <div className="pt-10">
                         <motion.button
                             suppressHydrationWarning
-                            onClick={() => window.open("https://phantom.app/tokens/solana/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth", "_blank")}
+                            onClick={() => window.open("https://phantom.app/tokens/solana/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM", "_blank")}
                             whileHover={{ scale: 1.05 }}
                             whileTap={{ scale: 0.95 }}
                             className="bg-white text-black px-12 py-4 rounded-full text-sm font-medium hover:bg-zinc-200 transition-colors tracking-wide cursor-pointer"

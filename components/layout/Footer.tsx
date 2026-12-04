@@ -58,7 +58,7 @@ export default function Footer() {
             links: [
                 { name: "Total Supply", href: '#' },
                 { name: "Circulating Supply", href: '#' },
-                { name: "Network Contract Address", href: 'https://solscan.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', target: '_blank' },
+                { name: "Network Contract Address", href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
                 { name: "Public Sale / IDO", href: '#' },
                 { name: "Liquidity Pool", href: '#' },
                 { name: "TGE (Token Generation Event)", href: '#' },
@@ -82,7 +82,7 @@ export default function Footer() {
             links: [
                 { name: "Technical Audit", href: '#' },
                 { name: "Security Certificates", href: '#' },
-                { name: "Verified Contract", href: 'https://solscan.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', target: '_blank' },
+                { name: "Verified Contract", href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
                 { name: "Bug Bounty Program", href: '#' },
                 { name: "Transparency of Funds", href: '#' },
                 { name: "Privacy Policy", href: '/coming-soon' },
@@ -94,11 +94,11 @@ export default function Footer() {
         {
             title: "On-Chain Links",
             links: [
-                { name: "Solscan (Explorer)", href: 'https://solscan.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', target: '_blank' },
-                { name: "DexScreener", href: 'https://dexscreener.com/solana/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', target: '_blank' },
-                { name: "Raydium (Swap)", href: 'https://raydium.io/swap/?inputMint=sol&outputMint=7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', target: '_blank' },
+                { name: "Solscan (Explorer)", href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
+                { name: "DexScreener", href: 'https://dexscreener.com/solana/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
+                { name: "Raydium (Swap)", href: 'https://raydium.io/swap/?inputMint=sol&outputMint=LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
                 { name: "Phantom Wallet", href: 'https://phantom.app/', target: '_blank' },
-                { name: "Dial.to (Blinks)", href: 'https://dial.to/?action=solana-action:https://jup.ag/swap/SOL-7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', target: '_blank' },
+                { name: "Dial.to (Blinks)", href: 'https://dial.to/?action=solana-action:https://jup.ag/swap/SOL-LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
                 { name: "Jupiter", href: 'https://jup.ag/', target: '_blank' },
                 { name: "Meteora", href: 'https://www.meteora.ag/', target: '_blank' },
                 { name: "Events", href: '/coming-soon' },

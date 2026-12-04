@@ -84,7 +84,7 @@ export function getSocialLinks(docsLabel = 'Docs'): SocialLink[] {
         },
         { icon: <Github size={20} />, href: 'https://github.com/admluxorsys/luxor', name: 'GitHub' },
         { icon: <FileText size={18} />, href: 'https://github.com/admluxorsys/luxor/blob/main/Whitepaper.md', name: docsLabel },
-        { icon: <Layers size={18} />, href: 'https://phantom.app/tokens/solana/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', name: 'Phantom Token' },
-        { icon: <Search size={18} />, href: 'https://solscan.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', name: 'Solscan' },
+        { icon: <Layers size={18} />, href: 'https://phantom.app/tokens/solana/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', name: 'Phantom Token' },
+        { icon: <Search size={18} />, href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', name: 'Solscan' },
     ];
 }

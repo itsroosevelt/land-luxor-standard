@@ -63,7 +63,7 @@ export const IconMarquee = () => {
   }, []);
 
   const handleCopy = () => {
-    navigator.clipboard.writeText('7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth');
+    navigator.clipboard.writeText('LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM');
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };

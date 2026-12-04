@@ -49,7 +49,7 @@ export default async function HomePage() {
   };
 
   return (
-    <div className="flex flex-col min-h-screen bg-black overflow-hidden font-sans">
+    <div className="-mt-16 flex flex-col min-h-screen bg-black overflow-hidden font-sans">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}

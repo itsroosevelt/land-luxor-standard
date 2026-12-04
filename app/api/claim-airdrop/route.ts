@@ -4,7 +4,7 @@ import { getAssociatedTokenAddress, createTransferInstruction } from '@solana/sp
 import { db } from '@/lib/firebase-admin';
 
 // Configuration
-const LXR_TOKEN_MINT = new PublicKey('7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth');
+const LXR_TOKEN_MINT = new PublicKey('LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM');
 const AIRDROP_AMOUNT = 150 * 10 ** 9; // Assuming 9 decimals, adjust if different
 
 export async function POST(req: NextRequest) {

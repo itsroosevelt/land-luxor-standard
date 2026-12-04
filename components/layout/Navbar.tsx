@@ -34,7 +34,6 @@ export default function Navbar() {
     const tf = useTranslations('Footer');
     const tc = useTranslations('Common');
     const socialLinks = getSocialLinks(t('docs'));
-    const [isScrolled, setIsScrolled] = useState(false);
     const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
     const [activeMega, setActiveMega] = useState<string | null>(null);
     const timeoutRef = useRef<NodeJS.Timeout | null>(null);
@@ -54,14 +53,6 @@ export default function Navbar() {
             console.error("Failed to connect:", err);
         }
     };
-
-    useEffect(() => {
-        const handleScroll = () => {
-            setIsScrolled(window.scrollY > 20);
-        };
-        window.addEventListener('scroll', handleScroll);
-        return () => window.removeEventListener('scroll', handleScroll);
-    }, []);
 
     useEffect(() => {
         const html = document.documentElement;
@@ -164,9 +155,9 @@ export default function Navbar() {
         ],
         tokenomics: [
             { icon: PieChart, title: t('mega.tok_title_1'), desc: t('mega.tok_desc_1'), href: '/coming-soon' },
-            { icon: UsersRound, title: t('holders'), desc: t('holders_desc'), href: 'https://orbmarkets.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth/token-holders', external: true },
+            { icon: UsersRound, title: t('holders'), desc: t('holders_desc'), href: 'https://orbmarkets.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM/token-holders', external: true },
             { icon: LockKeyhole, title: t('mega.tok_title_3'), desc: t('mega.tok_desc_3'), href: '/coming-soon' },
-            { icon: FileCode2, title: t('mega.tok_title_4'), desc: t('contract_desc'), href: 'https://solscan.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', external: true },
+            { icon: FileCode2, title: t('mega.tok_title_4'), desc: t('contract_desc'), href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', external: true },
         ],
         utility: [
             { icon: Flame, title: t('mega.util_title_1'), desc: t('mega.util_desc_1'), href: '/coming-soon' },
@@ -185,10 +176,10 @@ export default function Navbar() {
         ],
         onchain: [
             { icon: Wallet, title: "Phantom", desc: t('phantom_desc'), href: 'https://phantom.app/', external: true },
-            { icon: ArrowRightLeft, title: "Raydium (Swap)", desc: t('jupiter_desc'), href: 'https://raydium.io/swap/?inputMint=sol&outputMint=7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', external: true },
-            { icon: Activity, title: "DexScreener", desc: t('dex_desc'), href: 'https://dexscreener.com/solana/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', external: true },
-            { icon: Landmark, title: "Orb Markets", desc: t('orb_desc'), href: 'https://orbmarkets.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', external: true },
-            { icon: Search, title: "Solscan", desc: t('solscan_desc'), href: 'https://solscan.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth', external: true },
+            { icon: ArrowRightLeft, title: "Raydium (Swap)", desc: t('jupiter_desc'), href: 'https://raydium.io/swap/?inputMint=sol&outputMint=LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', external: true },
+            { icon: Activity, title: "DexScreener", desc: t('dex_desc'), href: 'https://dexscreener.com/solana/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', external: true },
+            { icon: Landmark, title: "Orb Markets", desc: t('orb_desc'), href: 'https://orbmarkets.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', external: true },
+            { icon: Search, title: "Solscan", desc: t('solscan_desc'), href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', external: true },
         ]
     };
 
@@ -284,9 +275,9 @@ export default function Navbar() {
             <AirdropModal />
             <nav
                 onMouseLeave={handleMouseLeave}
-                className={`fixed top-0 left-0 right-0 w-full z-[65] transition-all duration-500 ${isScrolled || mobileMenuOpen
-                    ? 'bg-black/90 backdrop-blur-lg border-b border-white/10'
-                    : 'bg-transparent border-none'
+                className={`fixed top-0 left-0 right-0 w-full z-[65] transition-all duration-500 border-none ${mobileMenuOpen
+                    ? 'bg-black'
+                    : 'bg-transparent'
                     }`}
             >
                 <div className="w-full px-4 sm:px-6 lg:px-12">
@@ -370,10 +361,10 @@ export default function Navbar() {
                                 <a href="https://github.com/admluxorsys/luxor/blob/main/Whitepaper.md" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors" title="Constitution">
                                     <FileText size={16} />
                                 </a>
-                                <a href="https://phantom.app/tokens/solana/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors" title="Phantom Token">
+                                <a href="https://phantom.app/tokens/solana/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors" title="Phantom Token">
                                     <Layers size={16} />
                                 </a>
-                                <a href="https://solscan.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors" title="Solscan Explorer">
+                                <a href="https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors" title="Solscan Explorer">
                                     <Search size={16} />
                                 </a>
                             </div>

@@ -181,7 +181,7 @@ export default function LuxorPage() {
                                 </div>
                             </div>
 
-                            <a href="https://solscan.io/token/7Qm6qUCXGZfGBYYFzq2kTbwTDah5r3d9DcPJHRT8Wdth" target="_blank" className="w-full flex items-center justify-center gap-3 py-5 rounded-2xl bg-[#111111] text-white text-xs font-bold uppercase tracking-widest hover:bg-blue-600 transition-all shadow-lg shadow-black/10">
+                            <a href="https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM" target="_blank" className="w-full flex items-center justify-center gap-3 py-5 rounded-2xl bg-[#111111] text-white text-xs font-bold uppercase tracking-widest hover:bg-blue-600 transition-all shadow-lg shadow-black/10">
                                 {t('stats_trace')} <ExternalLink size={14} />
                             </a>
                         </motion.div>
