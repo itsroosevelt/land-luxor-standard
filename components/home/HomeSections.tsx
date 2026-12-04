@@ -179,12 +179,12 @@ export function EcosystemSection() {
           desc: L('Smart glasses connected to RSI.', 'Gafas inteligentes conectadas a RSI.') },
     ];
     return (
-        <section className="py-32 md:py-40 px-4 md:px-8 bg-black border-t border-white/5">
+        <section className="py-32 md:py-40 px-4 md:px-8 bg-black">
             <motion.div {...reveal} className="w-full max-w-[1600px] mx-auto">
                 <div className="text-center mb-20 max-w-3xl mx-auto">
                     <span className={EYEBROW}>{L('The ecosystem', 'El ecosistema')}</span>
                     <h2 className={`${H2} mb-6`}>{L('Where LXR is used', 'Dónde se usa LXR')}</h2>
-                    <p className="text-zinc-400 text-lg leading-relaxed">
+                    <p className="text-zinc-400 text-base leading-relaxed">
                         {L('Luxor Intelligence products that accept LXR for payment and access. Several are still in development.',
                            'Productos de Luxor Intelligence que aceptan LXR como medio de pago y de acceso. Varios siguen en desarrollo.')}
                     </p>
@@ -310,12 +310,12 @@ export function FutureSection() {
         { name: 'Stablecoin', sym: 'USDX', href: '/stablecoin', d: L('Planned stablecoin. Its reserve receives 30% of fees.', 'Stablecoin prevista. Su reserva recibe el 30% de las comisiones.') },
     ];
     return (
-        <section className="py-32 md:py-40 px-6 bg-black border-t border-white/5">
+        <section className="py-32 md:py-40 px-6 bg-black">
             <motion.div {...reveal} className="max-w-6xl mx-auto">
                 <div className="text-center max-w-3xl mx-auto mb-20">
                     <span className={EYEBROW}>{L('What comes next', 'Lo que viene')}</span>
                     <h2 className={`${H2} mb-6`}>{L('Future modules', 'Módulos futuros')}</h2>
-                    <p className="text-zinc-400 text-lg leading-relaxed">
+                    <p className="text-zinc-400 text-base leading-relaxed">
                         {L('None of these tokens exists yet. They will launch only with a final design, legal review and an audit. Any token using these names today is fake.',
                            'Ninguno de estos tokens existe todavía. Se lanzarán solo con diseño final, revisión legal y auditoría. Cualquier token con estos nombres hoy es falso.')}
                     </p>
@@ -365,7 +365,7 @@ export function FaqSection() {
             ['Was there a private sale?', 'Yes. It was run directly by the company from May 15 to October 31, 2026 and is closed. There is no open presale.'],
         ];
     return (
-        <section className="py-32 md:py-40 px-6 bg-black border-t border-white/5">
+        <section className="py-32 md:py-40 px-6 bg-black">
             <div className="max-w-3xl mx-auto">
                 <motion.div {...reveal} className="text-center mb-16">
                     <span className={EYEBROW}>{es ? 'Preguntas frecuentes' : 'FAQ'}</span>
@@ -373,8 +373,8 @@ export function FaqSection() {
                 </motion.div>
                 <div>
                     {items.map(([q, a]) => (
-                        <details key={q} className="group py-6 border-b border-white/5">
-                            <summary className="flex items-center justify-between gap-6 cursor-pointer list-none text-white font-semibold text-base md:text-lg">
+                        <details key={q} className="group py-6">
+                            <summary className="flex items-center justify-between gap-6 cursor-pointer list-none text-white font-medium text-base">
                                 {q}
                                 <Plus size={18} className="shrink-0 text-white/40 transition-transform group-open:rotate-45" />
                             </summary>
@@ -396,7 +396,7 @@ export function FinalCta() {
     const lang = useLang();
     const es = lang === 'es';
     return (
-        <section className="py-32 md:py-48 px-4 md:px-8 relative overflow-hidden bg-black border-t border-white/5">
+        <section className="py-32 md:py-48 px-4 md:px-8 relative overflow-hidden bg-black">
             <motion.div
                 initial={{ opacity: 0, scale: 0.9, y: 40 }}
                 whileInView={{ opacity: 1, scale: 1, y: 0 }}
@@ -407,7 +407,7 @@ export function FinalCta() {
                 <h2 className="text-4xl lg:text-6xl font-semibold text-white mb-10 tracking-tight">
                     {t('cta.title')}
                 </h2>
-                <p className="text-zinc-300 text-lg md:text-xl leading-relaxed mb-14 max-w-3xl mx-auto">
+                <p className="text-zinc-300 text-base md:text-lg leading-relaxed mb-14 max-w-3xl mx-auto">
                     {t('cta.desc')}
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

@@ -105,11 +105,11 @@ export default function Footer() {
     ];
 
     return (
-        <footer className="bg-black text-white pt-24 pb-12 overflow-hidden border-t border-white/5">
+        <footer className="bg-black text-white pt-24 pb-12 overflow-hidden">
             <div className="max-w-[1400px] mx-auto px-6 md:px-12">
 
                 {/* 1. Header Row - Follow Us & Newsletter */}
-                <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-20 pb-16 border-b border-white/5">
+                <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-20 pb-16">
                     {/* Left side: Socials */}
                     <div className="flex items-center gap-8 mb-2 lg:mb-0">
                         <span className="text-white/30 font-sans text-[10px] tracking-[0.2em] uppercase font-semibold">{tf('followUs')}</span>
@@ -239,7 +239,7 @@ export default function Footer() {
                         </div>
 
                         {/* Accepted In Ecosystem Section */}
-                        <div className="mt-28 pt-16 border-t border-white/5">
+                        <div className="mt-28 pt-16">
                             <h4 className="text-white/30 text-[10px] tracking-[0.2em] uppercase font-semibold mb-10">
                                 {tf('accepted_in')}
                             </h4>
@@ -257,7 +257,7 @@ export default function Footer() {
                 <RiskNotice className="pb-12" />
 
                 {/* 4. Bottom Row */}
-                <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
+                <div className="pt-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
                     {/* Logo Area */}
                     <div className="flex items-center gap-3 group cursor-default">
                         <img

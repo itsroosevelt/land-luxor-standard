@@ -114,7 +114,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                         ))}
                     </h1>
 
-                    <p className="text-sm md:text-base lg:text-lg text-white/65 max-w-xl leading-relaxed font-sans">
+                    <p className="text-sm md:text-base text-white/65 max-w-xl leading-relaxed font-sans">
                         {subtitle}
                     </p>
 
