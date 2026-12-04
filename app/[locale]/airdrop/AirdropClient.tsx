@@ -146,7 +146,7 @@ export default function AirdropClient() {
                         const Icon = stepIcons[i];
                         return (
                             <li key={s.t} className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 flex gap-4">
-                                <div className="shrink-0 w-11 h-11 rounded-2xl bg-white/[0.06] border border-white/10 flex items-center justify-center text-pink-300"><Icon size={20} /></div>
+                                <Icon size={24} strokeWidth={1.5} className="shrink-0 mt-1 text-pink-300" />
                                 <div>
                                     <div className="text-xs text-white/40 mb-1">{String(i + 1).padStart(2, '0')}</div>
                                     <h3 className="font-medium mb-1.5">{s.t}</h3>

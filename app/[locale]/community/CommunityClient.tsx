@@ -115,9 +115,7 @@ export default function CommunityPage() {
                         >
                             <div className={`pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full bg-gradient-to-br ${glow} to-transparent opacity-60 blur-2xl transition-opacity group-hover:opacity-100`} />
                             <div className="relative flex items-start gap-5">
-                                <div className={`shrink-0 w-14 h-14 rounded-2xl bg-white/[0.06] border border-white/10 flex items-center justify-center ${tint}`}>
-                                    <Icon size={26} />
-                                </div>
+                                <Icon size={30} className={`shrink-0 mt-1 ${tint}`} />
                                 <div className="flex-1 min-w-0 text-left">
                                     <div className="flex items-center justify-between gap-3">
                                         <h2 className="text-xl font-medium">{name}</h2>

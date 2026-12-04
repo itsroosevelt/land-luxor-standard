@@ -36,20 +36,20 @@ export function TrustSection() {
     const c = COPY[locale === 'es' ? 'es' : 'en'];
 
     return (
-        <section className="relative w-full bg-black px-4 sm:px-6 py-24 md:py-32 border-t border-white/5">
+        <section className="relative w-full bg-black px-6 py-32 md:py-40 border-t border-white/5">
             <div className="max-w-6xl mx-auto">
-                <p className="text-xs font-semibold uppercase tracking-[0.18em] text-blue-400 mb-4 text-center">{c.eyebrow}</p>
-                <h2 className="text-3xl md:text-5xl font-semibold tracking-tight text-white text-center mb-14 leading-[1.08]">{c.title}</h2>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40 mb-4 text-center">{c.eyebrow}</p>
+                <h2 className="text-3xl md:text-5xl font-semibold tracking-tight text-white text-center mb-20 leading-[1.1]">{c.title}</h2>
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center">
                     {c.cards.map(({ icon: Icon, title, desc, href }) => (
-                        <Link key={title} href={href} className="group p-6 rounded-3xl bg-white/[0.03] border border-white/10 hover:border-blue-400/40 hover:bg-white/[0.05] transition-all">
-                            <Icon size={22} className="text-blue-400 mb-5" />
-                            <h3 className="text-white font-semibold mb-2">{title}</h3>
-                            <p className="text-sm text-white/55 leading-relaxed font-light">{desc}</p>
+                        <Link key={title} href={href} className="group block hover:opacity-90 transition-opacity">
+                            <Icon size={30} strokeWidth={1.5} className="text-blue-400 mb-6 mx-auto" />
+                            <h3 className="text-xl text-white font-semibold mb-3">{title}</h3>
+                            <p className="text-sm text-zinc-400 leading-relaxed max-w-[260px] mx-auto">{desc}</p>
                         </Link>
                     ))}
                 </div>
-                <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <div className="mt-20 flex flex-col sm:flex-row items-center justify-center gap-4">
                     <Link href="/luxor" className="px-8 h-12 inline-flex items-center rounded-full bg-white text-black font-semibold text-sm hover:bg-zinc-200">{c.primary}</Link>
                     <Link href="/transparency" className="px-8 h-12 inline-flex items-center rounded-full border border-white/20 text-white text-sm hover:border-white/40">{c.secondary}</Link>
                 </div>

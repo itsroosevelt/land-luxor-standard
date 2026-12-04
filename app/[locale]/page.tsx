@@ -1,5 +1,7 @@
 import { getTranslations } from 'next-intl/server';
 import { Hero } from '@/components/home/Hero';
+import { BlueParticles } from '@/components/home/BlueParticles';
+import { IconMarquee } from '@/components/home/IconMarquee';
 import { TrustSection } from '@/components/home/TrustSection';
 import { RiskNotice } from '@/components/legal/RiskNotice';
 import {
@@ -36,11 +38,13 @@ export default async function HomePage() {
         ctaText={t('cta_main')}
         ctaLink="/luxor"
       />
+      <BlueParticles />
+      <IconMarquee />
       <FactsStrip />
       <WhatIsSection />
-      <EcosystemSection />
       <UtilitySection />
       <HowToGetSection />
+      <EcosystemSection />
       <TrustSection />
       <FutureSection />
       <FaqSection />
