@@ -1,6 +1,7 @@
 'use client';
 
 import React from 'react';
+import { EMAIL } from '@/lib/contact';
 import { useTranslations } from 'next-intl';
 import { Instagram } from 'lucide-react';
 
@@ -59,7 +60,7 @@ export function CommunicationSection() {
                     </a>
 
                     {/* Gmail */}
-                    <a href="mailto:services@byluxor.com" className="group text-center">
+                    <a href={`mailto:${EMAIL.support}`} className="group text-center">
                         <div className="flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                             <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-[#EA4335] opacity-90 group-hover:opacity-100 transition-opacity">
                                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>

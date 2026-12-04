@@ -227,7 +227,7 @@
     },
     "Common": {
         "connectWallet": "Connect Wallet",
-        "luxor_economy": "Luxor Economy",
+        "luxor_economy": "Luxor Standard",
         "dev_tag": "Ecosystem in Development",
         "ca_copied": "Contract Address Copied!"
     },
@@ -239,7 +239,7 @@
         "about": "About Luxor",
         "privacy": "Privacy Policy",
         "terms": "Terms of Service",
-        "copyright": "made with love",
+        "copyright": "All rights reserved.",
         "col_biz_title": "Business",
         "col_biz_desc": "Accept LUXOR in your business and expand your payments.",
         "col_tech_title": "Technical Data",
@@ -652,6 +652,10 @@
         "luxOrigin": {
             "title": "Luxor Origin (LXRO) | Future token",
             "description": "Luxor Origin (LXRO) is a future token of the Luxor ecosystem, currently in design. No LXRO token exists yet."
+        },
+        "airdrop": {
+            "title": "LXR community airdrop | Luxor Standard",
+            "description": "How the LXR community airdrop works: run on Streamflow, funded from multisig vault #3, one claim per person, no purchase required."
         }
     },
     "Legal": {
@@ -690,8 +694,12 @@
             "security_title": "Security & Legal",
             "onchain_title": "On-chain",
             "company_title": "Company",
-            "support": "Technical support",
-            "suggestions": "Suggestions"
+            "support": "Support",
+            "contact": "General",
+            "partners": "Partners",
+            "press": "Press",
+            "security": "Security reports",
+            "airdrop": "Airdrop (Streamflow)"
         }
     }
 }

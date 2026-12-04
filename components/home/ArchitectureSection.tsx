@@ -1,10 +1,11 @@
 'use client';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
 import { motion } from 'framer-motion';
 import { PingPongVideo } from './PingPongVideo';
 
 export function ArchitectureSection() {
     const t = useTranslations('HomePage');
+    const es = useLocale() === 'es';
     
     const items = [
         { title: t('architecture.items.0.title'), desc: t('architecture.items.0.desc') },
@@ -23,7 +24,7 @@ export function ArchitectureSection() {
                     transition={{ duration: 0.8, ease: "easeOut" }}
                 >
                     <span className="text-xs font-bold uppercase tracking-[0.2em] text-white/40 mb-4 block font-sans">
-                        Luxor Ecosystem
+                        {es ? 'Ecosistema Luxor' : 'Luxor Ecosystem'}
                     </span>
                     <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium tracking-tight mb-8 leading-[1.1] font-sans text-white">
                         {t('architecture.title')}

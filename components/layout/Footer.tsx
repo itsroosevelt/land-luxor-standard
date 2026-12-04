@@ -1,9 +1,9 @@
 'use client';
 
 import React from 'react';
+import { EMAIL, PHONE, ADDRESS } from '@/lib/contact';
 import { Link } from '@/i18n/routing';
 import { useTranslations, useLocale } from 'next-intl';
-import { Globe, Heart } from 'lucide-react';
 import LanguageSwitcher from '../features/LanguageSwitcher';
 import { getSocialLinks } from '@/lib/social-links';
 import { RiskNotice } from '@/components/legal/RiskNotice';
@@ -35,6 +35,7 @@ export default function Footer() {
                 { name: t('roadmap'), href: '/roadmap' },
                 { name: tl('f.token_sheet'), href: '/luxor' },
                 { name: t('community'), href: '/community' },
+                { name: tl('f.airdrop'), href: '/airdrop' },
                 { name: tl('f.careers'), href: '/careers' },
             ]
         },
@@ -103,11 +104,13 @@ export default function Footer() {
             title: tl('f.company_title'),
             links: [
                 { name: 'Luxor Intelligence LLC', href: '/terms' },
-                { name: tl('f.support'), href: 'mailto:services@byluxor.com' },
-                { name: tl('f.suggestions'), href: 'mailto:services@byluxor.com' },
-                { name: 'services@byluxor.com', href: 'mailto:services@byluxor.com' },
-                { name: '+13859779375', href: 'tel:+13859779375' },
-                { name: '470 W 200 N, Salt Lake City, UT 84103', href: 'https://maps.google.com/?q=470+W+200+N,+Salt+Lake+City,+UT+84103', target: '_blank' },
+                { name: `${tl('f.contact')} · ${EMAIL.hello}`, href: `mailto:${EMAIL.hello}` },
+                { name: `${tl('f.support')} · ${EMAIL.support}`, href: `mailto:${EMAIL.support}` },
+                { name: `${tl('f.partners')} · ${EMAIL.partners}`, href: `mailto:${EMAIL.partners}` },
+                { name: `${tl('f.press')} · ${EMAIL.press}`, href: `mailto:${EMAIL.press}` },
+                { name: `${tl('f.security')} · ${EMAIL.security}`, href: `mailto:${EMAIL.security}` },
+                { name: PHONE, href: `tel:${PHONE}` },
+                { name: ADDRESS, href: 'https://maps.google.com/?q=470+W+200+N,+Salt+Lake+City,+UT+84103', target: '_blank' },
             ]
         }
     ];
@@ -268,11 +271,11 @@ export default function Footer() {
                     {/* Logo Area */}
                     <div className="flex items-center gap-3 group cursor-default">
                         <img
-                            src="/assets/icons/esfera.png"
-                            alt="Luxor Logo"
-                            className="w-8 h-8 object-contain brightness-125 filter group-hover:rotate-12 transition-transform duration-500"
+                            src="/assets/icons/luxor-logo.png"
+                            alt="Luxor Standard"
+                            className="w-8 h-8 rounded-full object-cover group-hover:rotate-12 transition-transform duration-500"
                         />
-                        <span className="text-lg font-sans font-medium tracking-tighter">{tc('luxor_economy')}</span>
+                        <span className="text-lg font-sans font-medium tracking-tighter">Luxor Standard</span>
                     </div>
 
                     {/* Secondary Navigation */}
@@ -284,7 +287,7 @@ export default function Footer() {
                         <Link href="/disclaimer" className="hover:text-white transition-colors">{tl('links.disclaimer')}</Link>
                         <Link href="/risks" className="hover:text-white transition-colors">{tl('links.risks')}</Link>
                         <span className="md:ml-4 flex items-center gap-1">
-                            © 2026 Luxor Intelligence LLC · {tf('copyright')} <Heart className="w-3 h-3 text-red-500 fill-current" />
+                            © 2026 Luxor Intelligence LLC · {tf('copyright')}
                         </span>
                     </div>
 

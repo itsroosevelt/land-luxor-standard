@@ -86,3 +86,28 @@ export const LINKS = {
 } as const;
 
 export const percentOfSupply = (amount: number) => (amount / LXR.initialSupply) * 100;
+
+/**
+ * Community airdrop, run on Streamflow (no server keys on this website).
+ * When the campaign is created on Streamflow and funded by the multisig from vault #3:
+ *   1. set status to 'open' and paste the Streamflow claim URL in claimUrl,
+ *   2. fill amountTotal, perWallet (if fixed), opensAt and closesAt (ISO dates, UTC).
+ * Set status to 'closed' when it ends.
+ */
+export const AIRDROP: {
+    status: 'upcoming' | 'open' | 'closed';
+    claimUrl: string | null;
+    amountTotal: number | null;
+    perWallet: number | null;
+    opensAt: string | null;
+    closesAt: string | null;
+    fundingVault: string;
+} = {
+    status: 'upcoming',
+    claimUrl: null,
+    amountTotal: null,
+    perWallet: null,
+    opensAt: null,
+    closesAt: null,
+    fundingVault: 'CziGTVvL8ZSph4xYsxoox52x1aDEX4UxT7HC2Y2TZCVs',
+};

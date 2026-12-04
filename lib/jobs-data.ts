@@ -61,7 +61,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will set the technical standards of the Luxor ecosystem on Solana from the start."
         },
         es: {
-            title: "Lead Solana / Rust Developer",
+            title: "Desarrollador Líder Solana / Rust",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Liderarás la ingeniería on-chain de Luxor. LXR es un token Token-2022 estándar, así que tu trabajo gira a su alrededor: los programas de Solana que necesitan nuestros productos (Luxor Pay, Royalty, módulos futuros), las integraciones con Meteora, Streamflow y Squads, y las revisiones de seguridad antes de que algo llegue a mainnet.\n\n" + PAY_NOTE_ES,
@@ -110,7 +110,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will enable the frictionless connection of our multi-token Solana economy to consumers and merchants globally."
         },
         es: {
-            title: "Senior Solana Developer (Web3 & Integraciones)",
+            title: "Desarrollador Senior Solana (Web3 e integraciones)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Te enfocarás en conectar nuestros contratos inteligentes de Solana con aplicaciones frontend, RPCs privadas, billeteras y SDKs. Manejarás librerías como @solana/web3.js con precisión de 9 decimales, garantizando transacciones perfectas.\n\n" + PAY_NOTE_ES,
@@ -157,7 +157,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will serve as the final shield protecting billions of dollars in on-chain assets and tokenized collateral."
         },
         es: {
-            title: "Auditor de Smart Contracts",
+            title: "Auditor de Contratos Inteligentes",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "La seguridad es lo primero en cada producto y módulo futuro de Luxor. Realizarás modelado de amenazas en profundidad, revisiones manuales de código y pruebas automatizadas de programas Rust en Solana para identificar vulnerabilidades antes del lanzamiento en mainnet.\n\n" + PAY_NOTE_ES,
@@ -203,7 +203,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will define the intelligence layer that coordinates autonomous business administration and on-chain capital management."
         },
         es: {
-            title: "Super Intelligence Engineer (RSI)",
+            title: "Ingeniero de Superinteligencia (RSI)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Construirás los flujos de agentes de Roosevelt Super Intelligence (RSI): cómo razona, usa herramientas, se conecta con APIs de blockchain y con las gafas inteligentes de Luxor. Trabajarás con frameworks de agentes, fine-tuning de modelos y arquitecturas de recuperación (RAG).\n\n" + PAY_NOTE_ES,
@@ -249,7 +249,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will keep the 'brain' of the ecosystem alive, fast, and connected securely to our transaction networks."
         },
         es: {
-            title: "Backend & MLOps Engineer",
+            title: "Ingeniero Backend y MLOps",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Escalarás servicios backend que alojan la infraestructura de RSI, construirás APIs seguras, gestionarás despliegues en contenedores y orquestarás pipelines de inferencia de modelos con velocidad y baja latencia.\n\n" + PAY_NOTE_ES,
@@ -295,7 +295,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will build the gateway that lets traditional businesses receive stablecoin values seamlessly."
         },
         es: {
-            title: "Senior Full-Stack Developer (Pagos)",
+            title: "Desarrollador Full-Stack Senior (Pagos)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Liderarás la infraestructura de pagos para Luxor Pay. Tu enfoque será la estabilidad de transacciones, comisiones divididas, webhooks y previniendo caídas de red (errores 403). Escribirás código limpio y robusto en frontend y backend.\n\n" + PAY_NOTE_ES,
@@ -341,7 +341,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will place the power of the Luxor economy directly in the pockets of thousands of users."
         },
         es: {
-            title: "Mobile / Wallet Developer",
+            title: "Desarrollador Móvil / Wallet",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Construirás la aplicación móvil de la wallet para Royalty Decentralized Institution. Manejarás la administración segura de claves locales, autenticación biométrica y firmas de transacciones en Solana.\n\n" + PAY_NOTE_ES,
@@ -387,7 +387,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will build the beautiful, premium interfaces that make our complex financial tech feel clean and natural."
         },
         es: {
-            title: "Frontend UI/UX Developer (Web3)",
+            title: "Desarrollador Frontend UI/UX (Web3)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "La UX sin fricciones es la diferencia entre los entusiastas de crypto y la adopción comercial global. Unirás el diseño visual y el código en React. Construirás frontends web altamente interactivos, hermosos y accesibles que simplifiquen las interacciones on-chain.\n\n" + PAY_NOTE_ES,
@@ -433,7 +433,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will craft the GTM playbook that drives token liquidity and global ecosystem trust."
         },
         es: {
-            title: "Chief Marketing Officer (CMO)",
+            title: "Director de Marketing (CMO)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Definirás la estrategia de marketing de Luxor y liderarás las comunicaciones del lanzamiento de LXR y de cada producto. Mantendrás la marca coherente en todos los canales y cuidarás que cada mensaje sea correcto: LXR es un token de utilidad y nunca se presenta como inversión.\n\n" + PAY_NOTE_ES,
@@ -525,7 +525,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will produce the visual assets that represent the daily pulse and style of our ecosystem."
         },
         es: {
-            title: "Diseñador Gráfico & Motion Designer (Web3)",
+            title: "Diseñador Gráfico y de Motion (Web3)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Diseñarás recursos para redes sociales, memes de alto nivel, infografías de producto y gráficos en movimiento para campañas publicitarias y micro-animaciones de interfaz. Tus gráficos definirán la estética de la marca.\n\n" + PAY_NOTE_ES,
@@ -571,7 +571,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will build the community foundation that drives organic loyalty and word-of-mouth growth."
         },
         es: {
-            title: "Community Manager & Collabs Lead",
+            title: "Community Manager y Líder de Colaboraciones",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Gestionarás nuestras comunidades en línea (Discord / X / Telegram), coordinarás AMAs, organizarás espacios comunitarios y contactarás a otros proyectos Web3 para alianzas promocionales cruzadas. Mantendrás la comunidad activa y participativa.\n\n" + PAY_NOTE_ES,
@@ -617,7 +617,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will build the engine that drives scalable traffic and users directly to our live products."
         },
         es: {
-            title: "Growth Hacker / Paid Media Specialist",
+            title: "Especialista en Growth y Publicidad Digital",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Diseñarás, ejecutarás y optimizarás campañas de tráfico pagado, escalarás nuestro posicionamiento SEO y construirás loops de guerrilla para sumar usuarios a nuestra pasarela de pagos y a la economía del token.\n\n" + PAY_NOTE_ES,
@@ -707,7 +707,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will direct the financial vision of a pioneering cross-border network connecting North and South America."
         },
         es: {
-            title: "Chief Financial Officer (CFO) / Director Financiero Web3",
+            title: "Director Financiero (CFO)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Actuarás como nuestro estratega financiero, gestionando el presupuesto global, las proyecciones de ingresos de Luxor Pay, los modelos de arbitraje de stablecoins, la gestión de riesgos y la macroeconomía de nuestros tokens.\n\n" + PAY_NOTE_ES,
@@ -749,7 +749,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will own the operational execution of capital movements for a high-volume decentralized treasury."
         },
         es: {
-            title: "Crypto Treasury Manager (Gestor de Tesorería)",
+            title: "Gestor de Tesorería Cripto",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Custodiarás y gestionarás directamente los fondos del proyecto. Coordinarás billeteras multifirma (como Squads en Solana), programarás el pago de nómina internacional, ejecutarás vestings de tokens y asegurarás las reservas de respaldo.\n\n" + PAY_NOTE_ES,
@@ -833,7 +833,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will serve as the engine keeping our continental network of talent and assets running perfectly."
         },
         es: {
-            title: "Chief Operating Officer (COO) / Director de Operaciones",
+            title: "Director de Operaciones (COO)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Traducirás la visión estratégica en ejecución operativa diaria, coordinando a los equipos de desarrollo, marketing y legal para alinear plazos y eliminar cuellos de botella.\n\n" + PAY_NOTE_ES,
@@ -917,7 +917,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will directly shape the talent structure and capability of the team building Luxor."
         },
         es: {
-            title: "Crypto Recruiter / Head of Talent",
+            title: "Reclutador Cripto / Responsable de Talento",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Buscarás y reclutarás al mejor talento en ingeniería, superinteligencia y marketing a nivel global. Diseñarás pipelines de talento en Rust, modelos de SI y salida al mercado Web3 para construir un equipo de clase mundial.\n\n" + PAY_NOTE_ES,
@@ -959,7 +959,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will cultivate a supportive, highly motivated remote workspace spanning multiple countries."
         },
         es: {
-            title: "HR Operations / People Operations",
+            title: "Operaciones de Recursos Humanos",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Gestionarás la contratación internacional, el onboarding de nuevos empleados, estructurarás beneficios remotos y fomentarás la cultura interna en nuestro equipo global.\n\n" + PAY_NOTE_ES,
@@ -1001,7 +1001,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will shield our innovative digital asset platforms with ironclad legal structures."
         },
         es: {
-            title: "Chief Legal Officer (CLO) / Director Jurídico Cripto",
+            title: "Director Jurídico (CLO)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Servirás como nuestro principal estratega legal. Diseñarás los marcos legales para nuestros 3 tokens, estructurarás las operaciones de reserva de stablecoins y gestionarás el cumplimiento normativo internacional.\n\n" + PAY_NOTE_ES,
@@ -1043,7 +1043,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will verify that our high-velocity capital movements comply with international financial regulations."
         },
         es: {
-            title: "Director de Cumplimiento (Compliance Officer - KYC/AML)",
+            title: "Responsable de Cumplimiento (KYC/AML)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Diseñarás e implementarás los procesos de verificación de identidad (KYC) y prevención de lavado de dinero (AML) para los usuarios de Royalty y de la pasarela de pagos Luxor Pay.\n\n" + PAY_NOTE_ES,
@@ -1085,7 +1085,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will manage the democratic engine that drives decentralization for a multi-million dollar protocol."
         },
         es: {
-            title: "Governance & Community Proposals Manager",
+            title: "Responsable de Gobernanza y Propuestas de la Comunidad",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Diseñarás cómo la comunidad da su opinión y hace propuestas, prepararás el proceso de gobernanza que necesitarán los módulos futuros (como XLS) y cuidarás que cada decisión se ejecute con transparencia mediante el multisig de 4 de 6.\n\n" + PAY_NOTE_ES,
@@ -1127,7 +1127,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will build the commercial rails that drive institutional volume into our payment gateway."
         },
         es: {
-            title: "Head of Business Development (BD)",
+            title: "Director de Desarrollo de Negocio",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Adquirirás clientes corporativos e institucionales, buscando comercios que quieran integrar Luxor Pay, empresas que quieran integrar Roosevelt Super Intelligence (RSI) y socios tecnológicos para el ecosistema.\n\n" + PAY_NOTE_ES,
@@ -1169,7 +1169,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will directly drive the public narrative and influence of the founder of a global financial movement."
         },
         es: {
-            title: "Chief of Staff / Director de Marca Personal",
+            title: "Jefe de Gabinete / Director de Marca Personal",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Actuarás como la mente estratégica detrás de la marca personal y la agenda del CEO. Coordinarás al equipo de contenido, supervisarás las apariciones públicas, conseguirás espacios en medios y cuidarás la reputación del CEO.\n\n" + PAY_NOTE_ES,
@@ -1211,7 +1211,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will travel the world capturing the moments that build a revolutionary corporate narrative."
         },
         es: {
-            title: "Filmmaker / Videógrafo Personal ('Tu Sombra')",
+            title: "Videógrafo Personal",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Documentarás las operaciones diarias, viajes, reuniones clave y eventos del CEO. Capturarás contenido del 'detrás de escena' con equipos profesionales, siendo la sombra mediática del CEO.\n\n" + PAY_NOTE_ES,
@@ -1253,7 +1253,7 @@ export const JOBS_DATA: Job[] = [
             why: "Your edits will directly influence the growth and viral reach of our continental fintech brand."
         },
         es: {
-            title: "Editor de Contenido Vertical (Short-form)",
+            title: "Editor de Contenido Vertical (formato corto)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Transformarás metraje crudo en shorts, reels y tiktoks altamente atractivos. Diseñarás ganchos psicológicos, subtítulos y gráficos en movimiento para optimizar la retención de la audiencia.\n\n" + PAY_NOTE_ES,
@@ -1295,7 +1295,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will build the public reputation and media reach of our executive brand across the globe."
         },
         es: {
-            title: "Publicista / PR Manager (Relaciones Públicas)",
+            title: "Relaciones Públicas (PR)",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Construirás relaciones con los medios para posicionar al CEO en prensa tradicional, portales de tecnología y medios Web3. Conseguirás conferencias clave en eventos globales.\n\n" + PAY_NOTE_ES,
@@ -1337,7 +1337,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will be the guardian of the CEO's time, protecting the most valuable resource of our network."
         },
         es: {
-            title: "Executive Assistant (EA) de Alto Rendimiento",
+            title: "Asistente Ejecutivo de Alto Rendimiento",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Gestionarás el calendario del CEO, filtrarás comunicaciones, manejarás la logística de viajes y coordinarás agendas para eliminar la fricción y maximizar el enfoque operativo.\n\n" + PAY_NOTE_ES,
@@ -1379,7 +1379,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will optimize the biological energy and health of the leader driving our financial systems."
         },
         es: {
-            title: "Chef Privado & Nutricionista de Rendimiento",
+            title: "Chef Privado y Nutricionista",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Diseñarás, prepararás y gestionarás la nutrición diaria del CEO para optimizar el enfoque cognitivo, la energía y la salud general. Viajarás ocasionalmente o coordinarás menús durante viajes.\n\n" + PAY_NOTE_ES,
@@ -1421,7 +1421,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will ensure the CEO maintains peak physical and mental condition in a fast-paced environment."
         },
         es: {
-            title: "Performance Coach / Entrenador Personal",
+            title: "Entrenador Personal",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Dirigirás el entrenamiento físico, la alineación postural y los protocolos de recuperación del CEO. Diseñarás rutinas, monitorearás métricas de sueño y gestionarás programas de recuperación para evitar el burnout.\n\n" + PAY_NOTE_ES,
@@ -1463,7 +1463,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will shape the visual presence and brand authority of our leader in public spheres."
         },
         es: {
-            title: "Estilista de Imagen / Image Consultant (On-demand)",
+            title: "Estilista de Imagen",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Definirás el código visual y el estilo de guardarropa del CEO. Seleccionarás atuendos para conferencias públicas, producciones de video y sesiones de fotos para proyectar el estatus premium.\n\n" + PAY_NOTE_ES,
@@ -1505,7 +1505,7 @@ export const JOBS_DATA: Job[] = [
             why: "You will secure the logistical movement of our founder, allowing productive work in transit."
         },
         es: {
-            title: "Conductor Ejecutivo / Escolta de Seguridad",
+            title: "Conductor Ejecutivo y Escolta de Seguridad",
             compensation: COMPENSATION_ES,
             about: ABOUT_LUXOR_ES,
             role: "Gestionarás el tránsito diario local, los protocolos de seguridad y la protección operativa del CEO. Garantizarás un transporte fluido, seguro y privado durante la agenda diaria.\n\n" + PAY_NOTE_ES,

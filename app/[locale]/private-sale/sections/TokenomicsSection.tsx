@@ -31,9 +31,9 @@ export function TokenomicsSection() {
                 <div className="space-y-1">
                     {/* Header Row */}
                     <div className="hidden md:grid grid-cols-12 gap-4 px-6 py-4 text-[10px] uppercase tracking-[0.2em] text-white/30 border-b border-white/5">
-                        <div className="col-span-5">Category / Description</div>
-                        <div className="col-span-4 text-right">Wallet Address</div>
-                        <div className="col-span-2 text-right">$LXR Tokens</div>
+                        <div className="col-span-5">{locale === 'es' ? 'Categoría / Descripción' : 'Category / Description'}</div>
+                        <div className="col-span-4 text-right">{locale === 'es' ? 'Dirección del vault' : 'Vault address'}</div>
+                        <div className="col-span-2 text-right">{locale === 'es' ? 'Tokens $LXR' : '$LXR tokens'}</div>
                         <div className="col-span-1 text-right">%</div>
                     </div>
 

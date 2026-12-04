@@ -25,7 +25,7 @@ export default async function HomePage() {
     "@type": "Organization",
     "name": "Luxor Standard",
     "url": "https://www.luxorstandard.com",
-    "logo": "https://www.luxorstandard.com/assets/icons/lxr_logo.png",
+    "logo": "https://www.luxorstandard.com/assets/icons/luxor-logo.png",
     "sameAs": [
       "https://x.com/luxor_standard",
       "https://www.instagram.com/luxor_standard/",

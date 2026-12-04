@@ -3,8 +3,9 @@
 import { motion, useMotionValue, useTransform } from 'framer-motion';
 import { LocateFixed } from 'lucide-react';
 import { useRef, useEffect, useState } from 'react';
+import { useLocale } from 'next-intl';
 
-const roadmapData = [
+const roadmapDataEn = [
     {
         era: "Foundation",
         phases: [
@@ -60,7 +61,7 @@ const roadmapData = [
     }
 ];
 
-const eraDetails = [
+const eraDetailsEn = [
     {
         tabLabel: "Era I",
         title: "The Birth and Foundation",
@@ -80,7 +81,7 @@ const eraDetails = [
         description: "This is where the code is written and hardware takes physical shape.",
         phases: [
             { id: 5, name: "Liberty Forge", desc: "The creation of tools and active software development." },
-            { id: 6, name: "Manhattan Engine", desc: "Intensive development of power engineering (the engine of the Autonomous Administrator)." },
+            { id: 6, name: "Manhattan Engine", desc: "Intensive engineering of the engine behind Roosevelt Super Intelligence (RSI)." },
             { id: 7, name: "Gantry Prime", desc: "The support structure; having everything ready on the launch pad." },
             { id: 8, name: "Ironclad Protocol", desc: "System armor; impenetrable Rust security for the token and payments." }
         ]
@@ -115,7 +116,7 @@ const eraDetails = [
         subtitle: "The Singularity",
         description: "The phase where Roosevelt Super Intelligence (RSI) automates processes and the system becomes \"superhuman\".",
         phases: [
-            { id: 17, name: "Turing Point", desc: "The moment when Business Manager autonomy is total and perfect." },
+            { id: 17, name: "Turing Point", desc: "The moment when RSI can run business operations with full autonomy." },
             { id: 18, name: "Olympus Protocol", desc: "The system operates at a higher level, setting its own rules of efficiency." },
             { id: 19, name: "Deep Space Network", desc: "Total and remote connectivity; the system works everywhere, frictionless." },
             { id: 20, name: "Luxor Zenith", desc: "The climax of the ecosystem; the highest point of brand light and value." }
@@ -134,7 +135,111 @@ const eraDetails = [
     }
 ];
 
+const roadmapDataEs = roadmapDataEn.map((era, i) => ({
+    ...era,
+    era: ["Fundación", "Construcción", "Activación", "Expansión", "Dominio", "Futuro"][i],
+}));
+
+const eraDetailsEs = [
+    {
+        tabLabel: "Era I",
+        title: "El nacimiento y la fundación",
+        subtitle: "La idea",
+        description: "Esta fase representa el origen en Salt Lake City y la creación de las bases legales y técnicas.",
+        phases: [
+            { id: 1, name: "Luxor Origin", desc: "El punto de partida, la chispa del ecosistema." },
+            { id: 2, name: "Republic Core", desc: "La creación de la estructura fundamental y de los valores del sistema." },
+            { id: 3, name: "Temple Horizon", desc: "La visión a largo plazo desde Utah, que fija un estándar duradero." },
+            { id: 4, name: "Prominence Point", desc: "El punto de unión (como el ferrocarril): donde todas las ideas se juntan en un solo plan de ejecución." }
+        ]
+    },
+    {
+        tabLabel: "Era II",
+        title: "La forja y la materialización",
+        subtitle: "La construcción",
+        description: "Aquí se escribe el código y el hardware toma forma física.",
+        phases: [
+            { id: 5, name: "Liberty Forge", desc: "La creación de herramientas y el desarrollo activo de software." },
+            { id: 6, name: "Manhattan Engine", desc: "Ingeniería intensiva del motor de Roosevelt Super Intelligence (RSI)." },
+            { id: 7, name: "Gantry Prime", desc: "La estructura de soporte: tener todo listo en la plataforma de lanzamiento." },
+            { id: 8, name: "Ironclad Protocol", desc: "La armadura del sistema: seguridad sólida en Rust para el token y los pagos." }
+        ]
+    },
+    {
+        tabLabel: "Era III",
+        title: "Tracción y flujo vital",
+        subtitle: "La activación financiera",
+        description: "El sistema empieza a moverse: los pagos fluyen por el ecosistema y, cuando se cumplan sus condiciones, USDX empieza a circular.",
+        phases: [
+            { id: 9, name: "Kinetic Flow", desc: "El inicio del movimiento real de capital y de las transacciones automáticas." },
+            { id: 10, name: "Potomac Pulse", desc: "El sistema adquiere un ritmo constante de fuerza e influencia económica." },
+            { id: 11, name: "Liberty Prime", desc: "La libertad financiera y operativa de los usuarios hecha realidad." },
+            { id: 12, name: "Excelsior Rise", desc: "El ascenso imparable: el proyecto empieza a destacar sobre cualquier competencia." }
+        ]
+    },
+    {
+        tabLabel: "Era IV",
+        title: "Expansión global y conectividad",
+        subtitle: "El dominio",
+        description: "El proyecto sale de sus fronteras iniciales para conectar nodos en todo el mundo.",
+        phases: [
+            { id: 13, name: "Vantage", desc: "Un punto estratégico desde el que se domina todo el panorama." },
+            { id: 14, name: "Gran Colombia Axis", desc: "La unión de mercados y la fuerza de la identidad regional integradas al mundo." },
+            { id: 15, name: "Tokyo Neon", desc: "Integración estética y tecnológica de vanguardia (ideal para el despliegue de las gafas inteligentes)." },
+            { id: 16, name: "Citadel Berlin", desc: "La creación de un nodo tecnológico resistente y de vanguardia en el corazón del mundo." }
+        ]
+    },
+    {
+        tabLabel: "Era V",
+        title: "El salto tecnológico",
+        subtitle: "La singularidad",
+        description: "La fase en la que Roosevelt Super Intelligence (RSI) automatiza los procesos y el sistema se vuelve \"sobrehumano\".",
+        phases: [
+            { id: 17, name: "Turing Point", desc: "El momento en que RSI puede operar los negocios con autonomía total." },
+            { id: 18, name: "Olympus Protocol", desc: "El sistema opera a un nivel superior y define sus propias reglas de eficiencia." },
+            { id: 19, name: "Deep Space Network", desc: "Conectividad total y remota: el sistema funciona en cualquier lugar, sin fricción." },
+            { id: 20, name: "Luxor Zenith", desc: "El punto más alto del ecosistema: la máxima luz y valor de la marca." }
+        ]
+    },
+    {
+        tabLabel: "Era VI",
+        title: "El futuro inexplorado",
+        subtitle: "El horizonte",
+        description: "Más allá del éxito comercial, hacia un impacto histórico permanente.",
+        phases: [
+            { id: 21, name: "Tranquility Base", desc: "Aterrizar en un territorio nuevo: paz y estabilidad absolutas en el mercado." },
+            { id: 22, name: "Meridian Unity", desc: "El mundo entero alineado bajo un mismo estándar de eficiencia y unidad." },
+            { id: 23, name: "Event Horizon", desc: "El futuro. El punto donde la tecnología de Luxor cruza los límites de lo conocido para crear una nueva realidad empresarial." }
+        ]
+    }
+];
+
+const UI = {
+    en: {
+        title: "Our Roadmap",
+        subtitle: "The strategic path we envision for the Luxor ecosystem: the LXR utility token, its products and the future modules (Luxor Origin, Excelsior and USDX). Phases are goals, not promises, and may change.",
+        hint: "Drag anywhere to navigate • Scroll on a point to zoom into it",
+        utility: "Utility token",
+        launching: "Launching and Deployment",
+        soon: "Coming soon",
+        detail: (n: number) => `Phase ${n}`,
+    },
+    es: {
+        title: "Nuestra hoja de ruta",
+        subtitle: "El camino estratégico que imaginamos para el ecosistema Luxor: el token de utilidad LXR, sus productos y los módulos futuros (Luxor Origin, Excelsior y USDX). Las fases son objetivos, no promesas, y pueden cambiar.",
+        hint: "Arrastra para navegar • Usa la rueda sobre un punto para acercarte",
+        utility: "Token de utilidad",
+        launching: "Lanzamiento y despliegue",
+        soon: "Próximamente",
+        detail: (n: number) => `Fase ${n}`,
+    },
+};
+
 export default function RoadmapPage() {
+    const isEs = useLocale() === 'es';
+    const roadmapData = isEs ? roadmapDataEs : roadmapDataEn;
+    const eraDetails = isEs ? eraDetailsEs : eraDetailsEn;
+    const ui = UI[isEs ? 'es' : 'en'];
     const containerRef = useRef<HTMLDivElement>(null);
     const [isMounted, setIsMounted] = useState(false);
 
@@ -295,7 +400,7 @@ export default function RoadmapPage() {
                         transition={{ duration: 0.7, delay: 0.1, ease: "easeOut" }}
                         className="text-3xl md:text-4xl lg:text-5xl font-normal tracking-tight mb-4 text-white"
                     >
-                        Our Roadmap
+                        {ui.title}
                     </motion.h1>
                     <motion.p
                         initial={{ opacity: 0, y: 10 }}
@@ -303,7 +408,7 @@ export default function RoadmapPage() {
                         transition={{ duration: 0.7, delay: 0.2, ease: "easeOut" }}
                         className="text-white/60 text-sm md:text-base font-medium tracking-wide mb-2 leading-relaxed"
                     >
-                        Charting the strategic path we envision for our ecosystem, guiding the future of our Utility Tokens, Asset Tokens, Real World Assets, and Stablecoin.
+                        {ui.subtitle}
                     </motion.p>
                     <motion.p
                         initial={{ opacity: 0, y: 10 }}
@@ -311,7 +416,7 @@ export default function RoadmapPage() {
                         transition={{ duration: 0.7, delay: 0.3, ease: "easeOut" }}
                         className="text-blue-400/80 text-[9px] md:text-[10px] font-medium tracking-wide mt-4"
                     >
-                        Drag anywhere to navigate • Scroll on a point to zoom into it
+                        {ui.hint}
                     </motion.p>
                 </div>
             </div>
@@ -405,7 +510,7 @@ export default function RoadmapPage() {
                                                                     />
                                                                 </div>
                                                                 <span className="text-sm md:text-base font-medium text-white/40 whitespace-nowrap">
-                                                                    Utility token
+                                                                    {ui.utility}
                                                                 </span>
                                                             </div>
                                                             <div className="flex flex-col items-center gap-2">
@@ -454,7 +559,7 @@ export default function RoadmapPage() {
                                                                 05/01/2026 - 05/30/2026
                                                             </span>
                                                             <span className="text-xs md:text-sm font-medium text-blue-400/60 tracking-wider whitespace-nowrap">
-                                                                Launching and Deployment
+                                                                {ui.launching}
                                                             </span>
                                                         </div>
                                                     </div>
@@ -468,7 +573,7 @@ export default function RoadmapPage() {
                                                                 className="w-full h-full object-contain mix-blend-screen opacity-90"
                                                             />
                                                             <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-5xl md:text-8xl font-normal text-cyan-200 drop-shadow-[0_0_30px_rgba(59,130,246,0.8)] whitespace-nowrap tracking-wider z-20">
-                                                                Coming soon
+                                                                {ui.soon}
                                                             </span>
                                                         </div>
                                                     </div>
@@ -592,22 +697,20 @@ export default function RoadmapPage() {
                                 <motion.div
                                     initial={{ opacity: 0, y: 20 }}
                                     animate={{ opacity: 1, y: 0 }}
-                                    className="w-full mt-12 md:mt-16 p-6 md:p-16 bg-white rounded-[30px] md:rounded-[40px] border border-gray-100 shadow-[0_20px_60px_rgba(0,0,0,0.05)] flex flex-col items-center min-h-[600px] md:min-h-[800px] relative overflow-hidden"
+                                    className="w-full mt-12 md:mt-16 p-6 md:p-16 bg-white rounded-[30px] md:rounded-[40px] border border-gray-100 shadow-[0_20px_60px_rgba(0,0,0,0.05)] flex flex-col items-center relative overflow-hidden"
                                 >
                                     {/* Decoración sutil de fondo */}
                                     <div className="absolute top-0 right-0 w-[200px] md:w-[400px] h-[200px] md:h-[400px] bg-gradient-to-bl from-blue-50 to-transparent rounded-bl-full pointer-events-none opacity-50" />
                                     
                                     <div className="relative z-10 w-full max-w-5xl flex flex-col items-center text-center">
-                                        <span className="text-blue-500 text-xs md:text-sm font-bold tracking-widest uppercase mb-4">Phase {activePhase} Detail</span>
+                                        <span className="text-blue-500 text-xs md:text-sm font-bold tracking-widest uppercase mb-4">{ui.detail(activePhase)}</span>
                                         <h3 className="text-3xl md:text-5xl lg:text-6xl font-light text-gray-900 mb-8 md:mb-12 tracking-tight">
                                             {eraDetails[activeEraTab].phases.find(p => p.id === activePhase)?.name}
                                         </h3>
                                         
-                                        {/* Espacio reservado para el contenido */}
-                                        <div className="w-full h-[300px] md:h-[500px] border-2 border-dashed border-gray-200 rounded-[24px] md:rounded-[30px] flex flex-col items-center justify-center text-gray-400 bg-gray-50/50 gap-4 p-6">
-                                            <p className="text-lg md:text-xl font-medium">Contenido Extendido de la Fase</p>
-                                            <p className="text-xs md:text-sm">Aquí insertaremos los párrafos largos, imágenes de demostración, renders o mockups.</p>
-                                        </div>
+                                        <p className="max-w-3xl text-lg md:text-2xl font-light text-gray-600 leading-relaxed">
+                                            {eraDetails[activeEraTab].phases.find(p => p.id === activePhase)?.desc}
+                                        </p>
                                     </div>
                                 </motion.div>
                             )}

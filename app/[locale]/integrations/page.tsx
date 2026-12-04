@@ -1,20 +1,19 @@
 import React from 'react';
 import { getTranslations } from 'next-intl/server';
 
-export const dynamic = 'force-static';
 
 // Static integrations for an informative landing page
 const staticIntegrations = [
     {
         id: 'luxor-pay-pos',
-        title: 'Luxor Pay POS',
-        description: 'Next-generation point of sale system integrated with Solana Pay.',
+        title: { en: 'Luxor Pay POS', es: 'Luxor Pay POS' },
+        description: { en: 'Point of sale system integrated with Solana Pay, in development.', es: 'Sistema de punto de venta integrado con Solana Pay, en desarrollo.' },
         imageUrl: '/images/token-dark.png'
     },
     {
         id: 'intelligent-glasses-v1',
-        title: 'Intelligent Glasses',
-        description: 'Augmented reality glasses with real-time blockchain tracking.',
+        title: { en: 'Intelligent Glasses', es: 'Gafas inteligentes' },
+        description: { en: 'Smart glasses connected to Roosevelt Super Intelligence (RSI), in development.', es: 'Gafas inteligentes conectadas a Roosevelt Super Intelligence (RSI), en desarrollo.' },
         imageUrl: '/images/token-dark.png'
     }
 ];
@@ -23,6 +22,7 @@ export default async function IntegrationsPage({ params }: { params: Promise<{ l
     const { locale } = await params;
     const t = await getTranslations({ locale, namespace: 'IntegrationsPage' });
     const integrations = staticIntegrations;
+    const L = locale === 'es' ? 'es' : 'en';
 
     return (
         <div className="min-h-screen bg-black flex flex-col items-center px-6 relative overflow-hidden font-sans pt-32 pb-24">
@@ -46,7 +46,7 @@ export default async function IntegrationsPage({ params }: { params: Promise<{ l
             <div className="max-w-7xl w-full relative z-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {integrations.length === 0 ? (
                     <div className="col-span-full text-center py-20 border border-white/5 bg-white/5 rounded-3xl">
-                         <p className="text-white/40 uppercase tracking-widest text-sm">No active integrations found.</p>
+                         <p className="text-white/40 uppercase tracking-widest text-sm">{L === 'es' ? 'No hay integraciones activas.' : 'No active integrations found.'}</p>
                     </div>
                 ) : (
                     integrations.map((item: any) => (
@@ -58,19 +58,19 @@ export default async function IntegrationsPage({ params }: { params: Promise<{ l
                             <div className="aspect-video w-full overflow-hidden border-b border-white/5">
                                 <img 
                                     src={item.imageUrl || '/images/token-dark.png'} 
-                                    alt={item.title} 
+                                    alt={item.title[L]} 
                                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                                 />
                             </div>
                             <div className="p-8 flex flex-col flex-grow">
                                 <h3 className="text-2xl text-white font-medium mb-4 group-hover:text-[#a5bde0] transition-colors">
-                                    {item.title}
+                                    {item.title[L]}
                                 </h3>
                                 <p className="text-white/40 text-sm font-light leading-relaxed mb-8 flex-grow">
-                                    {item.description}
+                                    {item.description[L]}
                                 </p>
                                 <div className="flex items-center text-[#a5bde0] font-bold text-[10px] tracking-[0.3em] uppercase mt-auto">
-                                    <span>Explore integration</span>
+                                    <span>{L === 'es' ? 'Ver integración' : 'Explore integration'}</span>
                                     <svg className="ml-2 w-4 h-4 transform group-hover:translate-x-2 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
                                     </svg>

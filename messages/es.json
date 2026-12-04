@@ -70,7 +70,7 @@
                     "desc": "Una vez que tengas LXR, podrás utilizarlo para acceder a las aplicaciones, productos y servicios disponibles dentro del ecosistema."
                 }
             ],
-            "outro": "LXR — One token. One ecosystem. A new digital economy."
+            "outro": "LXR: un token, un ecosistema, una nueva economía digital."
         },
         "cta": {
             "title": "LXR se lanza en enero de 2027",
@@ -124,7 +124,7 @@
                 "id": "engineering",
                 "name": "Desarrollador Full Stack",
                 "role": "Ingeniería de Producto",
-                "headline": "Full stack developer",
+                "headline": "Desarrollador full stack",
                 "description": "Construye aplicaciones listas para producción — desde la experiencia web hasta herramientas internas e integraciones.",
                 "initials": "FS",
                 "accentFrom": "#0f172a",
@@ -227,7 +227,7 @@
     },
     "Common": {
         "connectWallet": "Conectar Billetera",
-        "luxor_economy": "Economía Luxor",
+        "luxor_economy": "Luxor Standard",
         "dev_tag": "Ecosistema en Desarrollo",
         "ca_copied": "¡Dirección del Contrato Copiada!"
     },
@@ -239,7 +239,7 @@
         "about": "Sobre Luxor",
         "privacy": "Privacidad",
         "terms": "Condiciones",
-        "copyright": "creado con amor",
+        "copyright": "Todos los derechos reservados.",
         "col_biz_title": "Negocios",
         "col_biz_desc": "Acepta LUXOR en tu comercio y expande tus cobros.",
         "col_tech_title": "Datos Técnicos",
@@ -540,7 +540,7 @@
         "spanish": "Español",
         "bilingual": "Bilingüe",
         "us_latam": "Estados Unidos y Latinoamérica",
-        "full_part_time": "Full-time / Part-time",
+        "full_part_time": "Tiempo completo / Medio tiempo",
         "dept_blockchain": "Blockchain y Smart Contracts",
         "dept_ai": "Superinteligencia (SI)",
         "dept_product": "Producto y Fintech",
@@ -549,7 +549,7 @@
         "dept_ceo_staff": "Equipo del CEO y Alto Rendimiento",
         "jobs": {
             "lead_solana": {
-                "title": "Lead Solana / Rust Developer",
+                "title": "Desarrollador Líder Solana / Rust",
                 "desc": "El arquitecto de nuestros programas. Se encargará de la seguridad de los smart contracts en Anchor, la integración del protocolo RWA (oráculos, colaterales) y la optimización de los fees y el rendimiento de nuestros 3 tokens."
             },
             "senior_solana": {
@@ -565,7 +565,7 @@
                 "desc": "Encargado de la lógica de los agentes autónomos. Experto en frameworks como LangChain, CrewAI o Autogen, fine-tuning de modelos y la arquitectura de toma de decisiones de RSI."
             },
             "backend_mlops": {
-                "title": "Backend & MLOps Engineer",
+                "title": "Ingeniero Backend y MLOps",
                 "desc": "El programador que conectará RSI con nuestras bases de datos, APIs de pago y servidores seguros. Alguien fuerte en Python o Rust que asegure que el 'cerebro' responda rápido y no se caiga."
             },
             "senior_fullstack_payments": {
@@ -573,7 +573,7 @@
                 "desc": "Alguien con experiencia previa en pasarelas tradicionales (Stripe) o cripto (Solana Pay). Su foco será la estabilidad de las transacciones, manejo de webhooks y la eliminación de errores de red (como códigos 403)."
             },
             "mobile_wallet": {
-                "title": "Mobile / Wallet Developer",
+                "title": "Desarrollador Móvil / Wallet",
                 "desc": "Experto en React Native o Flutter con fuertes conocimientos de criptografía local, gestión de llaves privadas (non-custodial) y firmas de transacciones en Solana."
             },
             "frontend_uiux_web3": {
@@ -593,11 +593,11 @@
                 "desc": "Para la identidad visual diaria, memes de alto nivel (clave en Solana), infografías de los RWA y las interfaces de los anuncios."
             },
             "community_manager_collabs": {
-                "title": "Community Manager & Collabs Lead (Discord / X)",
+                "title": "Community Manager y Líder de Colaboraciones (Discord / X)",
                 "desc": "El ecosistema de Solana vive en X (Twitter) y Discord. Necesitas a alguien experto en mantener la comunidad activa, organizar AMAs, y cerrar colaboraciones con otros proyectos o comunidades del ecosistema."
             },
             "growth_hacker": {
-                "title": "Growth Hacker / Paid Media Specialist",
+                "title": "Especialista en Growth y Publicidad Digital",
                 "desc": "Especialista en pauta digital, SEO y estrategias de guerrilla marketing para atraer liquidez y usuarios tanto a la pasarela de pagos como al token utilitario."
             },
             "legal_counsel": {
@@ -652,6 +652,10 @@
         "luxOrigin": {
             "title": "Luxor Origin (LXRO) | Token futuro",
             "description": "Luxor Origin (LXRO) es un token futuro del ecosistema Luxor, actualmente en diseño. Todavía no existe ningún token LXRO."
+        },
+        "airdrop": {
+            "title": "Airdrop comunitario de LXR | Luxor Standard",
+            "description": "Cómo funciona el airdrop comunitario de LXR: en Streamflow, financiado desde el vault #3 del multisig, un reclamo por persona, sin compra."
         }
     },
     "Legal": {
@@ -690,8 +694,12 @@
             "security_title": "Seguridad y legal",
             "onchain_title": "On-chain",
             "company_title": "Empresa",
-            "support": "Soporte técnico",
-            "suggestions": "Sugerencias"
+            "support": "Soporte",
+            "contact": "General",
+            "partners": "Alianzas",
+            "press": "Prensa",
+            "security": "Reportes de seguridad",
+            "airdrop": "Airdrop (Streamflow)"
         }
     }
 }

@@ -1,3 +1,4 @@
+import { EMAIL } from '@/lib/contact';
 /**
  * Legal pages content (Terms, Privacy, Disclaimer, Risks).
  *
@@ -22,7 +23,8 @@ export const COMPANY = {
     name: 'Luxor Intelligence LLC',
     state: 'Utah',
     address: '470 W 200 N, Salt Lake City, UT 84103, USA',
-    email: 'services@byluxor.com',
+    email: EMAIL.legal,
+    privacyEmail: EMAIL.privacy,
     mint: 'LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM',
     multisig: 'DEAhLQAFp39AvE5eiU47CRfPCnbjW9AW9Yjov5qDDXtC',
 };
@@ -86,7 +88,7 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
             summary: `This policy explains what personal data ${C.name} collects through this website and the LXR private sale, why, and what rights you have.`,
             sections: [
                 { heading: '1. Controller', paragraphs: [
-                    `${C.name}, ${C.address}. Contact for privacy matters: ${C.email}.`,
+                    `${C.name}, ${C.address}. Contact for privacy matters: ${C.privacyEmail}.`,
                 ]},
                 { heading: '2. Data we collect', paragraphs: [
                     `Contact data you send us (name, email, messages) and, if you subscribe, your newsletter email.`,
@@ -237,7 +239,7 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
             summary: `Esta política explica qué datos personales recoge ${C.name} a través de esta web y de la venta privada de LXR, para qué y qué derechos tienes.`,
             sections: [
                 { heading: '1. Responsable', paragraphs: [
-                    `${C.name}, ${C.address}. Contacto para temas de privacidad: ${C.email}.`,
+                    `${C.name}, ${C.address}. Contacto para temas de privacidad: ${C.privacyEmail}.`,
                 ]},
                 { heading: '2. Datos que recogemos', paragraphs: [
                     `Datos de contacto que nos envías (nombre, email, mensajes) y, si te suscribes, tu email para el boletín.`,

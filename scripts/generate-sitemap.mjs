@@ -13,6 +13,7 @@ const staticSections = [
     '/excelsior',
     '/intelligent-glasses',
     '/lux-origin',
+    '/airdrop',
     '/luxor',
     '/luxor-pay',
     '/roadmap',

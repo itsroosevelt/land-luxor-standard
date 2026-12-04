@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
+import { EMAIL } from '@/lib/contact';
 import { useTranslations, useLocale } from 'next-intl';
 import { ChevronDown, Briefcase, MapPin, Clock, ArrowRight, Globe, ArrowLeft, Heart } from 'lucide-react';
 import { JOBS_DATA } from '@/lib/jobs-data';
@@ -29,7 +30,7 @@ export default function CareersPage() {
     });
 
     const getGmailLink = (jobTitle: string) => {
-        const email = 'hr@byluxor.com';
+        const email = EMAIL.careers;
         const subject = activeLocale === 'es' 
             ? `Postulación: ${jobTitle}` 
             : `Application: ${jobTitle}`;
@@ -380,7 +381,7 @@ export default function CareersPage() {
                     ) : (
                         <div className="text-center py-16 text-gray-400">
                             <Briefcase className="w-12 h-12 mx-auto mb-4 text-gray-200" />
-                            <p className="text-sm font-medium">No open positions matching your filters.</p>
+                            <p className="text-sm font-medium">{activeLocale === 'es' ? 'No hay vacantes con estos filtros.' : 'No open positions matching your filters.'}</p>
                         </div>
                     )}
                 </div>

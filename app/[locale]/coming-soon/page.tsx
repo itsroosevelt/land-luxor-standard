@@ -2,11 +2,13 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
+import { Link } from '@/i18n/routing';
 
 export default function ComingSoonPage() {
     const t = useTranslations('Navbar');
     const c = useTranslations('Common');
+    const es = useLocale() === 'es';
 
     return (
         <div className="min-h-screen bg-black flex items-center justify-center px-6 relative overflow-hidden">
@@ -47,12 +49,12 @@ export default function ComingSoonPage() {
                     transition={{ delay: 1.5, duration: 1 }}
                     className="mt-12"
                 >
-                    <a 
-                        href="/" 
+                    <Link
+                        href="/"
                         className="inline-flex items-center gap-2 group px-6 py-3 bg-white/5 hover:bg-white/10 border border-white/10 rounded-full text-white/70 hover:text-white transition-all duration-300"
                     >
-                        <span className="text-xs uppercase tracking-widest font-bold">Return Home</span>
-                    </a>
+                        <span className="text-xs uppercase tracking-widest font-bold">{es ? 'Volver al inicio' : 'Back to home'}</span>
+                    </Link>
                 </motion.div>
             </div>
         </div>

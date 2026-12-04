@@ -1,5 +1,6 @@
 import React from 'react';
-import { Send, FileText, Layers, Search } from 'lucide-react';
+import { FileText, Layers, Search } from 'lucide-react';
+import { TelegramIcon } from '@/lib/social-icons';
 
 export interface SocialLink {
     icon: React.ReactNode;
@@ -19,7 +20,7 @@ export function getSocialLinks(docsLabel = 'Docs'): SocialLink[] {
             href: 'https://x.com/luxor_standard',
             name: 'X',
         },
-        { icon: <Send size={18} />, href: 'https://t.me/luxorstandard', name: 'Telegram' },
+        { icon: <TelegramIcon size={18} />, href: 'https://t.me/luxorstandard', name: 'Telegram' },
         {
             icon: (
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">

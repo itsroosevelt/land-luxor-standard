@@ -2,10 +2,12 @@
 
 import React from 'react';
 import { motion } from 'framer-motion';
-import { useTranslations } from 'next-intl';
+import { useTranslations, useLocale } from 'next-intl';
+import { Link } from '@/i18n/routing';
 
 export default function IntelligentGlassesClient() {
     const t = useTranslations('Footer');
+    const es = useLocale() === 'es';
 
     return (
         <div className="min-h-screen bg-black flex items-center justify-center px-6 relative overflow-hidden font-sans">
@@ -17,13 +19,13 @@ export default function IntelligentGlassesClient() {
                     animate={{ opacity: 1, scale: 1 }}
                     transition={{ duration: 1.5, ease: [0.19, 1, 0.22, 1] }}
                 >
-                    <span className="text-purple-500 font-bold uppercase tracking-[0.3em] text-[10px] mb-8 block">Hardware Evolution</span>
+                    <span className="text-purple-500 font-bold uppercase tracking-[0.3em] text-[10px] mb-8 block">{es ? 'Hardware en desarrollo' : 'Hardware in development'}</span>
                     <h1 className="text-white text-5xl md:text-7xl lg:text-8xl font-medium tracking-tighter leading-[1.05]">
                         {t('link_glasses')} <br/> 
-                        <span className="text-white/20">Coming Soon.</span>
+                        <span className="text-white/20">{es ? 'Próximamente.' : 'Coming soon.'}</span>
                     </h1>
                     <p className="mt-8 text-white/40 text-sm md:text-base font-light max-w-lg mx-auto leading-relaxed">
-                        Integrating vision with intelligence. Our smart glasses will be the window to the Luxor Economy.
+                        {es ? 'Visión y superinteligencia juntas. Nuestras gafas inteligentes se conectarán a Roosevelt Super Intelligence (RSI) y al ecosistema Luxor Standard.' : 'Vision and super intelligence together. Our smart glasses will connect to Roosevelt Super Intelligence (RSI) and the Luxor Standard ecosystem.'}
                     </p>
                 </motion.div>
 
@@ -33,9 +35,9 @@ export default function IntelligentGlassesClient() {
                     transition={{ delay: 1, duration: 1.2 }}
                     className="mt-16"
                 >
-                    <a href="/" className="px-8 py-3 bg-white/5 border border-white/10 rounded-full text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium text-xs tracking-widest uppercase">
-                        Return Home
-                    </a>
+                    <Link href="/" className="px-8 py-3 bg-white/5 border border-white/10 rounded-full text-white/70 hover:text-white hover:bg-white/10 transition-all font-medium text-xs tracking-widest uppercase">
+                        {es ? 'Volver al inicio' : 'Back to home'}
+                    </Link>
                 </motion.div>
             </div>
         </div>

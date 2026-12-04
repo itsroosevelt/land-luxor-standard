@@ -2,9 +2,11 @@
 import { useState, useRef, useEffect } from 'react';
 import { motion, AnimatePresence, useInView } from 'framer-motion';
 import { Play, Volume2, VolumeX } from 'lucide-react';
+import { useLocale } from 'next-intl';
 
 export function VideoFacade({ videoId, title, autoPlay = false }: { videoId: string, title: string, autoPlay?: boolean }) {
     const [isPlaying, setIsPlaying] = useState(autoPlay);
+    const es = useLocale() === 'es';
     const iframeRef = useRef<HTMLIFrameElement>(null);
     const containerRef = useRef<HTMLDivElement>(null);
     const [videoPlaying, setVideoPlaying] = useState(autoPlay);
@@ -171,7 +173,7 @@ export function VideoFacade({ videoId, title, autoPlay = false }: { videoId: str
                         className="absolute top-0 left-0 pointer-events-none z-50 flex items-center justify-center gap-2 bg-white text-black pl-4 pr-5 py-2.5 rounded-full shadow-[0_16px_40px_rgba(0,0,0,0.5)] font-semibold tracking-tight text-[15px] whitespace-nowrap"
                     >
                         <Play size={15} fill="currentColor" />
-                        <span>Watch video</span>
+                        <span>{es ? 'Ver video' : 'Watch video'}</span>
                     </motion.div>
                 )}
             </AnimatePresence>

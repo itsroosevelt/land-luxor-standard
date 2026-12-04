@@ -282,7 +282,7 @@ export default function Navbar() {
                             <div className="flex-shrink-0">
                                 <Link href="/" className="flex items-center gap-2 group">
                                     <Image
-                                        src="/assets/icons/esfera.png"
+                                        src="/assets/icons/luxor-logo.png"
                                         alt="Luxor Standard Logo"
                                         width={32}
                                         height={32}
