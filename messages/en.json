@@ -1,10 +1,83 @@
 {
     "HomePage": {
-        "title": "The utility token of the Luxor ecosystem",
-        "subtitle": "Pay for and access Roosevelt Super Intelligence, Royalty, Sterling Pay and RSI Glasses with one token. Standard Token-2022, controlled by a 4-of-6 multisig and verifiable on-chain.",
-        "cta_main": "View the LXR token",
-        "cta_secondary": "Join the community",
-        "eyebrow": "Luxor Standard ($LXR) on Solana"
+        "title": "Luxor Equals Intelligence,\nFinance, and Web3 Security",
+        "subtitle": "Luxor Standard ($LXR) is the native utility token of the Luxor Intelligence ecosystem. Designed to maximize accessibility in the decentralized economy, $LXR serves as the preferred vehicle for payments and fees, unlocking significant discounts and exclusive access across the platform's core pillars: the Roosevelt Super Intelligence analytics suite, Royalty's financial services, and Sterling Pay's multisig and payment infrastructure, with a growing portfolio of new applications on the way.",
+        "cta_main": "Tokenomics",
+        "cta_secondary": "Read the Whitepaper",
+        "eyebrow": "",
+        "slogan": "Luxor · One Token · One Ecosystem · A future for all",
+        "innovation": {
+            "title": "What exactly is Luxor?",
+            "p1": "Luxor (LXR) is a utility token that functions as the access key to the Luxor Ecosystem.",
+            "p2": "The ecosystem brings together applications, services, and tools designed to help individuals, entrepreneurs, businesses, and enterprises access a new digital economy with more efficient and accessible products and services.",
+            "p3": "LXR connects the user with the different solutions of the ecosystem: Roosevelt super intelligence, Royalty (our crypto wallet and financial app), Sterling Pay (crypto payments with multisig, token launcher and POS), business services, and future applications."
+        },
+        "philosophy": {
+            "title": "What is Luxor used for?",
+            "subtitle": "LXR allows you to access and use the different applications and services of the Luxor Ecosystem.",
+            "intro": "With Luxor you can:",
+            "items": [
+                {
+                    "title": "",
+                    "desc": "Access ecosystem products and services at more efficient prices."
+                },
+                {
+                    "title": "",
+                    "desc": "Use Royalty, our crypto wallet and financial app (in development)."
+                },
+                {
+                    "title": "",
+                    "desc": "Pay with LXR inside the Luxor applications, with prices set in dollars and gas paid by Luxor."
+                },
+                {
+                    "title": "",
+                    "desc": "Use Roosevelt super intelligence for personal and business use (in development)."
+                },
+                {
+                    "title": "",
+                    "desc": "Create, manage, and scale projects and businesses through our digital tools."
+                },
+                {
+                    "title": "",
+                    "desc": "Use Sterling Pay, our crypto payment gateway, POS and token launcher (in development)."
+                },
+                {
+                    "title": "",
+                    "desc": "Get discounts, priority and exclusive access as an LXR holder."
+                },
+                {
+                    "title": "",
+                    "desc": "Use LXR as the utility asset that connects the different Luxor applications and services."
+                }
+            ],
+            "outro": "In short: LXR is the token that gives you access to the ecosystem and its various utilities."
+        },
+        "architecture": {
+            "title": "How to acquire Luxor?",
+            "subtitle": "Luxor can be acquired from any wallet that supports Luxor, is compatible with the Solana network, or any blockchain where the token is deployed.",
+            "intro": "To get LXR:",
+            "items": [
+                {
+                    "title": "1. Create or use a Solana-compatible wallet.",
+                    "desc": "You can use a wallet that allows you to store and operate with SPL tokens."
+                },
+                {
+                    "title": "2. Acquire LXR.",
+                    "desc": "Once the LXR/USDC pool opens on Meteora (planned for the official launch, January 1–5, 2027), you can swap USDC (or any other token, through Jupiter) for LXR from wallets such as Phantom or Royalty. Always check the official address: LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM."
+                },
+                {
+                    "title": "3. Connect your wallet to the Luxor Ecosystem.",
+                    "desc": "Once you have LXR, you can use it to access the applications, products, and services available within the ecosystem."
+                }
+            ],
+            "outro": "LXR — One token. One ecosystem. A new digital economy."
+        },
+        "cta": {
+            "title": "LXR launches in January 2027",
+            "desc": "The token is already live on Solana mainnet. The LXR/USDC pool is planned to open on Meteora at the official launch. Until then, check the official address, the security of the launch and the live on-chain data.",
+            "btn_join": "View the LXR token",
+            "btn_buy": "Live transparency"
+        }
     },
     "IntegrationsPage": {
         "eyebrow": "Ecosystem Expansion",

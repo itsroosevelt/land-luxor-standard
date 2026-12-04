@@ -2,7 +2,7 @@
 
 import Image from 'next/image';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useLocale } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { motion, PanInfo, useAnimationFrame, useMotionValue, useTransform, MotionValue } from 'framer-motion';
 import { ArrowRight, ArrowUpRight, Check, Copy, Cpu, Glasses, Plus, Store, Wallet } from 'lucide-react';
 import { Link } from '@/i18n/routing';
@@ -80,38 +80,15 @@ export function FactsStrip() {
 /* ------------------------------------------------------------------ */
 
 export function WhatIsSection() {
+    const t = useTranslations('HomePage');
     const lang = useLang();
-    const c = lang === 'es'
-        ? {
-            eyebrow: 'Qué es LXR',
-            title: 'Un token para usar todo el ecosistema Luxor',
-            p: [
-                'Luxor Standard (LXR) es el token de utilidad de Luxor Intelligence: la llave de acceso a sus productos y el medio de pago dentro de ellos.',
-                'Con LXR usas Roosevelt Super Intelligence, Royalty, Sterling Pay y las gafas RSI, con precios en dólares y sin preocuparte por el gas, que lo paga Luxor por sus usuarios.',
-                'Es un token Token-2022 estándar en Solana, sin código propio y sin autoridad de congelamiento. Cada poder sobre el token está en un multisig de Squads de 4 de 6 firmas.',
-            ],
-            cta: 'Ver la ficha técnica',
-        }
-        : {
-            eyebrow: 'What LXR is',
-            title: 'One token to use the whole Luxor ecosystem',
-            p: [
-                'Luxor Standard (LXR) is the utility token of Luxor Intelligence: the key to its products and the way to pay inside them.',
-                'With LXR you use Roosevelt Super Intelligence, Royalty, Sterling Pay and RSI Glasses, with dollar prices and no gas to worry about: Luxor pays it for its users.',
-                'It is a standard Token-2022 token on Solana, with no custom code and no freeze authority. Every power over the token sits in a 4-of-6 Squads multisig.',
-            ],
-            cta: 'View the technical sheet',
-        };
     return (
         <Split media={<Image src="/images/philosophy.png" alt="Luxor ecosystem" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />}>
-            <span className={EYEBROW}>{c.eyebrow}</span>
-            <h2 className={`${H2} mb-8`}>{c.title}</h2>
+            <span className={EYEBROW}>{lang === 'es' ? 'Ecosistema Luxor' : 'Luxor Ecosystem'}</span>
+            <h2 className={`${H2} mb-8`}>{t('innovation.title')}</h2>
             <div className="flex flex-col gap-6 max-w-xl">
-                {c.p.map((t) => <p key={t} className={BODY.replace('zinc-400', 'zinc-300')}>{t}</p>)}
+                {(['p1', 'p2', 'p3'] as const).map((k) => <p key={k} className="text-base leading-relaxed text-zinc-300">{t(`innovation.${k}`)}</p>)}
             </div>
-            <Link href="/luxor" className="mt-10 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-blue-300 transition-colors">
-                {c.cta} <ArrowRight size={16} />
-            </Link>
         </Split>
     );
 }
@@ -121,42 +98,26 @@ export function WhatIsSection() {
 /* ------------------------------------------------------------------ */
 
 export function UtilitySection() {
+    const t = useTranslations('HomePage');
     const lang = useLang();
-    const c = lang === 'es'
-        ? {
-            eyebrow: 'Utilidad', title: 'Qué puedes hacer con LXR', intro: 'LXR conecta todas las aplicaciones y servicios de Luxor con un solo activo.',
-            items: [
-                ['Pagar servicios', 'Paga Roosevelt Super Intelligence, Royalty y Sterling Pay con LXR, con precios en dólares.'],
-                ['Olvidarte del gas', 'Dentro de las apps de Luxor, el gas de Solana lo paga Luxor. Solo necesitas LXR.'],
-                ['Descuentos y prioridad', 'Precios más eficientes, prioridad y acceso anticipado a nuevas funciones.'],
-                ['Cobrar en tu negocio', 'Acepta LXR y otros activos con el POS de Sterling Pay cuando esté disponible.'],
-            ],
-            note: 'LXR es un token de utilidad: no da derecho a ganancias, comisiones ni participación en Luxor Intelligence LLC.',
-        }
-        : {
-            eyebrow: 'Utility', title: 'What you can do with LXR', intro: 'LXR connects every Luxor application and service with a single asset.',
-            items: [
-                ['Pay for services', 'Pay for Roosevelt Super Intelligence, Royalty and Sterling Pay with LXR, with prices in dollars.'],
-                ['Forget about gas', 'Inside Luxor apps, Solana gas is paid by Luxor. You only need LXR.'],
-                ['Discounts and priority', 'More efficient prices, priority and early access to new features.'],
-                ['Get paid in your business', 'Accept LXR and other assets with the Sterling Pay POS once it is available.'],
-            ],
-            note: 'LXR is a utility token: it gives no right to profits, fees or ownership in Luxor Intelligence LLC.',
-        };
+    const items = t.raw('philosophy.items') as { desc: string }[];
     return (
         <Split reverse media={<Image src="/images/architecture.png" alt="Luxor architecture" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />}>
-            <span className={EYEBROW}>{c.eyebrow}</span>
-            <h2 className={`${H2} mb-6`}>{c.title}</h2>
-            <p className={`${BODY} text-zinc-300 max-w-xl mb-10`}>{c.intro}</p>
-            <div className="flex flex-col gap-7 max-w-xl">
-                {c.items.map(([t, d]) => (
-                    <div key={t}>
-                        <h3 className="text-base md:text-lg font-semibold text-white tracking-tight">{t}</h3>
-                        <p className={`${BODY} mt-1.5`}>{d}</p>
-                    </div>
-                ))}
+            <span className={EYEBROW}>{lang === 'es' ? 'Ecosistema Luxor' : 'Luxor Ecosystem'}</span>
+            <h2 className={`${H2} mb-8`}>{t('philosophy.title')}</h2>
+            <div className="flex flex-col gap-6 max-w-xl">
+                <p className="text-base leading-relaxed text-zinc-300">{t('philosophy.subtitle')}</p>
+                <p className="text-base leading-relaxed text-zinc-300 font-semibold">{t('philosophy.intro')}</p>
+                <ul className="flex flex-col gap-2.5 pl-2">
+                    {items.map((item) => (
+                        <li key={item.desc} className="flex items-start gap-3">
+                            <span className="mt-[9px] w-1.5 h-1.5 rounded-full bg-white/40 shrink-0" />
+                            <p className="text-sm leading-relaxed text-zinc-400">{item.desc}</p>
+                        </li>
+                    ))}
+                </ul>
+                <p className="text-base leading-relaxed text-white font-semibold">{t('philosophy.outro')}</p>
             </div>
-            <p className="mt-10 text-xs text-white/35 max-w-xl">{c.note}</p>
         </Split>
     );
 }
@@ -166,27 +127,10 @@ export function UtilitySection() {
 /* ------------------------------------------------------------------ */
 
 export function HowToGetSection() {
+    const t = useTranslations('HomePage');
     const lang = useLang();
     const [copied, setCopied] = useState(false);
-    const c = lang === 'es'
-        ? {
-            eyebrow: 'Cómo conseguir LXR', title: 'Tres pasos, desde tu propia wallet',
-            steps: [
-                ['1. Crea una wallet de Solana', 'Phantom, Solflare o Royalty cuando esté disponible. Guarda tu frase semilla fuera de línea y no la compartas nunca.'],
-                ['2. Consigue USDC o SOL', 'Cómpralos en un exchange y envíalos a tu wallet. El pool oficial de LXR es contra USDC.'],
-                ['3. Cambia por LXR', 'Cuando abra el pool en Meteora (enero de 2027), cambia en Meteora o Jupiter. Revisa siempre la dirección del mint.'],
-            ],
-            mint: 'Mint oficial', copy: 'Copiar', copied: 'Copiado', airdrop: 'O recibe LXR gratis en el airdrop comunitario',
-        }
-        : {
-            eyebrow: 'How to get LXR', title: 'Three steps, from your own wallet',
-            steps: [
-                ['1. Create a Solana wallet', 'Phantom, Solflare or Royalty once available. Keep your seed phrase offline and never share it.'],
-                ['2. Get USDC or SOL', 'Buy them on an exchange and send them to your wallet. The official LXR pool is paired with USDC.'],
-                ['3. Swap for LXR', 'When the Meteora pool opens (January 2027), swap on Meteora or Jupiter. Always check the mint address.'],
-            ],
-            mint: 'Official mint', copy: 'Copy', copied: 'Copied', airdrop: 'Or receive LXR for free in the community airdrop',
-        };
+    const items = t.raw('architecture.items') as { title: string; desc: string }[];
     const copy = () => navigator.clipboard.writeText(LXR.mint).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }).catch(() => {});
     return (
         <Split media={
@@ -196,27 +140,22 @@ export function HowToGetSection() {
                 videoClassName="w-full h-full object-cover"
             />
         }>
-            <span className={EYEBROW}>{c.eyebrow}</span>
-            <h2 className={`${H2} mb-10`}>{c.title}</h2>
-            <div className="flex flex-col gap-7 max-w-xl">
-                {c.steps.map(([t, d]) => (
-                    <div key={t}>
-                        <h3 className="text-base md:text-lg font-semibold text-white tracking-tight">{t}</h3>
-                        <p className={`${BODY} mt-1.5`}>{d}</p>
+            <span className={EYEBROW}>{lang === 'es' ? 'Ecosistema Luxor' : 'Luxor Ecosystem'}</span>
+            <h2 className={`${H2} mb-8`}>{t('architecture.title')}</h2>
+            <div className="flex flex-col gap-6 max-w-xl">
+                <p className="text-base leading-relaxed text-zinc-300">{t('architecture.subtitle')}</p>
+                <p className="text-base leading-relaxed text-zinc-300 font-semibold">{t('architecture.intro')}</p>
+                {items.map((item) => (
+                    <div key={item.title}>
+                        <h3 className="text-base font-semibold text-white tracking-tight">{item.title}</h3>
+                        <p className={`${BODY} mt-1.5`}>{item.desc}</p>
                     </div>
                 ))}
-            </div>
-            <div className="mt-10 max-w-xl">
-                <span className="text-xs uppercase tracking-[0.18em] text-white/40">{c.mint}</span>
-                <button type="button" onClick={copy} className="mt-2 w-full flex items-center justify-between gap-4 text-left group">
-                    <code className="font-mono text-sm text-white/85 break-all">{LXR.mint}</code>
-                    <span className="shrink-0 inline-flex items-center gap-1.5 text-xs font-semibold text-white/50 group-hover:text-white">
-                        {copied ? <Check size={14} className="text-emerald-400" /> : <Copy size={14} />} {copied ? c.copied : c.copy}
-                    </span>
+                <button type="button" onClick={copy} className="inline-flex items-center gap-2 text-sm font-semibold text-white/60 hover:text-white w-fit">
+                    {copied ? <Check size={14} className="text-emerald-400" /> : <Copy size={14} />}
+                    {copied ? (lang === 'es' ? 'Dirección copiada' : 'Address copied') : (lang === 'es' ? 'Copiar la dirección oficial' : 'Copy the official address')}
                 </button>
-                <Link href="/airdrop" className="mt-8 inline-flex items-center gap-2 text-sm font-semibold text-white hover:text-blue-300 transition-colors">
-                    {c.airdrop} <ArrowRight size={16} />
-                </Link>
+                <p className="text-base leading-relaxed text-white font-semibold">{t('architecture.outro')}</p>
             </div>
         </Split>
     );
@@ -453,6 +392,7 @@ export function FaqSection() {
 /* ------------------------------------------------------------------ */
 
 export function FinalCta() {
+    const t = useTranslations('HomePage');
     const lang = useLang();
     const es = lang === 'es';
     return (
@@ -465,19 +405,17 @@ export function FinalCta() {
                 className="w-full max-w-4xl mx-auto text-center"
             >
                 <h2 className="text-4xl lg:text-6xl font-semibold text-white mb-10 tracking-tight">
-                    {es ? 'LXR se lanza en enero de 2027' : 'LXR launches in January 2027'}
+                    {t('cta.title')}
                 </h2>
                 <p className="text-zinc-300 text-lg md:text-xl leading-relaxed mb-14 max-w-3xl mx-auto">
-                    {es
-                        ? 'Sigue el lanzamiento en los canales oficiales, revisa la dirección del token y comprueba los datos on-chain en vivo.'
-                        : 'Follow the launch on the official channels, check the token address and verify the live on-chain data.'}
+                    {t('cta.desc')}
                 </p>
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
                     <Link href="/community" className="px-8 py-4 bg-white text-black font-semibold rounded-full hover:bg-zinc-200 transition-colors w-full sm:w-auto">
                         {es ? 'Únete a la comunidad' : 'Join the community'}
                     </Link>
                     <Link href="/luxor" className="px-8 py-4 border border-white/30 text-white font-semibold rounded-full hover:bg-white/5 transition-colors w-full sm:w-auto inline-flex items-center justify-center gap-2">
-                        {es ? 'Ver el token LXR' : 'View the LXR token'} <ArrowUpRight size={16} />
+                        {t('cta.btn_join')} <ArrowUpRight size={16} />
                     </Link>
                 </div>
                 <div className="mt-28 md:mt-36 flex justify-center">
