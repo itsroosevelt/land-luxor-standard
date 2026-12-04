@@ -89,7 +89,7 @@ const eraDetails = [
         tabLabel: "Era III",
         title: "Traction and Vital Flow",
         subtitle: "The Financial Activation",
-        description: "The system starts moving, USDX circulates, and the market feels the impact.",
+        description: "The system starts moving: payments flow through the ecosystem and, once its conditions are met, USDX begins to circulate.",
         phases: [
             { id: 9, name: "Kinetic Flow", desc: "The beginning of real capital movement and automatic transactions." },
             { id: 10, name: "Potomac Pulse", desc: "The system acquires a steady rhythm of power and economic influence." },
@@ -113,7 +113,7 @@ const eraDetails = [
         tabLabel: "Era V",
         title: "The Technological Leap",
         subtitle: "The Singularity",
-        description: "The phase where AI takes control of processes and the system becomes \"superhuman\".",
+        description: "The phase where Roosevelt Super Intelligence (RSI) automates processes and the system becomes \"superhuman\".",
         phases: [
             { id: 17, name: "Turing Point", desc: "The moment when Business Manager autonomy is total and perfect." },
             { id: 18, name: "Olympus Protocol", desc: "The system operates at a higher level, setting its own rules of efficiency." },

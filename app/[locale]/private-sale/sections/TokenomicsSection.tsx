@@ -1,11 +1,20 @@
 'use client';
 
 import React from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
+import { DISTRIBUTION, percentOfSupply } from '@/lib/token/lxr';
+import { getLuxorCopy } from '@/lib/token/copy';
+
+const TEXT_COLOR: Record<string, string> = {
+    'bg-blue-600': 'text-blue-400', 'bg-purple-600': 'text-purple-400', 'bg-indigo-600': 'text-indigo-400', 'bg-pink-600': 'text-pink-400',
+    'bg-yellow-600': 'text-yellow-400', 'bg-green-600': 'text-green-400', 'bg-sky-400': 'text-sky-400', 'bg-orange-600': 'text-orange-400',
+};
 
 export function TokenomicsSection() {
     const t = useTranslations('PrivateSale.tokenomics');
-    const v = useTranslations('LuxorPage.vaults');
+    const locale = useLocale();
+    const vaults = getLuxorCopy(locale).distribution.vaults;
+    const numberLocale = locale === 'es' ? 'es-ES' : 'en-US';
 
     return (
         <section className="py-12 px-6 bg-black">
@@ -29,35 +38,26 @@ export function TokenomicsSection() {
                     </div>
 
                     {/* Items */}
-                    {[
-                        { key: 'reserve', addr: 'CZN6WP6rpDQ2NdURc9txtTJJh2uYBa3E6K4iZTWqbegt', tokens: '810,000,000', pct: '40%', color: 'bg-blue-500', textColor: 'text-blue-400' },
-                        { key: 'investors', addr: 'BQEPJzJNpaUhxZiZYuqJG64oHaJykLoxMQGBfERVJCqc', tokens: '405,000,000', pct: '20%', color: 'bg-indigo-500', textColor: 'text-indigo-400' },
-                        { key: 'foundation', addr: 'FR6mPMN9NegBYkMGsZymuNEXxYQjesQDNsetVTFRh5JG', tokens: '202,500,000', pct: '10%', color: 'bg-purple-500', textColor: 'text-purple-400' },
-                        { key: 'ops_marketing', addr: 'HcYv3HVXi3Qd3B494QUhf7odX6JvABZwao1r7kMLDHXf', tokens: '202,500,000', pct: '10%', color: 'bg-green-500', textColor: 'text-green-400' },
-                        { key: 'founder_lock', addr: '8YtDVK2qC7V8nM1GFqXnic4sANA5FoYBj5dtLePs3zpi', tokens: '182,250,000', pct: '9%', color: 'bg-cyan-500', textColor: 'text-cyan-400' },
-                        { key: 'meteora', addr: 'FEARFtN9VueEFVDCahtoWGu1A8Xdsmr2et3iWqAVo6hg', tokens: '101,250,000', pct: '5%', color: 'bg-pink-500', textColor: 'text-pink-400' },
-                        { key: 'airdrops', addr: 'CziGTVvL8ZSph4xYsxoox52x1aDEX4UxT7HC2Y2TZCVs', tokens: '101,250,000', pct: '5%', color: 'bg-orange-500', textColor: 'text-orange-400' },
-                        { key: 'founder_ops', addr: 'AcurPgkabibbSNPXCtaVZQZcQcAGptkoMzLBbdMzq76d', tokens: '20,250,000', pct: '1%', color: 'bg-rose-500', textColor: 'text-rose-400' },
-                    ].map((item, index) => (
+                    {DISTRIBUTION.map((item, index) => (
                         <div key={index} className="group transition-all duration-300 hover:bg-white/[0.02]">
                             <div className="grid grid-cols-1 md:grid-cols-12 gap-4 items-center px-6 py-4 border-b border-white/5 last:border-0">
                                 <div className="col-span-5 flex items-center gap-4">
                                     <div className={`w-1.5 h-1.5 rounded-full ${item.color}`} />
                                     <div>
-                                        <h3 className="text-sm font-normal text-white">{v(item.key)}</h3>
-                                        <p className="text-white/40 font-light text-[11px] mt-0.5">{v(`${item.key}_desc`)}</p>
+                                        <h3 className="text-sm font-normal text-white">{vaults[item.id].label}</h3>
+                                        <p className="text-white/40 font-light text-[11px] mt-0.5">{vaults[item.id].desc}</p>
                                     </div>
                                 </div>
                                 <div className="col-span-4 hidden md:block">
                                     <p className="text-white/20 font-mono text-[10px] truncate max-w-[200px] ml-auto text-right hover:text-white/40 transition-colors">
-                                        {item.addr}
+                                        {item.address}
                                     </p>
                                 </div>
                                 <div className="col-span-2 text-right">
-                                    <p className={`text-sm font-normal ${item.textColor}`}>{item.tokens}</p>
+                                    <p className={`text-sm font-normal ${TEXT_COLOR[item.color] ?? 'text-white'}`}>{item.amount.toLocaleString(numberLocale)}</p>
                                 </div>
                                 <div className="col-span-1 text-right">
-                                    <p className="text-white text-sm font-normal">{item.pct}</p>
+                                    <p className="text-white text-sm font-normal">{percentOfSupply(item.amount)}%</p>
                                 </div>
                             </div>
                         </div>

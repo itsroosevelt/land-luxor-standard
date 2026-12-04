@@ -7,26 +7,27 @@ import { InfrastructureSection } from './sections/InfrastructureSection';
 import { TechnicalSheetSection } from './sections/TechnicalSheetSection';
 import { TokenomicsSection } from './sections/TokenomicsSection';
 import { VestingSection } from './sections/VestingSection';
-import { ReferralSection } from './sections/ReferralSection';
 import { CommunicationSection } from './sections/CommunicationSection';
 import { RoadmapSection } from './sections/RoadmapSection';
 import { GovernanceDocsSection } from './sections/GovernanceDocsSection';
 import { FaqCtaSection } from './sections/FaqCtaSection';
+import { RiskNotice } from '@/components/legal/RiskNotice';
 
 export default function PrivateSalePage() {
     return (
         <main className="min-h-screen bg-black text-white selection:bg-blue-500/30 font-sans pb-24">
             <HeroSection />
             <HeroDescriptionSection />
+            <RiskNotice className="px-6 pb-16" />
             <InfrastructureSection />
             <TokenomicsSection />
             <GovernanceDocsSection />
             <TechnicalSheetSection />
             <VestingSection />
             <RoadmapSection />
-            <ReferralSection />
             <FaqCtaSection />
             <CommunicationSection />
+            <RiskNotice className="px-6 pt-16" />
         </main>
     );
 }

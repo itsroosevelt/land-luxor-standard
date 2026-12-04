@@ -41,7 +41,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
       title: t('title'),
       description: t('description'),
     },
-    metadataBase: new URL('https://byluxor.com'),
+    metadataBase: new URL('https://www.luxorstandard.com'),
     alternates: {
       canonical: `/${locale}`,
       languages: {

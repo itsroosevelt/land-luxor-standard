@@ -16,8 +16,7 @@ interface HeroProps {
 
 export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) => {
     const locale = useLocale();
-    const badgeText = locale === 'es' ? 'Preventa activa' : 'Presale Now';
-    const presaleDetailText = locale === 'es' ? 'Leer el anuncio' : 'Read the announcement';
+    const badgeText = locale === 'es' ? 'Lanzamiento oficial' : 'Official launch';
     const launchLabel = locale === 'es' ? 'Lanzamiento del token' : 'Token Launch';
     const launchDateText = locale === 'es' ? '1 de enero de 2027 · 11:59 PM (MST)' : 'January 1, 2027 · 11:59 PM (MST)';
 
@@ -129,7 +128,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
 
 
                             <Link
-                                href="/presale"
+                                href="/luxor"
                                 className="mb-5 flex items-center justify-center gap-2 sm:gap-3 whitespace-nowrap opacity-90 transition-opacity hover:opacity-100"
                             >
                                 <span className="inline-flex items-center gap-1.5 text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-blue-400">
@@ -138,9 +137,6 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                                 </span>
                                 <span className="text-[9px] md:text-[10px] uppercase tracking-wider font-bold text-white/80">
                                     $LXR
-                                </span>
-                                <span className="text-[8px] md:text-[9px] text-white/50 uppercase tracking-wider font-medium">
-                                    Nov 1, 2026 — Jan 1, 2027
                                 </span>
                             </Link>
 

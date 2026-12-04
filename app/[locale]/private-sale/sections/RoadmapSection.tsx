@@ -60,9 +60,6 @@ export function RoadmapSection() {
                             >
                                 {/* Center Dot */}
                                 <div className="absolute left-0 md:left-1/2 md:-translate-x-1/2 w-4 h-4 rounded-full bg-black border-2 border-blue-500 z-20 shadow-[0_0_15px_rgba(59,130,246,0.5)]">
-                                    {idx === 0 && (
-                                        <div className="absolute inset-0 rounded-full bg-blue-500 animate-ping opacity-75" />
-                                    )}
                                 </div>
 
                                 {/* Content Panel */}
@@ -79,9 +76,9 @@ export function RoadmapSection() {
 
                                         <div className={`flex items-center gap-3 mb-4 ${idx % 2 === 0 ? 'justify-start' : 'justify-start md:justify-end'}`}>
                                             <span className="text-blue-500 font-mono text-sm tracking-wider">{item.year}</span>
-                                            {idx === 0 && (
+                                            {item.status && (
                                                 <span className="px-3 py-0.5 rounded-full bg-blue-500/10 text-blue-400 text-[10px] uppercase tracking-widest font-medium border border-blue-500/20">
-                                                    {t('status_active')}
+                                                    {item.status}
                                                 </span>
                                             )}
                                         </div>

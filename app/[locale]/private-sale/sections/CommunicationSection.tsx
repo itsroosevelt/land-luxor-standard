@@ -2,6 +2,7 @@
 
 import React from 'react';
 import { useTranslations } from 'next-intl';
+import { Instagram } from 'lucide-react';
 
 export function CommunicationSection() {
     const t = useTranslations('PrivateSale.communication');
@@ -20,7 +21,7 @@ export function CommunicationSection() {
 
                 <div className="flex flex-wrap justify-center gap-16 md:gap-24">
                     {/* X (Twitter) */}
-                    <a href="https://x.com/luxor_lxr" target="_blank" rel="noopener noreferrer" className="group text-center">
+                    <a href="https://x.com/luxor_standard" target="_blank" rel="noopener noreferrer" className="group text-center">
                         <div className="flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                             <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" className="text-white opacity-90 group-hover:opacity-100 transition-opacity">
                                 <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
@@ -40,7 +41,7 @@ export function CommunicationSection() {
                     </a>
 
                     {/* Telegram */}
-                    <a href="https://t.me/+G4yvWM535vE2MjIx" target="_blank" rel="noopener noreferrer" className="group text-center">
+                    <a href="https://t.me/luxorstandard" target="_blank" rel="noopener noreferrer" className="group text-center">
                         <div className="flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
                             <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" className="text-[#229ED9] opacity-90 group-hover:opacity-100 transition-opacity">
                                 <path d="M12 0C5.37 0 0 5.37 0 12s5.37 12 12 12 12-5.37 12-12S18.63 0 12 0zm5.56 8.18l-1.91 9.02c-.14.64-.52.8-.1.54l-2.91-2.15-1.41 1.36c-.16.16-.29.29-.6.29l.21-2.98 5.44-4.92c.24-.21-.05-.33-.37-.12L9.2 12.85l-2.89-.9c-.63-.2-.64-.63.13-.93l11.27-4.35c.52-.19.98.12.85.91z"/>
@@ -49,14 +50,12 @@ export function CommunicationSection() {
                         <span className="block text-[10px] uppercase tracking-[0.2em] text-white/40 group-hover:text-white transition-colors">Telegram</span>
                     </a>
 
-                    {/* YouTube */}
-                    <a href="https://www.youtube.com/@luxor_lxr" target="_blank" rel="noopener noreferrer" className="group text-center">
+                    {/* Instagram */}
+                    <a href="https://www.instagram.com/luxor_standard/" target="_blank" rel="noopener noreferrer" className="group text-center">
                         <div className="flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300">
-                            <svg width="48" height="48" viewBox="0 0 24 24" fill="currentColor" className="text-[#FF0000] opacity-90 group-hover:opacity-100 transition-opacity">
-                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-                            </svg>
+                            <Instagram size={48} className="text-[#E1306C] opacity-90 group-hover:opacity-100 transition-opacity" />
                         </div>
-                        <span className="block text-[10px] uppercase tracking-[0.2em] text-white/40 group-hover:text-white transition-colors">YouTube</span>
+                        <span className="block text-[10px] uppercase tracking-[0.2em] text-white/40 group-hover:text-white transition-colors">Instagram</span>
                     </a>
 
                     {/* Gmail */}

@@ -1,5 +1,6 @@
 'use client';
-import { useTranslations } from 'next-intl';
+
+import { Link } from '@/i18n/routing';import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
 
 export function CTASection() {
@@ -22,19 +23,18 @@ export function CTASection() {
                 </p>
 
                 <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-                    <button 
-                        suppressHydrationWarning
-                        onClick={() => window.open("https://phantom.app/tokens/solana/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM", "_blank")}
+                    <Link
+                        href="/luxor"
                         className="px-8 py-4 bg-white text-black font-bold rounded-full hover:bg-zinc-200 transition-colors w-full sm:w-auto text-center cursor-pointer"
                     >
                         {t('cta.btn_join')}
-                    </button>
-                    <a 
-                        href="http://127.0.0.1:3001/en/luxor"
+                    </Link>
+                    <Link
+                        href="/transparency"
                         className="px-8 py-4 bg-transparent border border-white/30 text-white font-bold rounded-full hover:bg-white/5 transition-colors w-full sm:w-auto inline-block cursor-pointer"
                     >
                         {t('cta.btn_buy')}
-                    </a>
+                    </Link>
                 </div>
 
                 <div className="mt-32 md:mt-48 flex justify-center">

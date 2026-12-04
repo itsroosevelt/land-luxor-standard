@@ -6,11 +6,13 @@ import { useTranslations, useLocale } from 'next-intl';
 import { Globe, Heart } from 'lucide-react';
 import LanguageSwitcher from '../features/LanguageSwitcher';
 import { getSocialLinks } from '@/lib/social-links';
+import { RiskNotice } from '@/components/legal/RiskNotice';
 
 export default function Footer() {
     const t = useTranslations('Navbar');
     const tf = useTranslations('Footer');
     const tc = useTranslations('Common');
+    const tl = useTranslations('Legal');
 
     const socialLinks = getSocialLinks(t('docs'));
 
@@ -31,10 +33,9 @@ export default function Footer() {
             links: [
                 { name: t('team'), href: '/team' },
                 { name: t('roadmap'), href: '/roadmap' },
-                { name: "Whitepaper (Docs)", href: 'https://github.com/admluxorsys/luxor/blob/main/Whitepaper.md', target: '_blank' },
-                { name: "Press & Media", href: '#' },
-                { name: "Education", href: '/education' },
-                { name: "Our Partners", href: '#' },
+                { name: tl('f.token_sheet'), href: '/luxor' },
+                { name: t('community'), href: '/community' },
+                { name: tl('f.careers'), href: '/careers' },
             ]
         },
         {
@@ -42,6 +43,7 @@ export default function Footer() {
             type: 'assets',
             assets: [
                 { name: tf('asset_lxr'), href: '/luxor' },
+                { name: tf('asset_lxro'), href: '/lux-origin' },
                 { name: tf('asset_xls'), href: '/excelsior' },
                 { name: tf('asset_usdx'), href: '/stablecoin' },
             ],
@@ -56,76 +58,56 @@ export default function Footer() {
         {
             title: t('tokenomics'),
             links: [
-                { name: "Total Supply", href: '#' },
-                { name: "Circulating Supply", href: '#' },
-                { name: "Network Contract Address", href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
-                { name: "Public Sale / IDO", href: '#' },
-                { name: "Liquidity Pool", href: '#' },
-                { name: "TGE (Token Generation Event)", href: '#' },
-                { name: "Transaction Fees", href: '#' },
-                { name: "Buy-back & Burn", href: '#' },
+                { name: tl('footer.distribution'), href: '/luxor#distribution' },
+                { name: tl('footer.fee'), href: '/luxor#fee' },
+                { name: tl('footer.emission'), href: '/luxor#emission' },
+                { name: tl('footer.launch'), href: '/luxor#launch-security' },
+                { name: tl('footer.vesting'), href: '/luxor#vesting' },
+                { name: tl('footer.addresses'), href: '/luxor#addresses' },
             ]
         },
         {
             title: t('utility'),
             links: [
-                { name: "Staking & Rewards", href: '/coming-soon' },
-                { name: "AI Premium Access", href: '/coming-soon' },
-                { name: "Hardware Discounts", href: '/coming-soon' },
-                { name: "Governance (DAO)", href: '/coming-soon' },
-                { name: "Cashback for Usage", href: '/coming-soon' },
-                { name: "Suggestions", href: 'mailto:services@byluxor.com' },
+                { name: tl('footer.pay_roosevelt'), href: '/luxor#utility' },
+                { name: tl('footer.pay_royalty'), href: '/luxor#utility' },
+                { name: tl('footer.pay_sterling'), href: '/luxor#utility' },
+                { name: tl('footer.holder_benefits'), href: '/luxor#utility' },
             ]
         },
         {
-            title: "Security & Legal",
+            title: tl('f.security_title'),
             links: [
-                { name: "Technical Audit", href: '#' },
-                { name: "Security Certificates", href: '#' },
-                { name: "Verified Contract", href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
-                { name: "Bug Bounty Program", href: '#' },
-                { name: "Transparency of Funds", href: '#' },
-                { name: "Privacy Policy", href: '/coming-soon' },
-                { name: "Terms of Use", href: '/coming-soon' },
-                { name: "Disclaimer", href: '/coming-soon' },
-                { name: "AML / KYC Policy", href: '/coming-soon' },
+                { name: tl('links.transparency'), href: '/transparency' },
+                { name: tl('links.audit_pending'), href: '/risks' },
+                { name: tl('links.privacy'), href: '/privacy' },
+                { name: tl('links.terms'), href: '/terms' },
+                { name: tl('links.disclaimer'), href: '/disclaimer' },
+                { name: tl('links.risks'), href: '/risks' },
             ]
         },
         {
-            title: "On-Chain Links",
+            title: tl('f.onchain_title'),
             links: [
-                { name: "Solscan (Explorer)", href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
+                { name: "Solscan", href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
+                { name: "Squads (Multisig)", href: 'https://solscan.io/account/DEAhLQAFp39AvE5eiU47CRfPCnbjW9AW9Yjov5qDDXtC', target: '_blank' },
+                { name: "RugCheck", href: 'https://rugcheck.xyz/tokens/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
                 { name: "DexScreener", href: 'https://dexscreener.com/solana/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
-                { name: "Raydium (Swap)", href: 'https://raydium.io/swap/?inputMint=sol&outputMint=LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
-                { name: "Phantom Wallet", href: 'https://phantom.app/', target: '_blank' },
-                { name: "Dial.to (Blinks)", href: 'https://dial.to/?action=solana-action:https://jup.ag/swap/SOL-LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
-                { name: "Jupiter", href: 'https://jup.ag/', target: '_blank' },
+                { name: "Jupiter (Swap)", href: 'https://jup.ag/swap/USDC-LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
                 { name: "Meteora", href: 'https://www.meteora.ag/', target: '_blank' },
-                { name: "Events", href: '/coming-soon' },
-                { name: "Blog", href: '/coming-soon' },
+                { name: "Streamflow", href: 'https://app.streamflow.finance/', target: '_blank' },
+                { name: "Phantom Wallet", href: 'https://phantom.app/', target: '_blank' },
             ]
         },
         {
-            title: "Documentation",
+            title: tl('f.company_title'),
             links: [
-                { name: "Whitepaper", href: 'https://github.com/admluxorsys/luxor/blob/main/Whitepaper.md', target: '_blank' },
-                { name: "API & SDK", href: '/coming-soon' },
-                { name: "Integration Guides", href: '/coming-soon' },
-                { name: "Legal Files", href: '#' },
-                { name: "Github Repository", href: 'https://github.com/admluxorsys/luxor', target: '_blank' },
-            ]
-        },
-        {
-            title: "Company",
-            links: [
-                { name: "Technical Support", href: 'mailto:services@byluxor.com' },
-                { name: "Help Center (FAQ)", href: '/coming-soon' },
-                { name: "Careers", href: '/careers' },
-                { name: "Commercial Contact", href: 'mailto:services@byluxor.com' },
-                { name: "Report an Error", href: 'mailto:services@byluxor.com' },
+                { name: 'Luxor Intelligence LLC', href: '/terms' },
+                { name: tl('f.support'), href: 'mailto:services@byluxor.com' },
+                { name: tl('f.suggestions'), href: 'mailto:services@byluxor.com' },
                 { name: 'services@byluxor.com', href: 'mailto:services@byluxor.com' },
                 { name: '+13859779375', href: 'tel:+13859779375' },
-                { name: '170 S W Temple St, Salt Lake City, UT 84101', href: 'https://maps.google.com/?q=170+S+W+Temple+St,+Salt+Lake+City,+UT+84101', target: '_blank' },
+                { name: '470 W 200 N, Salt Lake City, UT 84103', href: 'https://maps.google.com/?q=470+W+200+N,+Salt+Lake+City,+UT+84103', target: '_blank' },
             ]
         }
     ];
@@ -161,18 +143,16 @@ export default function Footer() {
                             <h3 className="text-white text-lg font-sans font-medium tracking-tight">{tf('newsletter_title')}</h3>
                             <p className="text-white/40 text-xs leading-relaxed">{tf('newsletter_desc')}</p>
                         </div>
-                        <div className="flex gap-2 w-full">
-                            <input
-                                suppressHydrationWarning
-                                type="email"
-                                placeholder={tf('newsletter_placeholder')}
-                                className="bg-white/5 border border-white/10 rounded-full px-5 py-2.5 text-xs focus:outline-none focus:border-white/20 flex-grow transition-colors placeholder:text-white/20"
-                            />
-                            <button 
-                                suppressHydrationWarning
-                                className="bg-white text-black rounded-full px-7 py-2.5 text-xs font-bold hover:bg-white/90 active:scale-95 transition-all shrink-0">
+                        <div className="flex flex-wrap gap-2 w-full">
+                            <a href="https://t.me/luxorstandard" target="_blank" rel="noopener noreferrer" className="bg-white text-black rounded-full px-7 py-2.5 text-xs font-bold hover:bg-white/90 active:scale-95 transition-all">
+                                Telegram
+                            </a>
+                            <a href="https://x.com/luxor_standard" target="_blank" rel="noopener noreferrer" className="border border-white/15 text-white rounded-full px-7 py-2.5 text-xs font-bold hover:border-white/40 transition-all">
+                                X
+                            </a>
+                            <Link href="/community" className="border border-white/15 text-white rounded-full px-7 py-2.5 text-xs font-bold hover:border-white/40 transition-all">
                                 {tf('newsletter_cta')}
-                            </button>
+                            </Link>
                         </div>
                     </div>
                 </div>
@@ -182,9 +162,8 @@ export default function Footer() {
                     {/* Left Side: Slogan */}
                     <div className="lg:w-1/4">
                         <h2 className="text-2xl md:text-3xl font-sans font-medium tracking-tight leading-tight sticky top-24 text-white">
-                            Making <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">Luxor</span> <br />
-                            helpful for <br />
-                            everyone
+                            {tf('slogan_1')} <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">{tf('slogan_2')}</span> <br />
+                            {tf('slogan_3')}
                         </h2>
                     </div>
 
@@ -201,7 +180,7 @@ export default function Footer() {
                                             {section.links.map((link, lIdx) => {
                                                 const isHighlight =
                                                     link.name === tf('eco_rai') ||
-                                                    link.name === 'Roosevelt Intelligence (AI)' ||
+                                                    link.name === 'Roosevelt Super Intelligence (SI)' ||
                                                     link.name === tf('link_autonomous');
                                                 return (
                                                     <li key={lIdx}>
@@ -242,7 +221,7 @@ export default function Footer() {
                                                     {section.ecosystemLinks.map((link, lIdx) => {
                                                         const isHighlight =
                                                             link.name === tf('eco_rai') ||
-                                                            link.name === 'Roosevelt Intelligence (AI)' ||
+                                                            link.name === 'Roosevelt Super Intelligence (SI)' ||
                                                             link.name === tf('link_autonomous');
                                                         return (
                                                             <li key={`eco-${lIdx}`}>
@@ -273,14 +252,16 @@ export default function Footer() {
                                 {tf('accepted_in')}
                             </h4>
                             <div className="flex flex-wrap items-center gap-x-16 gap-y-10">
-                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">PHANTOM</span>
+                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">METEORA</span>
                                 <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">SOLANA</span>
-                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">JUPITER</span>
+                                <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">STREAMFLOW</span>
                                 <span className="text-white/20 text-2xl font-black tracking-tighter hover:text-white transition-colors cursor-default select-none">SQUADS</span>
                             </div>
                         </div>
                     </div>
                 </div>
+
+                <RiskNotice className="pb-12" />
 
                 {/* 4. Bottom Row */}
                 <div className="pt-12 border-t border-white/5 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
@@ -300,8 +281,10 @@ export default function Footer() {
                         <Link href="/products" className="hover:text-white transition-colors">{t('ecosystem')}</Link>
                         <Link href="/privacy" className="hover:text-white transition-colors">{tf('privacy')}</Link>
                         <Link href="/terms" className="hover:text-white transition-colors">{tf('terms')}</Link>
+                        <Link href="/disclaimer" className="hover:text-white transition-colors">{tl('links.disclaimer')}</Link>
+                        <Link href="/risks" className="hover:text-white transition-colors">{tl('links.risks')}</Link>
                         <span className="md:ml-4 flex items-center gap-1">
-                            © 2026 Luxor {tf('copyright')} <Heart className="w-3 h-3 text-red-500 fill-current" />
+                            © 2026 Luxor Intelligence LLC · {tf('copyright')} <Heart className="w-3 h-3 text-red-500 fill-current" />
                         </span>
                     </div>
 

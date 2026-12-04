@@ -4,44 +4,13 @@
         "subtitle": "Luxor Standard ($LXR) is the native utility token of the Luxor Intelligence ecosystem. Designed to maximize accessibility in the decentralized economy, $LXR serves as the preferred vehicle for payments and fees, unlocking significant discounts and exclusive access across the platform's core pillars: the Roosevelt Super Intelligence analytics suite, Royalty's financial services, and Sterling's multisig and payment infrastructure, with a growing portfolio of new applications on the way.",
         "cta_main": "Tokenomics",
         "cta_secondary": "Read the Whitepaper",
-        "features": {
-            "reserve": {
-                "title": "Real-World Backing",
-                "description": "Luxor represents liquidity in a vast ecosystem secured by real-world assets and transparent on-chain governance."
-            },
-            "liquidity": {
-                "title": "Liquidity Engine",
-                "description": "With a supply of 2.025B, LXR facilitates seamless, high-volume transactions across the ecosystem."
-            },
-            "speed": {
-                "title": "Solana Speed & Security",
-                "description": "Leveraging Solana's Token-2022 program for enforceable royalties, secure transfers, and sub-second finality."
-            }
-        },
-        "allocation": {
-            "title": "Transparent Allocation",
-            "description": "Our distribution model ensures long-term sustainability. The vast majority of tokens are held in the secure Squads Multisig vault to support market stability.",
-            "charts": {
-                "luxor_title": "Luxor Distribution (LXR)",
-                "founder": "Founder Allocation",
-                "founder_sub": "4-year Vesting",
-                "operations": "Operations Fund",
-                "operations_sub": "Marketing and development",
-                "holding": "Ecosystem Reserve",
-                "holding_sub": "Rewards and partnerships",
-                "reserve": "Central Reserve",
-                "reserve_sub": "Liquidity backing",
-                "personal": "Personal / Float",
-                "personal_sub": "Direct liquidity"
-            }
-        },
         "eyebrow": "",
         "slogan": "Luxor · One Token · One Ecosystem · A future for all",
         "innovation": {
             "title": "What exactly is Luxor?",
             "p1": "Luxor (LXR) is a utility token that functions as the access key to the Luxor Ecosystem.",
             "p2": "The ecosystem brings together applications, services, and tools designed to help individuals, entrepreneurs, businesses, and enterprises access a new digital economy with more efficient and accessible products and services.",
-            "p3": "LXR connects the user with the different solutions in the ecosystem, including Royalty, our multichain decentralized neobank; USDX, our stablecoin; artificial intelligence tools; corporate services; payment and digital asset infrastructure; and future RWA solutions."
+            "p3": "LXR connects the user with the different solutions of the ecosystem: Roosevelt super intelligence, Royalty (our crypto wallet and financial app), Sterling (crypto payments with multisig, token launcher and POS), business services, and future applications."
         },
         "philosophy": {
             "title": "What is Luxor used for?",
@@ -54,15 +23,15 @@
                 },
                 {
                     "title": "",
-                    "desc": "Use Royalty, our multichain decentralized neobank and its wallet."
+                    "desc": "Use Royalty, our crypto wallet and financial app (in development)."
                 },
                 {
                     "title": "",
-                    "desc": "Access USDX, our stablecoin designed to offer greater stability within the digital economy."
+                    "desc": "Pay with LXR inside the Luxor applications, with prices set in dollars and gas paid by Luxor."
                 },
                 {
                     "title": "",
-                    "desc": "Use artificial intelligence tools for personal and business use."
+                    "desc": "Use Roosevelt super intelligence for personal and business use (in development)."
                 },
                 {
                     "title": "",
@@ -70,11 +39,11 @@
                 },
                 {
                     "title": "",
-                    "desc": "Access our payment infrastructure and create digital assets representing projects or companies."
+                    "desc": "Use Sterling, our crypto payment gateway, POS and token launcher (in development)."
                 },
                 {
                     "title": "",
-                    "desc": "Participate in future Real World Asset (RWA) opportunities within the ecosystem."
+                    "desc": "Get discounts, priority and exclusive access as an LXR holder."
                 },
                 {
                     "title": "",
@@ -94,7 +63,7 @@
                 },
                 {
                     "title": "2. Acquire LXR.",
-                    "desc": "Buy or exchange LXR using a compatible platform or market. Some of the wallets where you will always find it and can download on any device are Phantom or Royalty."
+                    "desc": "Once the LXR/USDC pool opens on Meteora (planned for the official launch, January 1–5, 2027), you can swap USDC (or any other token, through Jupiter) for LXR from wallets such as Phantom or Royalty. Always check the official address: LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM."
                 },
                 {
                     "title": "3. Connect your wallet to the Luxor Ecosystem.",
@@ -103,249 +72,11 @@
             ],
             "outro": "LXR — One token. One ecosystem. A new digital economy."
         },
-        "vital": {
-            "title": "Why is it vital to do this now?",
-            "desc": "The world is at an inflection point. Technology is no longer an option; it's the language of survival. While other regions fragment, the American Hemisphere rises as a beacon of unexplored synergy. For years, the gap between capital and talent has limited our collective potential. Luxor is here to bridge that gap, creating a unified digital infrastructure from Salt Lake City to the farthest corners of the Americas.",
-            "btn": "View models",
-            "items": [
-                {
-                    "title": "A Unified Economic Block",
-                    "desc": "Demographics is destiny. While other global powers face aging populations and stagnation, the Americas pulse with young, digital-native energy. By aligning the US innovation model with talent across the hemisphere, we're not just building a network; we're building the most resilient and dynamic economic block on the planet."
-                },
-                {
-                    "title": "Hemispheric Stability",
-                    "desc": "Security through prosperity. A prosperous hemisphere is a secure hemisphere. Luxor facilitates the flow of digital utility and tools across borders, eradicating the lack of opportunity that breeds instability. We are replacing borders with bridges, ensuring the 'American Dream' of technological progress is a shared reality for everyone in our hemisphere."
-                },
-                {
-                    "title": "Exponential Value Creation",
-                    "desc": "Leveraging AI and Robotics. We are transitioning from an economy of scarcity to one of abundance. Luxor ensures the Americas won't just witness the AI revolution, but lead it. From Silicon Slopes to every city on the continent, we provide the liquidity engine for the skilled workforce and creative minds behind tomorrow's algorithms."
-                }
-            ]
-        },
-        "vision": {
-            "title": "Our Vision",
-            "subtitle": "A Future of Limitless Collaboration",
-            "desc1": "The United States has proven that an ecosystem based on freedom and innovation can generate global wealth with 350 million inhabitants. At Luxor, we ask a bold question: What could this model achieve if integrated with the human potential of the over 650 million inhabitants of Latin America?",
-            "desc2": "We don't simply seek profit; we seek the extension of prosperity to the entire hemisphere. We want to turn Latin America into the ultimate strategic partner, transforming a region of immense potential into a growth engine that doubles the capabilities of the global economy. Imagine a continent where the next tech unicorn is born not only in Silicon Valley but also in the connected minds of Medellín, Mexico City, or Buenos Aires, operating under the same standard of global excellence.",
-            "btn": "Learn more"
-        },
-        "giants": {
-            "title": "Aligned with the Giants of Tomorrow",
-            "desc": "We walk toward the frontier of the possible, inspired by the vision of leaders who are redesigning our species today:",
-            "items": [
-                {
-                    "name": "Markets and Strategy",
-                    "desc": "Future vision on the movements of smart capital.",
-                    "videoId": "_L_OOxgXCTk"
-                },
-                {
-                    "name": "Elon Musk",
-                    "desc": "His quest for an interplanetary humanity teaches us that we shouldn't limit ourselves to earthly borders.",
-                    "videoId": "IgifEgm1-e0"
-                },
-                {
-                    "name": "Economic Perspective",
-                    "desc": "Deep analysis of macroeconomic variables and global technological impact.",
-                    "videoId": "jJBvQdfz1Z0"
-                },
-                {
-                    "name": "Mark Zuckerberg",
-                    "desc": "His focus on global connectivity shows us that the world is a single network.",
-                    "videoId": "gF12Xn3C-0c"
-                },
-                {
-                    "name": "Jensen Huang",
-                    "desc": "His goal is to democratize AI so that any human can be as productive as an entire company.",
-                    "videoId": "hoDYYCyxMuE"
-                },
-                {
-                    "name": "Alejandro Salomón",
-                    "desc": "Visionary entrepreneur discussing the future of digital assets and technological innovation.",
-                    "videoId": "ZWII5oAOt1Y"
-                }
-            ]
-        },
-        "brackets": {
-            "builders": {
-                "badge": "Builders and Freelancers",
-                "title": "Elite Infrastructure",
-                "subtitle": "Your talent deserves an infrastructure at its level.",
-                "btn": "Start building"
-            },
-            "merchants": {
-                "badge": "Merchants and Corporations",
-                "title": "Global Market",
-                "subtitle": "Transform how your company interacts with the global market.",
-                "btn": "Scale now"
-            },
-            "customers": {
-                "badge": "Global Customers",
-                "title": "Premium Access",
-                "subtitle": "Access to abundance and the premium treatment you deserve.",
-                "btn": "Join the elite"
-            }
-        },
-        "join": {
-            "title": "The future isn't watched, it's built.",
-            "subtitle": "Join Luxor, because Luxor is you.",
-            "btn": "Join today"
-        },
-        "pillars": {
-            "title": "Our Vision for the Americas",
-            "desc": "We are building a future defined by AI, advanced robotics, and decentralized utility. Our mission is to dismantle the barriers that have kept economies fragmented for decades. We are the digital bridge for a hemisphere that creates, innovates, and leads.",
-            "items": [
-                {
-                    "title": "A Strong and Unified North America",
-                    "desc": "Strengthening Global Leadership. By fostering a strategic technological alliance across the hemisphere, we ensure the US remains the world's innovation engine, backed by an integrated and resilient supply chain of talent and digital assets."
-                },
-                {
-                    "title": "The Great American Awakening",
-                    "desc": "From Resources to Innovation. We are shifting the continent's focus from exporting raw materials to becoming the world's leading exporter of software, AI, and high-tech solutions. The entire hemisphere is the new frontier of the digital age."
-                },
-                {
-                    "title": "Exponential Value Creation",
-                    "desc": "Abundance as the New Standard. We empower a new generation of builders, entrepreneurs, and visionaries. In the Luxor economy, creating massive value is the rule, not the exception. We provide the tools for those who dare to build tomorrow's infrastructure."
-                }
-            ]
-        },
         "cta": {
-            "title": "Join the Luxor Movement!",
-            "desc": "Are you someone who stays to watch the future happen, or someone who writes it? Luxor is the bridge. We are the catalyst for Latin talent and American innovation capital to converge. We invite you to be part of this new era.",
-            "btn_join": "Join Today",
-            "btn_buy": "View Opportunity"
-        }
-    },
-    "LuxorPage": {
-        "header_eyebrow": "Live Ecosystem Parameters",
-        "title": "Luxor",
-        "subtitle": "The smart core of the Luxor network. Transparent distribution, audited security, and a perpetual growth model.",
-        "distribution_title": "Token Distribution",
-        "distribution_subtitle": "Allocated through sovereign vaults.",
-        "fixed_supply": "Fixed Supply",
-        "genesis_price": "Genesis Price",
-        "stats_fees": "Protocol Fees",
-        "stats_fees_desc": "Fully automated on-chain collection and distribution via Fee Collector.",
-        "stats_safety": "Security Core",
-        "stats_consensus": "3/6 Consensus",
-        "stats_liquidity": "Liquidity",
-        "stats_locked": "Locked 24M",
-        "stats_protocol": "Protocol",
-        "stats_audited": "Audited",
-        "stats_trace": "VIEW SOLSCAN",
-        "stats_cta_eyebrow": "Ready to explore?",
-        "stats_cta_title": "Jupiter Terminal",
-        "stats_burn_title": "Article 3: Fees",
-        "vaults": {
-            "reserve": "Reserve Vault",
-            "reserve_desc": "Central bank for long-term project stability",
-            "investors": "Strategic Investors",
-            "investors_desc": "Allocated for institutional backing and growth",
-            "foundation": "Luxor Foundation",
-            "foundation_desc": "Ecosystem development and grants",
-            "ops_marketing": "Operations & Marketing",
-            "ops_marketing_desc": "Global outreach and platform maintenance",
-            "founder_lock": "Founder Team Lock",
-            "founder_lock_desc": "Locked for 24 months (2 years)",
-            "meteora": "Meteora Launch",
-            "meteora_desc": "Initial liquidity for market entry",
-            "airdrops": "Airdrops & Sales",
-            "airdrops_desc": "Community distribution and liquidity events",
-            "founder_ops": "Founder Ops & Travel",
-            "founder_ops_desc": "Operational movements and strategic travel"
-        },
-        "tech_specs": {
-            "title": "Launch Rules & Technical Specifications",
-            "identity": {
-                "title": "Core Identity",
-                "network": "Network",
-                "standard": "Standard",
-                "decimals": "Decimals",
-                "program_id": "Program ID",
-                "type": "Type",
-                "control": "Control"
-            },
-            "supply": {
-                "title": "Total Supply (Immutable)",
-                "total": "Total Supply",
-                "fixed_note": "Fixed and cannot be modified"
-            },
-            "excelsior": {
-                "title": "What is Excelsior?",
-                "subtitle": "Excelsior is the Smart Contract that controls the LXR token.",
-                "brain": "The brain of the LXR token",
-                "functions": [
-                    "Validate transactions",
-                    "Apply fees",
-                    "Distribute rewards",
-                    "Protect against bots",
-                    "Burn tokens",
-                    "Manage vesting",
-                    "Access control"
-                ]
-            },
-            "fees": {
-                "title": "Fee System (100% On-Chain)",
-                "rule1": "Rule #1: All LXR transactions have fees",
-                "rule2": "Rule #2: Fee Distribution (30/30/40 Split)",
-                "variable": "Variable Fee",
-                "current": "Current Fee",
-                "collector": "Fee Collector",
-                "split_xls": "XLS Vault (Support)",
-                "split_usdx": "USDX Reserve (Backing)",
-                "split_founder": "Founder Team (Ops)"
-            },
-            "usage": {
-                "title": "What can I do with LXR?",
-                "buy_sell": "Buy / Sell (DEX)",
-                "staking": "Staking (Passive Income)",
-                "swap": "Swap (Non-Active)",
-                "rewards": "Receive Rewards",
-                "governance": "Governance (Future)"
-            },
-            "protections": {
-                "title": "Anti-Bot Protections (5 Layers)",
-                "layer1": "Layer 1: Atomic Execution & Bot Tax",
-                "layer1_desc": "Eliminates 70% of simple bots by requiring pool creation and first buy in the same transaction. Failures incur a 50% burn tax.",
-                "layer2": "Layer 2: Economic Scaling (7 Days)",
-                "layer2_phases": [
-                    {
-                        "name": "Phase 1 (0-24h)",
-                        "limit": "Max Wallet 0.5% | Max TX 0.2% | 60s Cooldown"
-                    },
-                    {
-                        "name": "Phase 2 (24-72h)",
-                        "limit": "Max Wallet 1% | Max TX 0.5% | 30s Cooldown"
-                    },
-                    {
-                        "name": "Phase 3 (72h-7d)",
-                        "limit": "Max Wallet 2% | Max TX 1% | 10s Cooldown"
-                    },
-                    {
-                        "name": "Phase 4 (7d+)",
-                        "limit": "No Limits"
-                    }
-                ],
-                "layer3": "Layer 3: Liquidity and Price (5 Minutes)",
-                "layer3_sniper": "Sniper Tax: 99% → 0% linear descent over 5 minutes.",
-                "layer3_slippage": "Slippage Guard: 5% (0-24h) → 10% (24-72h) → 20% (72h-7d).",
-                "layer4": "Layer 4: User Verification",
-                "layer4_desc": "Whitelist (first 30m), .sol name verification, and benefits for Seeker Genesis NFT holders.",
-                "layer5": "Layer 5: Active Monitoring",
-                "layer5_desc": "ML detection, whale monitoring, and manual circuit breaker for critical anomalies."
-            },
-            "economy": {
-                "title": "Tokenomics & Economy",
-                "inflation": "Inflation (2.5% every 5 years)",
-                "burning": "Burning (Manual and Automatic)",
-                "vesting_detail": "Vesting: 10% TGE, 6 months cliff, 24 months linear unlock.",
-                "multisig": "Security & Governance",
-                "multisig_desc": "All vaults are controlled by a Squads Multisig (3-of-6 consensus). No single entity can move funds without approval."
-            }
-        },
-        "fee_items": {
-            "xls": "XLS Vault",
-            "usdx": "USDX Reserve",
-            "founder": "Founder Team Share"
+            "title": "LXR launches in January 2027",
+            "desc": "The token is already live on Solana mainnet. The LXR/USDC pool is planned to open on Meteora at the official launch. Until then, check the official address, the security of the launch and the live on-chain data.",
+            "btn_join": "View the LXR token",
+            "btn_buy": "Live transparency"
         }
     },
     "IntegrationsPage": {
@@ -411,42 +142,6 @@
             }
         ]
     },
-    "RoadmapPage": {
-        "title": "Roadmap",
-        "subtitle": "Our journey to unite Memes and Real Assets.",
-        "p1_phase": "Phase 1: Foundation",
-        "p1_title": "Mainnet Launch",
-        "p1_items": [
-            "Smart Contract Deployment (Tested on Devnet)",
-            "Website V1 Launch",
-            "Community Setup (Telegram/X)",
-            "Initial Distribution to 54 Wallets"
-        ],
-        "p2_phase": "Phase 2: Awareness",
-        "p2_title": "Marketing & Hype",
-        "p2_items": [
-            "Influencer Partnerships",
-            "Meme Contests",
-            "Liquidity Injection on Raydium",
-            "Listing on DexScreener"
-        ],
-        "p3_phase": "Phase 3: Utility",
-        "p3_title": "The Valve Opens",
-        "p3_items": [
-            "First Property Acquisition",
-            "Burn Mechanism Activation (1% Fee)",
-            "Live Treasury Dashboard",
-            "Airdrops for Holders"
-        ],
-        "p4_phase": "Phase 4: Expansion",
-        "p4_title": "Ecosystem Growth",
-        "p4_items": [
-            "Legal Entity Formation (GENIUS Law)",
-            "CEX Listings",
-            "Partnership with Real Estate Firms",
-            "Cross-chain Bridges"
-        ]
-    },
     "Navbar": {
         "home": "Home",
         "luxor": "Luxor",
@@ -477,15 +172,15 @@
             "tok_title_1": "Distribution",
             "tok_desc_1": "Supply allocation",
             "tok_title_2": "Audit",
-            "tok_desc_2": "Security certificates",
+            "tok_desc_2": "Pending, before launch",
             "tok_title_3": "Liquidity",
-            "tok_desc_3": "Proof of locked funds",
+            "tok_desc_3": "Meteora pool and lock",
             "tok_title_4": "Contract",
             "tok_desc_4": "Copy LXR address",
-            "util_title_1": "Staking",
-            "util_desc_1": "Earn LXR rewards",
-            "util_title_2": "Governance",
-            "util_desc_2": "Vote in the DAO",
+            "util_title_1": "Vesting",
+            "util_desc_1": "Streamflow contracts",
+            "util_title_2": "Multisig",
+            "util_desc_2": "Squads, 4 of 6 signatures",
             "util_title_3": "Explorer",
             "util_desc_3": "View on Solscan",
             "intro_desc": "Explore how Luxor is transforming real-world liquidity through advanced blockchain technology.",
@@ -503,9 +198,9 @@
         "github_desc": "Open source code.",
         "holders": "Holders (Orb)",
         "holders_desc": "Token distribution data.",
-        "contract_desc": "7Qm6...dth",
-        "certificates": "Certificates",
-        "certificates_desc": "Trust verification.",
+        "contract_desc": "LXRSE8…GGdM",
+        "certificates": "Official addresses",
+        "certificates_desc": "Verify before sending.",
         "contract_verified": "Verified Contract",
         "contract_verified_desc": "Secure smart contract.",
         "phantom_desc": "Solana Wallet.",
@@ -522,10 +217,13 @@
             "tokens_assigned": "Tokens Assigned",
             "launch": "Launch",
             "multisig_wallet": "Multisig Wallet",
-            "multisig_desc": "Review live fundraising activity on this multisig wallet.",
+            "multisig_desc": "Private sale treasury: Squads vault #23 (4 of 6 signatures).",
             "copy_wallet": "Copy multisig wallet",
             "view_solscan": "View on Solscan"
-        }
+        },
+        "token_cta": "VIEW TOKEN",
+        "transparency": "Transparency",
+        "transparency_desc": "Live on-chain data."
     },
     "Common": {
         "connectWallet": "Connect Wallet",
@@ -536,8 +234,8 @@
     "Footer": {
         "followUs": "Follow Us",
         "slogan_1": "Making",
-        "slogan_2": "LUXOR useful",
-        "slogan_3": "for everyone",
+        "slogan_2": "Luxor",
+        "slogan_3": "useful for everyone",
         "about": "About Luxor",
         "privacy": "Privacy Policy",
         "terms": "Terms of Service",
@@ -557,35 +255,32 @@
         "link_verified": "Verified Contract",
         "link_jupiter": "Jupiter (Swap)",
         "link_certificates": "Certificates",
-        "accepted_in": "Accepted in the ecosystem",
-        "newsletter_title": "Newsletter",
-        "newsletter_desc": "Receive exclusive updates about the Luxor economy.",
+        "accepted_in": "Built with",
+        "newsletter_title": "Join the community",
+        "newsletter_desc": "Announcements are published only on the official channels listed in the LXR token metadata.",
         "newsletter_placeholder": "Your email address",
-        "newsletter_cta": "Subscribe",
-        "link_autonomous": "Roosevelt AI",
+        "newsletter_cta": "All channels",
+        "link_autonomous": "Roosevelt SI",
         "link_glasses": "Smart Glasses",
         "col_assets_title": "Assets",
         "col_ecosystem_subtitle": "Ecosystem",
-        "asset_lxr": "$LXR | Luxor Utility Asset",
-        "asset_xls": "$XLS | Real world Asset",
-        "asset_usdx": "$USDX | Stable Asset",
+        "asset_lxr": "$LXR | Luxor Standard · utility token",
+        "asset_xls": "$XLS | Excelsior · future",
+        "asset_usdx": "$USDX | Stablecoin · future",
         "eco_luxor_pay": "Luxor Pay",
         "eco_royalty": "Royalty Decentralized Institution",
         "eco_glasses": "Intelligent Glasses",
-        "eco_rai": "Roosevelt Intelligence (AI)"
-    },
-    "Donate": {
-        "title": "Support Luxor",
-        "description": "Contribute SOL to the Luxor Treasury and help us build the future of the Solana ecosystem."
+        "eco_rai": "Roosevelt Super Intelligence (SI)",
+        "asset_lxro": "$LXRO | Luxor Origin · in design"
     },
     "PrivateSale": {
         "hero": {
             "title": "Luxor Private Sale",
-            "subtitle": "Exclusive access to the $LXR liquidity engine."
+            "subtitle": "Closed · May 15 – October 31, 2026"
         },
         "description": {
-            "title": "Be Part of the Future",
-            "text": "Secure your stake in the $LXR ecosystem before its official launch. An exclusive opportunity for early contributors looking to drive the utility and growth of the network from its origin.",
+            "title": "Private sale closed",
+            "text": "The LXR private sale ran from May 15 to October 31, 2026 and is now closed. Participants receive their tokens through Streamflow vesting starting January 2, 2027. This page remains available as a reference for participants.",
             "cta_participate": "Participate now",
             "cta_whitepaper": "Technical Details"
         },
@@ -605,14 +300,14 @@
                 {
                     "title": "Advancements and Operability",
                     "points": [
-                        "Core Infrastructure: Main architecture developed and in the final integration phase.",
-                        "Governance Structure: Operational model based on a DAO for transparent management of ecosystem resources.",
-                        "2026 Roadmap: Prepared for the activation of the payment engine and automated services by late May, connecting blockchain technology with real-world operations."
+                        "Token: LXR created on Solana mainnet on December 3, 2026 (Token-2022, no custom program).",
+                        "Custody: treasury and all token authorities in a Squads multisig with 4 of 6 signatures.",
+                        "Next step: official launch planned for January 1–5, 2027, then integration of LXR payments in the Luxor apps."
                     ]
                 },
                 {
                     "title": "Product Ecosystem",
-                    "desc": "We are building the physical and digital layer of our network. We are currently developing the Roosevelt Artificial Intelligence (RAI), accessible through byroosevelt.com. In parallel, we build Luxor Pay (our smart payment gateway) and advanced Smart Glasses. These two products are natively connected and powered by RAI to unify the ecosystem experience."
+                    "desc": "We are building the physical and digital layer of our network. We are currently developing Roosevelt super intelligence (SI), accessible through byroosevelt.com. In parallel, we build Luxor Pay (our smart payment gateway) and advanced Smart Glasses. These products are connected natively to Roosevelt to unify the ecosystem experience."
                 }
             ]
         },
@@ -620,17 +315,17 @@
             "title": "Token Distribution",
             "subtitle": "Detailed allocation of 2,025,000,000 $LXR by strategic category.",
             "supply": "Total Supply",
-            "fixed": "Fixed and non-inflationary"
+            "fixed": "Initial supply · +50,625,000 every 5 years from 2030"
         },
         "governance": {
             "title": "Team and Governance",
-            "text1": "In the early stages, investment is as much in the technology as in the people behind it. Our management team has an extensive track record in blockchain, technological development, and global financial structuring.",
-            "text2": "Luxor operates under the highest standards of technical transparency and legal compliance. Long-term, critical decisions for liquidity contracts will be directed toward a decentralized autonomous organization (DAO).",
+            "text1": "Our team combines experience in blockchain, technology development and financial structuring. Critical decisions over treasury and token authorities require 4 of 6 signatures in the Squads multisig.",
+            "text2": "Luxor publishes its on-chain data and token policies on this website so anyone can verify them. Community governance (DAO) may be evaluated in the future; today every critical decision is taken by the 4-of-6 multisig.",
             "cta_participate": "Participate now"
         },
         "technical": {
             "title": "Technical Documentation",
-            "text": "We don't expect you to read every line of code, but we want you to know the rigorous work is done. Access our public and technical documents for full transparency.",
+            "text": "We publish the token facts, addresses and policies so you can verify them yourself. The security audit is planned before the launch.",
             "whitepaper": "Whitepaper",
             "pitchdeck": "Pitch Deck",
             "audits": "Audits"
@@ -666,8 +361,8 @@
             },
             "rules": {
                 "leadership": {
-                    "title": "Leadership Bonus",
-                    "text": "Activate an <span>initial 10% unlock</span> on January 2, 2027, by surpassing 10 confirmed referrals. The remaining 90% will follow your chosen monthly plan."
+                    "title": "Leadership Bonus (closed)",
+                    "text": "Participants who reached more than 10 confirmed referrals during the sale receive an <span>initial 10% unlock</span> on January 2, 2027. The remaining 90% follows their chosen monthly plan. The referral program ended with the sale on October 31, 2026."
                 },
                 "segmentation": {
                     "title": "Participation Segmentation",
@@ -676,7 +371,11 @@
                 "transparency": {
                     "title": "Transparency with Streamflow",
                     "text": "Manage your vesting in real-time. Connect your wallet and watch your tokens unlock second by second automatically.",
-                    "features": ["No manual claiming", "Zero human error", "Full balance visibility"]
+                    "features": [
+                        "No manual claiming",
+                        "Zero human error",
+                        "Full balance visibility"
+                    ]
                 }
             },
             "cta_participate": "Participate now"
@@ -689,48 +388,44 @@
                 {
                     "year": "2026",
                     "date": "May 15 – October 31",
+                    "status": "Completed",
                     "title": "Exclusive Private Sale",
-                    "description": "Exclusive participation period for early contributors. Focus on treasury consolidation and technical validation of the Luxor infrastructure.",
-                    "details": ["KYC and Whitelist", "Multisig Treasury", "Technical Validation"]
+                    "description": "Participation period for early contributors, managed directly by Luxor Intelligence LLC with KYC. Funds held in the Squads multisig (4 of 6 signatures).",
+                    "details": [
+                        "KYC and Whitelist",
+                        "Multisig Treasury",
+                        "Closed"
+                    ]
                 },
                 {
                     "year": "2026",
-                    "date": "November 01",
-                    "title": "Public Presale (Pinksale)",
-                    "description": "Opening of the public presale under the LXR/SOL pair on the Pinksale platform, allowing the global community to enter before listing.",
-                    "details": ["Pinksale Launchpad", "Initial SOL Liquidity", "Global Marketing"]
+                    "date": "December 3",
+                    "status": "Completed",
+                    "title": "LXR Created on Solana Mainnet",
+                    "description": "The LXR token (Token-2022) was created with its full supply of 2,025,000,000 distributed to the Squads multisig vaults. The deployer wallet kept no authority and there is no freeze authority.",
+                    "details": [
+                        "Mint LXRSE83i…GGdM",
+                        "Squads multisig 4/6",
+                        "No freeze authority"
+                    ]
                 },
                 {
                     "year": "2027",
-                    "date": "January 01 - 05",
+                    "date": "January 1 – 5",
+                    "status": "Upcoming",
                     "title": "Official Token Launch",
-                    "description": "Official activation of $LXR. Deployment of the distribution contract on Streamflow for token claiming and official DEX listing.",
-                    "details": ["Token Claim (Streamflow)", "DEX Listing", "Ecosystem Utility"]
+                    "description": "Planned opening of the LXR liquidity pool on Meteora and start of token claims on Streamflow for private sale participants.",
+                    "details": [
+                        "Token Claim (Streamflow)",
+                        "Meteora Pool",
+                        "Ecosystem Utility"
+                    ]
                 }
             ]
         },
-        "referral": {
-            "title": "Incentive Program",
-            "community": {
-                "title": "Community Builders",
-                "text": "Create a network of collaborators. For every participant who joins through you, you earn a <span>10% bonus</span> on their participation.",
-                "no_limit": "No referral limit"
-            },
-            "commissions": {
-                "title": "Direct Commissions",
-                "text": "Receive a <span>10% token bonus</span> for each confirmed referral. Rewards are distributed automatically.",
-                "note": "Bonus applied only to successful participations."
-            },
-            "telegram": {
-                "title": "Join our Telegram",
-                "text": "Connect with other participants, get real-time support, and stay updated on the referral program.",
-                "cta": "Join the Community"
-            },
-            "footer_note": "Building the future together. Luxor's growth relies on the strength of its community."
-        },
         "instructions": {
-            "title": "Instructions to Participate",
-            "subtitle": "Participating in our exclusive sale is a simple process designed to guarantee the security of both parties and ensure long-term alignment with the Luxor ecosystem. Follow these steps to secure your position:",
+            "title": "How participation worked",
+            "subtitle": "The private sale (May 15 – October 31, 2026) followed these steps. It is closed and no new applications are accepted; this summary remains as a reference for participants.",
             "steps": [
                 {
                     "step": "Step 1",
@@ -741,7 +436,13 @@
                     "step": "Step 2",
                     "title": "Complete Basic Information",
                     "desc": "You will need to complete the following fields in the email:",
-                    "fields": ["Amount (USDC/SOL)", "Country of Residence", "ID or Passport", "Wallet", "Proof of Identity (KYC)"]
+                    "fields": [
+                        "Amount (USDC/SOL)",
+                        "Country of Residence",
+                        "ID or Passport",
+                        "Wallet",
+                        "Proof of Identity (KYC)"
+                    ]
                 },
                 {
                     "step": "Step 3",
@@ -761,7 +462,7 @@
             ],
             "details": {
                 "title": "Important Details",
-                "validity": "Validity: Until the start of the presale on Pinksale.",
+                "validity": "Validity: May 15 – October 31, 2026 (closed).",
                 "launch": "Launch: The contract activates on January 2, 2027.",
                 "support": "Support: If you have questions or doubts, you can resolve them through the contact email."
             },
@@ -782,19 +483,19 @@
                 },
                 {
                     "q": "What happens if the Soft Cap is not reached?",
-                    "a": "The Soft Cap is $500,000. In case it is not reached, Luxor will activate reserve funds to ensure the operability of the infrastructure and network deployment, always protecting the vision of the initial participants."
+                    "a": "The soft cap was $500,000. Contributions are not refundable if it is not reached: everything raised goes to the launch (initial liquidity, development, security reviews and operations). Luxor Intelligence LLC may contribute its own funds to try to close the gap, without any obligation to do so."
                 },
                 {
-                    "q": "How do hardware and AI connect with the token?",
-                    "a": "The $LXR token is the 'gas' needed for the Roosevelt AI to process automated operations and allows Smart Glasses to interact autonomously with the network for the exchange of services."
+                    "q": "How do super intelligence and hardware connect with the token?",
+                    "a": "LXR is the means of payment inside Luxor applications: you pay for Roosevelt super intelligence, Royalty and Sterling services with LXR. Network gas (SOL) is paid by Luxor for its users, so you only need LXR."
                 },
                 {
-                    "q": "When does this private sale end?",
-                    "a": "It officially ends on October 31, 2026. It is essential to complete your participation before this date to secure private sale conditions before the public Pinksale launch."
+                    "q": "When did the private sale end?",
+                    "a": "It ended on October 31, 2026. No new contributions are accepted and there is no public presale on any launchpad. Participants claim their tokens on Streamflow starting January 2, 2027, according to their plan."
                 },
                 {
                     "q": "Is $LXR dependent on other systems?",
-                    "a": "No. It is a sovereign economic entity on the Solana network. Its operations and value are intrinsic to its own code and governance, with a total fixed supply of 2,025,000,000 tokens."
+                    "a": "LXR is a standard Token-2022 token on Solana with no custom code. It relies on the official Solana programs and on established platforms: Squads (multisig custody), Meteora (liquidity) and Streamflow (vesting). Its initial supply is 2,025,000,000, with a scheduled emission of 50,625,000 LXR every 5 years from 2030, executed by the 4-of-6 multisig."
                 },
                 {
                     "q": "What happens to the raised funds?",
@@ -809,7 +510,7 @@
         },
         "technical_sheet": {
             "title": "Technical Sheet",
-            "subtitle": "Official parameters for the private funding round. Designed to attract participants who share our long-term vision.",
+            "subtitle": "Official parameters of the private funding round (closed on October 31, 2026).",
             "price_label": "Price per $LXR",
             "min_participation_label": "Minimum Participation Value",
             "accepted_coins_label": "Accepted Coins",
@@ -841,7 +542,7 @@
         "us_latam": "United States & Latin America",
         "full_part_time": "Full-time / Part-time",
         "dept_blockchain": "Blockchain & Smart Contracts",
-        "dept_ai": "Artificial Intelligence",
+        "dept_ai": "Super Intelligence (SI)",
         "dept_product": "Product & Fintech",
         "dept_marketing": "Marketing & Community",
         "dept_operations": "Operations & Legal",
@@ -860,12 +561,12 @@
                 "desc": "Crucial for RWA and Stablecoin. Perform in-depth audits of our code before moving institutional or massive capital to prevent exploits."
             },
             "ai_engineer": {
-                "title": "AI Engineer / LLM Specialist",
-                "desc": "Responsible for autonomous agent logic. Expert in frameworks like LangChain, CrewAI, or Autogen, model fine-tuning, and the AI's decision-making architecture."
+                "title": "Super Intelligence Engineer (RSI)",
+                "desc": "Responsible for autonomous agent logic. Expert in frameworks like LangChain, CrewAI, or Autogen, model fine-tuning, and the decision-making architecture of RSI."
             },
             "backend_mlops": {
                 "title": "Backend & MLOps Engineer",
-                "desc": "The programmer who connects the AI with databases, payment APIs, and secure servers. Strong in Python or Rust to ensure the 'brain' is fast and resilient."
+                "desc": "The programmer who connects RSI with databases, payment APIs, and secure servers. Strong in Python or Rust to ensure the 'brain' is fast and resilient."
             },
             "senior_fullstack_payments": {
                 "title": "Senior Full-Stack Developer (Payments Specialist)",
@@ -881,7 +582,7 @@
             },
             "cmo_crypto_marketing": {
                 "title": "Chief Marketing Officer (CMO) / Crypto Marketing Director",
-                "desc": "Coordinates the three narratives (AI, Web3, and RWA) and directs pre-sale phases and liquidity launches."
+                "desc": "Leads the marketing strategy and the communications of the LXR launch and each product."
             },
             "creative_director_audiovisual": {
                 "title": "Creative Director / Audiovisual Producer",
@@ -907,54 +608,90 @@
     },
     "Metadata": {
         "title": "Luxor Standard | $LXR",
-        "description": "Connecting users, real world businesses & web3 technology. Discover the Luxor Intelligence DAO ecosystem on Solana: Luxor Pay POS, Royalty Wallet, Intelligent Glasses, $LXR, $USDX, Roosevelt AI, and Excelsior RWA ($XLS).",
+        "description": "Connecting users, real world businesses & web3 technology. Discover the Luxor Intelligence ecosystem on Solana: Luxor Pay POS, Royalty Wallet, Intelligent Glasses, $LXR, $USDX, Roosevelt SI, and Excelsior RWA ($XLS).",
         "luxorPay": {
-            "title": "Luxor Pay - Decentralized Payments | Luxor DAO",
+            "title": "Luxor Pay - Decentralized Payments | Luxor Standard",
             "description": "Revolutionizing global payments with Luxor Pay. Secure, instant, and decentralized POS payment solutions built on the Solana network."
         },
         "intelligentGlasses": {
-            "title": "Luxor Intelligent Glasses - Wearable AI | Luxor DAO",
-            "description": "Explore the next generation of AI wearable hardware. Luxor Intelligent Glasses connect seamlessly with Roosevelt AI on Solana."
+            "title": "Luxor Intelligent Glasses - Super Intelligence wearable | Luxor Standard",
+            "description": "Explore the next generation of super intelligence wearable hardware. Luxor Intelligent Glasses connect seamlessly with Roosevelt SI on Solana."
         },
         "stablecoin": {
-            "title": "$USDX Stablecoin Asset | Luxor DAO",
-            "description": "Stable, secure, and decentralized. The USDX Stablecoin ($USDX) is the premier dollar-pegged digital asset of the Luxor ecosystem on Solana."
+            "title": "USDX Stablecoin (not active) | Luxor Standard",
+            "description": "USDX is a planned stablecoin of the Luxor ecosystem. It is not issued yet; 30% of LXR transfer fees accumulate in its reserve vault until launch."
         },
         "excelsior": {
-            "title": "Excelsior RWA ($XLS) - Real World Assets | Luxor DAO",
-            "description": "Tokenizing the physical world. Excelsior Real World Asset ($XLS) bridges tangible assets and Solana's high-speed decentralized finance."
+            "title": "Excelsior XLS (not active) | Luxor Standard",
+            "description": "Excelsior (XLS) is a planned, locked module of the Luxor ecosystem. No XLS token exists; 30% of LXR transfer fees accumulate in its vault until launch."
         },
         "luxor": {
-            "title": "Luxor Utility Asset ($LXR) | Luxor DAO",
-            "description": "The economic engine of Luxor. $LXR is the next-generation utility token powering AI services and decentralized governance on Solana."
+            "title": "Luxor Standard ($LXR) — Utility Token | Luxor Standard",
+            "description": "LXR is the utility token of the Luxor ecosystem on Solana: Token-2022, 1% transfer fee, no freeze authority, controlled by a 4-of-6 Squads multisig. Official address, distribution and launch security."
         },
         "team": {
-            "title": "Our Team - Founders & Experts | Luxor DAO",
-            "description": "Meet the visionary team, developers, and advisors driving the Luxor Intelligence DAO ecosystem and RWA tokenization on Solana."
+            "title": "Our Team - Founders & Experts | Luxor Standard",
+            "description": "Meet the visionary team, developers, and advisors driving the Luxor Intelligence ecosystem and RWA tokenization on Solana."
         },
         "roadmap": {
-            "title": "Roadmap & Vision | Luxor DAO",
-            "description": "Track the evolution of the Luxor Intelligence DAO. Explore our milestones, release schedule, and long-term vision on Solana."
+            "title": "Roadmap & Vision | Luxor Standard",
+            "description": "Track the evolution of the Luxor Intelligence. Explore our milestones, release schedule, and long-term vision on Solana."
         },
         "careers": {
-            "title": "Careers - Join Luxor Intelligence DAO | Luxor DAO",
-            "description": "Build the future of AI, RWA, and Web3 payments. Discover open positions and career opportunities at Luxor DAO."
+            "title": "Careers - Join Luxor Intelligence | Luxor Standard",
+            "description": "Build the future of super intelligence (SI) and Web3 payments. Discover open positions and career opportunities at Luxor."
         },
         "community": {
-            "title": "Community & Ecosystem | Luxor DAO",
-            "description": "Connect with the Luxor global community. Join our Telegram, Discord, and X (Twitter) channels to stay updated on Solana AI."
-        },
-        "donate": {
-            "title": "Support Luxor - Donate | Luxor DAO",
-            "description": "Support the development of open-source AI and decentralized technologies. Donate to the Luxor Intelligence DAO ecosystem."
+            "title": "Community & Ecosystem | Luxor Standard",
+            "description": "Connect with the Luxor global community. Join our Telegram, Discord, and X (Twitter) channels to stay updated on Luxor Standard (LXR)."
         },
         "privateSale": {
-            "title": "Private Sale - Token Access | Luxor DAO",
-            "description": "Participate in the exclusive private sale of $LXR and $USDX. Join early and shape the future of Solana's AI ecosystem."
+            "title": "Private Sale (closed) | Luxor Standard",
+            "description": "The LXR private sale ran from May 15 to October 31, 2026 and is closed. Information for participants: Streamflow vesting from January 2, 2027."
         },
-        "presale": {
-            "title": "Presale - Public Launch | Luxor DAO",
-            "description": "Get early access to $LXR. Learn about our public presale phases, tokenomics, and how to participate securely on Solana."
+        "luxOrigin": {
+            "title": "Luxor Origin (LXRO) | Future token",
+            "description": "Luxor Origin (LXRO) is a future token of the Luxor ecosystem, currently in design. No LXRO token exists yet."
+        }
+    },
+    "Legal": {
+        "notice": {
+            "label": "Risk warning",
+            "text": "LXR is a utility token for use within the Luxor ecosystem. It is not an investment, a security or a share in any company, and it gives no right to profits or dividends. Crypto-assets are volatile and you could lose everything you contribute. Some functions are still in development. Nothing on this website is financial advice.",
+            "link": "Read the risks"
+        },
+        "sale_closed": {
+            "label": "Private sale closed on October 31, 2026",
+            "risks_link": "Read the risk disclosure"
+        },
+        "links": {
+            "privacy": "Privacy Policy",
+            "terms": "Terms of Use",
+            "disclaimer": "Disclaimer",
+            "risks": "Risk Disclosure",
+            "audit_pending": "Security audit (pending)",
+            "transparency": "Live transparency"
+        },
+        "footer": {
+            "distribution": "Initial distribution",
+            "fee": "1% transfer fee (30/30/40)",
+            "emission": "New Generation emission",
+            "launch": "Launch security (Meteora)",
+            "vesting": "Vesting (Streamflow)",
+            "addresses": "Official addresses",
+            "pay_roosevelt": "Pay for Roosevelt SI",
+            "pay_royalty": "Royalty wallet",
+            "pay_sterling": "Sterling payments",
+            "holder_benefits": "Holder discounts and priority"
+        },
+        "f": {
+            "token_sheet": "LXR technical sheet",
+            "careers": "Careers",
+            "security_title": "Security & Legal",
+            "onchain_title": "On-chain",
+            "company_title": "Company",
+            "support": "Technical support",
+            "suggestions": "Suggestions"
         }
     }
 }

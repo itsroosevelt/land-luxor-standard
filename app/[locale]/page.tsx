@@ -1,7 +1,6 @@
 import { getTranslations } from 'next-intl/server';
 import dynamic from 'next/dynamic';
 import { Link } from '@/i18n/routing';
-import { ArrowRight } from 'lucide-react';
 import { Hero } from '@/components/home/Hero';
 import { BlueParticles } from '@/components/home/BlueParticles';
 import { IconMarquee } from '@/components/home/IconMarquee';
@@ -9,28 +8,13 @@ import { InnovationSection } from '@/components/home/InnovationSection';
 import { PhilosophySection } from '@/components/home/PhilosophySection';
 import { ArchitectureSection } from '@/components/home/ArchitectureSection';
 import { OneTokenSection } from '@/components/home/OneTokenSection';
-import { FloatingJoinButton } from '@/components/home/FloatingJoinButton';
+import { RiskNotice } from '@/components/legal/RiskNotice';
 
-import BracketsSectionClient from '@/components/home/BracketsSectionClient';
+import { TrustSection } from '@/components/home/TrustSection';
 
 // Heavy/interactive sections loaded only when needed
-const JoinSection = dynamic(
-  () => import('@/components/home/JoinSection').then(m => ({ default: m.JoinSection }))
-);
-const ShowcaseSection = dynamic(
-  () => import('@/components/home/ShowcaseSection').then(m => ({ default: m.ShowcaseSection }))
-);
-const PillarsSection = dynamic(
-  () => import('@/components/home/PillarsSection').then(m => ({ default: m.PillarsSection }))
-);
-const GiantsSection = dynamic(
-  () => import('@/components/home/GiantsSection').then(m => ({ default: m.GiantsSection }))
-);
 const CTASection = dynamic(
   () => import('@/components/home/CTASection').then(m => ({ default: m.CTASection }))
-);
-const ReviewsSection = dynamic(
-  () => import('@/components/home/ReviewsSection').then(m => ({ default: m.ReviewsSection }))
 );
 
 export default async function HomePage() {
@@ -39,12 +23,14 @@ export default async function HomePage() {
   const orgSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
-    "name": "By Luxor",
-    "url": "https://byluxor.com",
-    "logo": "https://byluxor.com/logo.png",
+    "name": "Luxor Standard",
+    "url": "https://www.luxorstandard.com",
+    "logo": "https://www.luxorstandard.com/assets/icons/lxr_logo.png",
     "sameAs": [
-      "https://x.com/byluxor",
-      "https://github.com/byluxor"
+      "https://x.com/luxor_standard",
+      "https://www.instagram.com/luxor_standard/",
+      "https://discord.gg/pFgcmV45yn",
+      "https://t.me/luxorstandard"
     ]
   };
 
@@ -75,22 +61,8 @@ export default async function HomePage() {
           >
             <span>{(await getTranslations('HomePage'))('cta_main')}</span>
           </Link>
-          
-          <Link
-              href="/private-sale"
-              className="flex items-center justify-center px-8 h-12 bg-white hover:bg-gray-100 rounded-full transition-all text-base text-black font-bold gap-3 shadow-xl shadow-white/10"
-          >
-              <span>$0.01 USDC</span>
-              <span>JOIN NOW</span>
-          </Link>
-
-          <Link
-            href="/donate"
-            className="px-8 h-12 border border-white/20 hover:border-white/40 text-blue-400 rounded-full font-medium text-base transition-all flex items-center justify-center"
-          >
-            Donate
-          </Link>
         </div>
+        <RiskNotice className="mt-12" />
       </section>
 
       <InnovationSection />
@@ -99,7 +71,7 @@ export default async function HomePage() {
       <div className="w-full h-16 md:h-32 bg-black"></div>
       
       <PhilosophySection />
-      <FloatingJoinButton />
+      <div className="w-full h-16 md:h-32 bg-black"></div>
 
       {/* Spacer Container */}
       <div className="w-full h-16 md:h-32 bg-black"></div>
@@ -107,19 +79,11 @@ export default async function HomePage() {
       <ArchitectureSection />
       <OneTokenSection />
       
-      <BracketsSectionClient />
-      <FloatingJoinButton />
-
-      <JoinSection />
-      <ShowcaseSection />
-      <FloatingJoinButton />
-
-      <PillarsSection />
-      <GiantsSection />
-      <FloatingJoinButton />
+      <TrustSection />
+      <div className="w-full h-16 md:h-32 bg-black"></div>
 
       <CTASection />
-      <ReviewsSection />
+      <RiskNotice className="pb-24 px-6" />
     </div>
   );
 }
