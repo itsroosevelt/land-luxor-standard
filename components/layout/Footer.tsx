@@ -106,12 +106,18 @@ export default function Footer() {
 
     return (
         <footer className="bg-black text-white pt-24 pb-12 overflow-hidden">
-            <div className="max-w-[1400px] mx-auto px-6 md:px-12">
+            {/* Same side padding as the navbar, so both reach the same edges */}
+            <div className="w-full px-6 lg:px-12">
 
                 {/* 1. Header Row - Follow Us & Newsletter */}
-                <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-20 pb-16">
-                    {/* Left side: Socials */}
-                    <div className="flex items-center gap-8 mb-2 lg:mb-0">
+                <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-12 mb-20">
+                    {/* Left side: Slogan + Socials */}
+                    <div className="flex flex-col gap-10">
+                    <h2 className="text-2xl md:text-3xl font-sans font-medium tracking-tight leading-tight text-white">
+                        {tf('slogan_1')} <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">{tf('slogan_2')}</span> <br />
+                        {tf('slogan_3')}
+                    </h2>
+                    <div className="flex flex-wrap items-center gap-x-8 gap-y-4">
                         <span className="text-white/30 font-sans text-[10px] tracking-[0.2em] uppercase font-semibold">{tf('followUs')}</span>
                         <div className="flex items-center gap-6">
                             {socialLinks.map((social, i) => (
@@ -127,6 +133,7 @@ export default function Footer() {
                                 </a>
                             ))}
                         </div>
+                    </div>
                     </div>
 
                     {/* Right side: Newsletter Section */}
@@ -149,21 +156,12 @@ export default function Footer() {
                     </div>
                 </div>
 
-                {/* 2. Main content area: Slogan (Left) + Grid (Right) */}
-                <div className="flex flex-col lg:flex-row gap-x-12 gap-y-20 mb-32">
-                    {/* Left Side: Slogan */}
-                    <div className="lg:w-1/4">
-                        <h2 className="text-2xl md:text-3xl font-sans font-medium tracking-tight leading-tight sticky top-24 text-white">
-                            {tf('slogan_1')} <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">{tf('slogan_2')}</span> <br />
-                            {tf('slogan_3')}
-                        </h2>
-                    </div>
-
-                    {/* Right Side: Columns in a Grid */}
-                    <div className="lg:w-3/4">
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-20">
+                {/* 2. Link columns, edge to edge */}
+                <div className="mb-20">
+                    <div>
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-[0.8fr_1.3fr_1.3fr_1.2fr_0.8fr_1.35fr] gap-x-6 2xl:gap-x-12 gap-y-16">
                             {footerSections.map((section, idx) => (
-                                <div key={idx} className="flex flex-col gap-6">
+                                <div key={idx} className="flex flex-col gap-6 min-w-0">
                                     <div>
                                         <h3 className="text-white text-lg font-sans font-medium mb-3">{section.title}</h3>
                                     </div>
@@ -239,11 +237,11 @@ export default function Footer() {
                         </div>
 
                         {/* Accepted In Ecosystem Section */}
-                        <div className="mt-28 pt-16">
+                        <div className="mt-24">
                             <h4 className="text-white/30 text-[10px] tracking-[0.2em] uppercase font-semibold mb-10">
                                 {tf('accepted_in')}
                             </h4>
-                            <div className="flex flex-wrap items-center gap-x-16 gap-y-10">
+                            <div className="flex flex-wrap items-center justify-between gap-x-12 gap-y-8">
                                 <span className="text-white/20 text-2xl font-semibold tracking-tighter hover:text-white transition-colors cursor-default select-none">METEORA</span>
                                 <span className="text-white/20 text-2xl font-semibold tracking-tighter hover:text-white transition-colors cursor-default select-none">SOLANA</span>
                                 <span className="text-white/20 text-2xl font-semibold tracking-tighter hover:text-white transition-colors cursor-default select-none">STREAMFLOW</span>
@@ -254,7 +252,7 @@ export default function Footer() {
                     </div>
                 </div>
 
-                <RiskNotice className="pb-12" />
+                <RiskNotice align="left" wide />
 
                 {/* 4. Bottom Row */}
                 <div className="pt-12 flex flex-col md:flex-row justify-between items-start md:items-center gap-8">
