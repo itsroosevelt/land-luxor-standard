@@ -23,11 +23,11 @@ export default function PrivateSalePage() {
             <TokenomicsSection />
             <GovernanceDocsSection />
             <TechnicalSheetSection />
+            <RiskNotice className="px-6 py-16" />
             <VestingSection />
             <RoadmapSection />
             <FaqCtaSection />
             <CommunicationSection />
-            <RiskNotice className="px-6 pt-16" />
         </main>
     );
 }

@@ -97,6 +97,7 @@ export default function TransparencyClient() {
                         {data?.stale && <span className="text-amber-300">{t.stale}</span>}
                     </div>
                     {failed && !data && <p className="mt-6 text-red-300 text-sm">{t.error}</p>}
+                    <RiskNotice align="left" className="mt-6" />
                 </header>
 
                 {data && (
@@ -191,8 +192,6 @@ export default function TransparencyClient() {
                         </section>
                     </div>
                 )}
-
-                <RiskNotice className="mt-16" />
             </div>
         </main>
     );

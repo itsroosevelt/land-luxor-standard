@@ -118,6 +118,7 @@ export default function AirdropClient() {
                     ) : (
                         <p className="max-w-xl text-sm text-white/50">{t.notOpen}</p>
                     )}
+                    <RiskNotice />
                 </div>
             </section>
 
@@ -180,7 +181,6 @@ export default function AirdropClient() {
                     <a href="https://t.me/luxorstandard" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full border border-white/15 hover:border-[#229ED9]/60 text-sm"><TelegramIcon size={15} className="text-[#229ED9]" /> Telegram</a>
                     <Link href="/luxor" className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white text-black text-sm font-semibold hover:bg-zinc-200">{t.sheet}</Link>
                 </div>
-                <RiskNotice className="mt-16" />
             </section>
         </main>
     );

@@ -124,7 +124,8 @@ export function ModuleStatusPage({ module }: { module: ModuleId }) {
                 <span className="inline-block px-3 py-1 rounded-full border border-amber-400/30 bg-amber-400/10 text-amber-300 text-[11px] font-semibold uppercase tracking-widest mb-8">
                     {c.status}
                 </span>
-                <p className="text-white/65 text-lg leading-relaxed font-light mb-12">{m.intro}</p>
+                <p className="text-white/65 text-lg leading-relaxed font-light mb-8">{m.intro}</p>
+                <RiskNotice align="left" className="mb-12" />
 
 {share && (
                                 <section className="mb-10 p-6 md:p-8 rounded-3xl bg-white/[0.03] border border-white/10">
@@ -157,8 +158,6 @@ export function ModuleStatusPage({ module }: { module: ModuleId }) {
                 <Link href="/luxor" className="inline-flex px-8 py-3 rounded-full bg-white text-black text-sm font-semibold hover:bg-zinc-200">
                     {c.back}
                 </Link>
-
-                <RiskNotice className="mt-16" />
             </div>
         </main>
     );

@@ -21,6 +21,7 @@ import {
 import { motion, AnimatePresence } from 'framer-motion';
 import Image from 'next/image';
 import { getSocialLinks } from '@/lib/social-links';
+import { RiskNotice } from '@/components/legal/RiskNotice';
 import { getEcosystemAssets } from '@/lib/ecosystem';
 
 const MULTISIG_WALLET = 'FEARFtN9VueEFVDCahtoWGu1A8Xdsmr2et3iWqAVo6hg';
@@ -557,6 +558,9 @@ export default function Navbar() {
                                         {connected ? (publicKey ? `${publicKey.toBase58().slice(0, 4)}...${publicKey.toBase58().slice(-4)}` : 'CONNECTED') : 'CONNECT PHANTOM'}
                                     </motion.button>
 
+                                    <div onClick={() => setMobileMenuOpen(false)}>
+                                        <RiskNotice />
+                                    </div>
                                 </div>
 
                                 {/* Socials & Region */}

@@ -138,6 +138,7 @@ export default function LuxorPage() {
                             </div>
                         </div>
                     </div>
+                    <RiskNotice tone="light" align="left" className="mt-6" />
                 </header>
 
                 <div className="space-y-8 md:space-y-10">
@@ -315,8 +316,6 @@ export default function LuxorPage() {
                         <p className="mt-6 p-4 rounded-2xl bg-red-50 border border-red-100 text-xs text-red-800 leading-relaxed">{c.addresses.scam}</p>
                     </Card>
                 </div>
-
-                <RiskNotice tone="light" className="mt-16" />
             </main>
         </div>
     );

@@ -130,6 +130,7 @@ export default function CommunityPage() {
                         </a>
                     ))}
                 </div>
+                <RiskNotice className="mt-12" />
             </section>
 
             <section className="relative max-w-6xl mx-auto px-4 sm:px-6 pb-20 grid grid-cols-1 lg:grid-cols-2 gap-5">
@@ -176,7 +177,6 @@ export default function CommunityPage() {
                         <Link href="/transparency" className="px-7 py-3 rounded-full border border-white/20 text-sm font-semibold hover:border-white/50 transition-colors">{t.transparency}</Link>
                     </div>
                 </div>
-                <RiskNotice className="mt-16" />
             </section>
         </main>
     );

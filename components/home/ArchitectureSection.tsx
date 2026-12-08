@@ -1,6 +1,7 @@
 'use client';
 import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
+import { RiskNotice } from '@/components/legal/RiskNotice';
 import { PingPongVideo } from './PingPongVideo';
 
 export function ArchitectureSection() {
@@ -46,6 +47,8 @@ export function ArchitectureSection() {
                                 </div>
                             ))}
                         </div>
+
+                        <RiskNotice align="left" />
                     </div>
                 </motion.div>
             </div>

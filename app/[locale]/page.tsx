@@ -64,6 +64,7 @@ export default async function HomePage() {
             {t('cta.btn_buy')}
           </Link>
         </div>
+        <RiskNotice className="mt-12" />
       </section>
 
       <InnovationSection />
@@ -85,7 +86,6 @@ export default async function HomePage() {
       <TrustSection />
 
       <CTASection />
-      <RiskNotice className="pb-24 px-6" />
     </div>
   );
 }

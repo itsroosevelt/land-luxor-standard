@@ -4,6 +4,7 @@ import { motion, useMotionValue, useTransform } from 'framer-motion';
 import { LocateFixed } from 'lucide-react';
 import { useRef, useEffect, useState } from 'react';
 import { useLocale } from 'next-intl';
+import { RiskNotice } from '@/components/legal/RiskNotice';
 
 const roadmapDataEn = [
     {
@@ -418,6 +419,7 @@ export default function RoadmapPage() {
                     >
                         {ui.hint}
                     </motion.p>
+                    <RiskNotice className="mt-10" />
                 </div>
             </div>
 
