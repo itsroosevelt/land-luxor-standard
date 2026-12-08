@@ -39,7 +39,7 @@ export function TrustSection() {
         <section className="relative w-full bg-black px-6 py-32 md:py-40">
             <div className="max-w-6xl mx-auto">
                 <p className="text-xs font-semibold uppercase tracking-[0.2em] text-white/40 mb-4 text-center">{c.eyebrow}</p>
-                <h2 className="text-3xl md:text-5xl font-semibold tracking-tight text-white text-center mb-20 leading-[1.1]">{c.title}</h2>
+                <h2 className="text-3xl md:text-5xl font-medium tracking-tight text-white text-center mb-20 leading-[1.1]">{c.title}</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center">
                     {c.cards.map(({ icon: Icon, title, desc, href }) => (
                         <Link key={title} href={href} className="group block hover:opacity-90 transition-opacity">

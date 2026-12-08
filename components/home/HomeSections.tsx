@@ -1,18 +1,14 @@
 'use client';
 
-import Image from 'next/image';
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { useLocale, useTranslations } from 'next-intl';
+import { useLocale } from 'next-intl';
 import { motion, PanInfo, useAnimationFrame, useMotionValue, useTransform, MotionValue } from 'framer-motion';
-import { ArrowRight, ArrowUpRight, Check, Copy, Cpu, Glasses, Plus, Store, Wallet } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { Link } from '@/i18n/routing';
-import { LXR, SQUADS } from '@/lib/token/lxr';
 import { getEcosystemAssets, type EcosystemAsset } from '@/lib/ecosystem';
-import { PingPongVideo } from './PingPongVideo';
 
 type Lang = 'en' | 'es';
 const useLang = (): Lang => (useLocale() === 'es' ? 'es' : 'en');
-const fmt = (n: number, lang: Lang) => n.toLocaleString(lang === 'es' ? 'es-ES' : 'en-US');
 
 const reveal = {
     initial: { opacity: 0, y: 30 },
@@ -22,196 +18,24 @@ const reveal = {
 } as const;
 
 const EYEBROW = 'text-xs font-semibold uppercase tracking-[0.2em] text-white/40 mb-4 block';
-const H2 = 'text-3xl md:text-4xl lg:text-5xl font-semibold tracking-tight leading-[1.1] text-white';
-const BODY = 'text-base leading-relaxed text-zinc-400';
+const H2 = 'text-3xl md:text-4xl lg:text-5xl font-medium tracking-tight leading-[1.1] text-white';
 
 /* ------------------------------------------------------------------ */
-/* Split section: text on one side, full-bleed media on the other      */
-/* ------------------------------------------------------------------ */
-
-function Split({ reverse = false, media, children }: { reverse?: boolean; media: React.ReactNode; children: React.ReactNode }) {
-    return (
-        <section className={`w-full flex flex-col ${reverse ? 'lg:flex-row-reverse' : 'lg:flex-row'} bg-black`}>
-            <div className="w-full lg:w-1/2 flex flex-col justify-center px-8 py-16 lg:py-24 md:px-16 lg:px-24 text-white">
-                <motion.div {...reveal}>{children}</motion.div>
-            </div>
-            <div className="w-full lg:w-1/2 relative min-h-[50vh] lg:min-h-[640px] flex items-stretch overflow-hidden">{media}</div>
-        </section>
-    );
-}
-
-/* ------------------------------------------------------------------ */
-/* Key facts                                                           */
-/* ------------------------------------------------------------------ */
-
-export function FactsStrip() {
-    const lang = useLang();
-    const facts = lang === 'es'
-        ? [
-            ['Red', 'Solana'],
-            ['Supply inicial', fmt(LXR.initialSupply, lang)],
-            ['Comisión', `${LXR.transferFeeBps / 100}%`],
-            ['Multisig', `${SQUADS.threshold} de ${SQUADS.members}`],
-            ['Lanzamiento', 'Enero 2027'],
-        ]
-        : [
-            ['Network', 'Solana'],
-            ['Initial supply', fmt(LXR.initialSupply, lang)],
-            ['Transfer fee', `${LXR.transferFeeBps / 100}%`],
-            ['Multisig', `${SQUADS.threshold} of ${SQUADS.members}`],
-            ['Launch', 'January 2027'],
-        ];
-    return (
-        <section className="w-full bg-black px-6 py-16 md:py-20">
-            <motion.dl {...reveal} className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-5 gap-y-10 gap-x-6 text-center">
-                {facts.map(([k, v]) => (
-                    <div key={k}>
-                        <dd className="text-2xl md:text-3xl font-semibold tracking-tight text-white tabular-nums">{v}</dd>
-                        <dt className="mt-2 text-xs uppercase tracking-[0.18em] text-white/40">{k}</dt>
-                    </div>
-                ))}
-            </motion.dl>
-        </section>
-    );
-}
-
-/* ------------------------------------------------------------------ */
-/* What is LXR                                                         */
-/* ------------------------------------------------------------------ */
-
-export function WhatIsSection() {
-    const t = useTranslations('HomePage');
-    const lang = useLang();
-    return (
-        <Split media={<Image src="/images/philosophy.png" alt="Luxor ecosystem" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />}>
-            <span className={EYEBROW}>{lang === 'es' ? 'Ecosistema Luxor' : 'Luxor Ecosystem'}</span>
-            <h2 className={`${H2} mb-8`}>{t('innovation.title')}</h2>
-            <div className="flex flex-col gap-6 max-w-xl">
-                {(['p1', 'p2', 'p3'] as const).map((k) => <p key={k} className="text-base leading-relaxed text-zinc-300">{t(`innovation.${k}`)}</p>)}
-            </div>
-        </Split>
-    );
-}
-
-/* ------------------------------------------------------------------ */
-/* Utility                                                             */
-/* ------------------------------------------------------------------ */
-
-export function UtilitySection() {
-    const t = useTranslations('HomePage');
-    const lang = useLang();
-    const items = t.raw('philosophy.items') as { desc: string }[];
-    return (
-        <Split reverse media={<Image src="/images/architecture.png" alt="Luxor architecture" fill sizes="(max-width: 1024px) 100vw, 50vw" className="object-cover" />}>
-            <span className={EYEBROW}>{lang === 'es' ? 'Ecosistema Luxor' : 'Luxor Ecosystem'}</span>
-            <h2 className={`${H2} mb-8`}>{t('philosophy.title')}</h2>
-            <div className="flex flex-col gap-6 max-w-xl">
-                <p className="text-base leading-relaxed text-zinc-300">{t('philosophy.subtitle')}</p>
-                <p className="text-base leading-relaxed text-zinc-300 font-semibold">{t('philosophy.intro')}</p>
-                <ul className="flex flex-col gap-2.5 pl-2">
-                    {items.map((item) => (
-                        <li key={item.desc} className="flex items-start gap-3">
-                            <span className="mt-[9px] w-1.5 h-1.5 rounded-full bg-white/40 shrink-0" />
-                            <p className="text-sm leading-relaxed text-zinc-400">{item.desc}</p>
-                        </li>
-                    ))}
-                </ul>
-                <p className="text-base leading-relaxed text-white font-semibold">{t('philosophy.outro')}</p>
-            </div>
-        </Split>
-    );
-}
-
-/* ------------------------------------------------------------------ */
-/* How to get LXR                                                      */
-/* ------------------------------------------------------------------ */
-
-export function HowToGetSection() {
-    const t = useTranslations('HomePage');
-    const lang = useLang();
-    const [copied, setCopied] = useState(false);
-    const items = t.raw('architecture.items') as { title: string; desc: string }[];
-    const copy = () => navigator.clipboard.writeText(LXR.mint).then(() => { setCopied(true); setTimeout(() => setCopied(false), 2000); }).catch(() => {});
-    return (
-        <Split media={
-            <PingPongVideo
-                src="https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/Untitled.mp4?alt=media&token=15be5543-6d82-416f-9337-c64985e77632"
-                className="absolute inset-0 w-full h-full"
-                videoClassName="w-full h-full object-cover"
-            />
-        }>
-            <span className={EYEBROW}>{lang === 'es' ? 'Ecosistema Luxor' : 'Luxor Ecosystem'}</span>
-            <h2 className={`${H2} mb-8`}>{t('architecture.title')}</h2>
-            <div className="flex flex-col gap-6 max-w-xl">
-                <p className="text-base leading-relaxed text-zinc-300">{t('architecture.subtitle')}</p>
-                <p className="text-base leading-relaxed text-zinc-300 font-semibold">{t('architecture.intro')}</p>
-                {items.map((item) => (
-                    <div key={item.title}>
-                        <h3 className="text-base font-semibold text-white tracking-tight">{item.title}</h3>
-                        <p className={`${BODY} mt-1.5`}>{item.desc}</p>
-                    </div>
-                ))}
-                <button type="button" onClick={copy} className="inline-flex items-center gap-2 text-sm font-semibold text-white/60 hover:text-white w-fit">
-                    {copied ? <Check size={14} className="text-emerald-400" /> : <Copy size={14} />}
-                    {copied ? (lang === 'es' ? 'Dirección copiada' : 'Address copied') : (lang === 'es' ? 'Copiar la dirección oficial' : 'Copy the official address')}
-                </button>
-                <p className="text-base leading-relaxed text-white font-semibold">{t('architecture.outro')}</p>
-            </div>
-        </Split>
-    );
-}
-
-/* ------------------------------------------------------------------ */
-/* Ecosystem: products + rotating carousel                             */
+/* Ecosystem: rotating carousel                                        */
 /* ------------------------------------------------------------------ */
 
 export function EcosystemSection() {
     const lang = useLang();
     const L = (en: string, es: string) => (lang === 'es' ? es : en);
-    const products = [
-        { icon: Cpu, color: 'text-blue-400', name: 'Roosevelt Super Intelligence', href: 'https://www.byroosevelt.com/', external: true, status: L('Available', 'Disponible'),
-          desc: L('Super intelligence for people and businesses.', 'Superinteligencia para personas y empresas.') },
-        { icon: Wallet, color: 'text-emerald-400', name: 'Royalty', href: '/coming-soon', status: L('In development', 'En desarrollo'),
-          desc: L('Crypto wallet and financial app. You keep your keys.', 'Wallet y app financiera cripto. Tú controlas tus claves.') },
-        { icon: Store, color: 'text-yellow-400', name: 'Sterling Pay', href: '/sterling-pay', status: L('In development', 'En desarrollo'),
-          desc: L('Crypto payments, POS and token launcher.', 'Pagos cripto, POS y lanzador de tokens.') },
-        { icon: Glasses, color: 'text-fuchsia-400', name: L('RSI Glasses', 'Gafas RSI'), href: '/intelligent-glasses', status: L('In development', 'En desarrollo'),
-          desc: L('Smart glasses connected to RSI.', 'Gafas inteligentes conectadas a RSI.') },
-    ];
     return (
         <section className="py-32 md:py-40 px-4 md:px-8 bg-black">
-            <motion.div {...reveal} className="w-full max-w-[1600px] mx-auto">
-                <div className="text-center mb-20 max-w-3xl mx-auto">
-                    <span className={EYEBROW}>{L('The ecosystem', 'El ecosistema')}</span>
-                    <h2 className={`${H2} mb-6`}>{L('Where LXR is used', 'Dónde se usa LXR')}</h2>
-                    <p className="text-zinc-400 text-base leading-relaxed">
-                        {L('Luxor Intelligence products that accept LXR for payment and access. Several are still in development.',
-                           'Productos de Luxor Intelligence que aceptan LXR como medio de pago y de acceso. Varios siguen en desarrollo.')}
-                    </p>
-                </div>
-                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 text-center max-w-6xl mx-auto">
-                    {products.map(({ icon: Icon, color, name, href, external, status, desc }) => {
-                        const content = (
-                            <>
-                                <Icon className={`mx-auto mb-6 ${color}`} size={30} strokeWidth={1.5} />
-                                <h3 className="text-xl font-semibold text-white">{name}</h3>
-                                <p className="mt-1 text-[11px] uppercase tracking-[0.18em] text-white/35">{status}</p>
-                                <p className="mt-4 text-sm text-zinc-400 leading-relaxed max-w-[240px] mx-auto">{desc}</p>
-                            </>
-                        );
-                        return external
-                            ? <a key={name} href={href} target="_blank" rel="noopener noreferrer" className="group block hover:opacity-90">{content}</a>
-                            : <Link key={name} href={href} className="group block hover:opacity-90">{content}</Link>;
-                    })}
-                </div>
-                <div className="mt-28 text-center">
-                    <h3 className="text-2xl md:text-3xl font-semibold text-white tracking-tight">{L('An ever-growing ecosystem', 'Un ecosistema en crecimiento')}</h3>
-                    <p className="mt-4 text-zinc-400 max-w-2xl mx-auto">
-                        {L('Projects and communities connected to Luxor across the Americas. Drag to explore.',
-                           'Proyectos y comunidades conectados a Luxor en todas las Américas. Arrastra para explorar.')}
-                    </p>
-                    <EcosystemCarousel assets={getEcosystemAssets(L)} />
-                </div>
+            <motion.div {...reveal} className="w-full max-w-[1600px] mx-auto text-center">
+                <h2 className={H2}>{L('An ever-growing ecosystem', 'Un ecosistema en crecimiento')}</h2>
+                <p className="mt-6 text-base leading-relaxed text-zinc-400 max-w-2xl mx-auto">
+                    {L('Projects and communities connected to Luxor across the Americas. Drag to explore.',
+                       'Proyectos y comunidades conectados a Luxor en todas las Américas. Arrastra para explorar.')}
+                </p>
+                <EcosystemCarousel assets={getEcosystemAssets(L)} />
             </motion.div>
         </section>
     );
@@ -334,95 +158,6 @@ export function FutureSection() {
                     <Link href="/roadmap" className="inline-flex items-center gap-2 text-sm font-semibold text-white/70 hover:text-white">
                         {L('View the roadmap', 'Ver la hoja de ruta')} <ArrowRight size={15} />
                     </Link>
-                </div>
-            </motion.div>
-        </section>
-    );
-}
-
-/* ------------------------------------------------------------------ */
-/* FAQ                                                                 */
-/* ------------------------------------------------------------------ */
-
-export function FaqSection() {
-    const lang = useLang();
-    const es = lang === 'es';
-    const items: [string, string][] = es
-        ? [
-            ['¿LXR es una inversión?', 'No. LXR es un token de utilidad para usar los productos de Luxor. No da derecho a ganancias, dividendos ni comisiones, y su precio puede subir, bajar o llegar a cero.'],
-            ['¿Cuándo se puede comprar?', 'El pool oficial LXR/USDC en Meteora está previsto para el lanzamiento de enero de 2027. Antes de esa fecha no existe un pool oficial: cualquier otro es falso.'],
-            ['¿Qué es la comisión del 1%?', 'Cada transferencia de LXR paga un 1% que cobra el vault #7 del multisig. Se reparte 30% a la reserva de USDX, 30% al vault Excelsior y 40% al fundador. El tope público es 2%.'],
-            ['¿Pueden congelar o quitarme mis LXR?', 'No. El token no tiene autoridad de congelamiento ni código propio. Nadie puede congelar ni mover tokens de tu wallet.'],
-            ['¿Quién controla el token?', `Un multisig de Squads con ${SQUADS.threshold} de ${SQUADS.members} firmas controla la emisión, la metadata y la comisión. Todo es verificable on-chain.`],
-            ['¿Hubo una venta privada?', 'Sí. La gestionó directamente la empresa del 15 de mayo al 31 de octubre de 2026 y ya está cerrada. No hay preventa abierta.'],
-        ]
-        : [
-            ['Is LXR an investment?', 'No. LXR is a utility token for using Luxor products. It gives no right to profits, dividends or fees, and its price can go up, down or to zero.'],
-            ['When can I buy it?', 'The official LXR/USDC pool on Meteora is planned for the January 2027 launch. Before that date there is no official pool: any other one is fake.'],
-            ['What is the 1% fee?', 'Every LXR transfer pays 1%, collected by multisig vault #7. It is split 30% to the USDX reserve, 30% to the Excelsior vault and 40% to the founder. The public cap is 2%.'],
-            ['Can my LXR be frozen or taken?', 'No. The token has no freeze authority and no custom code. Nobody can freeze or move tokens from your wallet.'],
-            ['Who controls the token?', `A Squads multisig with ${SQUADS.threshold} of ${SQUADS.members} signatures controls emission, metadata and the fee. Everything is verifiable on-chain.`],
-            ['Was there a private sale?', 'Yes. It was run directly by the company from May 15 to October 31, 2026 and is closed. There is no open presale.'],
-        ];
-    return (
-        <section className="py-32 md:py-40 px-6 bg-black">
-            <div className="max-w-3xl mx-auto">
-                <motion.div {...reveal} className="text-center mb-16">
-                    <span className={EYEBROW}>{es ? 'Preguntas frecuentes' : 'FAQ'}</span>
-                    <h2 className={H2}>{es ? 'Lo esencial antes de empezar' : 'The essentials before you start'}</h2>
-                </motion.div>
-                <div>
-                    {items.map(([q, a]) => (
-                        <details key={q} className="group py-6">
-                            <summary className="flex items-center justify-between gap-6 cursor-pointer list-none text-white font-medium text-base">
-                                {q}
-                                <Plus size={18} className="shrink-0 text-white/40 transition-transform group-open:rotate-45" />
-                            </summary>
-                            <p className="mt-3 text-zinc-400 leading-relaxed pr-10">{a}</p>
-                        </details>
-                    ))}
-                </div>
-            </div>
-        </section>
-    );
-}
-
-/* ------------------------------------------------------------------ */
-/* Final call to action                                                */
-/* ------------------------------------------------------------------ */
-
-export function FinalCta() {
-    const t = useTranslations('HomePage');
-    const lang = useLang();
-    const es = lang === 'es';
-    return (
-        <section className="py-32 md:py-48 px-4 md:px-8 relative overflow-hidden bg-black">
-            <motion.div
-                initial={{ opacity: 0, scale: 0.9, y: 40 }}
-                whileInView={{ opacity: 1, scale: 1, y: 0 }}
-                viewport={{ once: true, margin: '-100px' }}
-                transition={{ duration: 0.8, type: 'spring', bounce: 0.3 }}
-                className="w-full max-w-4xl mx-auto text-center"
-            >
-                <h2 className="text-4xl lg:text-6xl font-semibold text-white mb-10 tracking-tight">
-                    {t('cta.title')}
-                </h2>
-                <p className="text-zinc-300 text-base md:text-lg leading-relaxed mb-14 max-w-3xl mx-auto">
-                    {t('cta.desc')}
-                </p>
-                <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-                    <Link href="/community" className="px-8 py-4 bg-white text-black font-semibold rounded-full hover:bg-zinc-200 transition-colors w-full sm:w-auto">
-                        {es ? 'Únete a la comunidad' : 'Join the community'}
-                    </Link>
-                    <Link href="/luxor" className="px-8 py-4 border border-white/30 text-white font-semibold rounded-full hover:bg-white/5 transition-colors w-full sm:w-auto inline-flex items-center justify-center gap-2">
-                        {t('cta.btn_join')} <ArrowUpRight size={16} />
-                    </Link>
-                </div>
-                <div className="mt-28 md:mt-36 flex justify-center">
-                    <div className="relative w-72 h-72 md:w-96 md:h-96">
-                        <div className="absolute inset-0 rounded-full bg-[radial-gradient(circle_at_center,rgba(99,102,241,0.25)_0%,transparent_65%)] blur-2xl" />
-                        <Image src="/assets/icons/luxor-sphere.webp" alt="Luxor Standard" fill sizes="384px" className="object-contain" />
-                    </div>
                 </div>
             </motion.div>
         </section>

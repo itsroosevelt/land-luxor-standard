@@ -19,7 +19,6 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
     const badgeText = locale === 'es' ? 'Lanzamiento oficial' : 'Official launch';
     const launchLabel = locale === 'es' ? 'Lanzamiento del token' : 'Token Launch';
     const launchDateText = locale === 'es' ? '1 de enero de 2027, 11:59 PM (MST)' : 'January 1, 2027, 11:59 PM (MST)';
-    const communityText = locale === 'es' ? 'Únete a la comunidad' : 'Join the community';
     const units = locale === 'es' ? ['Días', 'Horas', 'Min', 'Seg'] : ['Days', 'Hours', 'Min', 'Sec'];
     const copyTitle = locale === 'es' ? 'Copiar dirección' : 'Copy address';
 
@@ -103,7 +102,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                         </span>
                     )}
 
-                    <h1 className="text-4xl md:text-5xl lg:text-6xl font-semibold text-white mb-6 tracking-tight leading-[1.05] font-sans whitespace-pre-line">
+                    <h1 className="text-3xl md:text-4xl lg:text-5xl font-normal text-white mb-5 tracking-tight leading-[1.1] font-sans whitespace-pre-line">
                         {title.split('Luxor').map((part, i, arr) => (
                             <Fragment key={i}>
                                 {part}
@@ -114,18 +113,9 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                         ))}
                     </h1>
 
-                    <p className="text-sm md:text-base text-white/65 max-w-xl leading-relaxed font-sans">
+                    <p className="text-xs md:text-sm lg:text-[15px] text-white/60 mb-8 lg:mb-0 max-w-xl leading-relaxed font-sans font-light text-justify">
                         {subtitle}
                     </p>
-
-                    <div className="mt-8 flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
-                        <Link href={ctaLink} className="inline-flex items-center justify-center gap-2 px-7 h-12 rounded-full bg-white text-black text-sm font-semibold hover:bg-zinc-200 transition-colors">
-                            {ctaText} <ArrowRight size={16} />
-                        </Link>
-                        <Link href="/community" className="inline-flex items-center justify-center px-7 h-12 rounded-full border border-white/25 text-white text-sm font-semibold hover:border-white/60 transition-colors">
-                            {communityText}
-                        </Link>
-                    </div>
 
                 </motion.div>
 

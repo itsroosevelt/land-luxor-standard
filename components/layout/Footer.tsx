@@ -132,7 +132,7 @@ export default function Footer() {
                     {/* Right side: Newsletter Section */}
                     <div className="flex flex-col gap-5 w-full max-w-[440px]">
                         <div className="space-y-1">
-                            <h3 className="text-white text-lg font-sans font-semibold tracking-tight">{tf('newsletter_title')}</h3>
+                            <h3 className="text-white text-lg font-sans font-medium tracking-tight">{tf('newsletter_title')}</h3>
                             <p className="text-white/40 text-xs leading-relaxed">{tf('newsletter_desc')}</p>
                         </div>
                         <div className="flex flex-wrap gap-2 w-full">
@@ -153,7 +153,7 @@ export default function Footer() {
                 <div className="flex flex-col lg:flex-row gap-x-12 gap-y-20 mb-32">
                     {/* Left Side: Slogan */}
                     <div className="lg:w-1/4">
-                        <h2 className="text-2xl md:text-3xl font-sans font-semibold tracking-tight leading-tight sticky top-24 text-white">
+                        <h2 className="text-2xl md:text-3xl font-sans font-medium tracking-tight leading-tight sticky top-24 text-white">
                             {tf('slogan_1')} <span className="bg-gradient-to-r from-blue-400 to-blue-600 bg-clip-text text-transparent">{tf('slogan_2')}</span> <br />
                             {tf('slogan_3')}
                         </h2>
@@ -161,14 +161,14 @@ export default function Footer() {
 
                     {/* Right Side: Columns in a Grid */}
                     <div className="lg:w-3/4">
-                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-16">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-x-10 gap-y-20">
                             {footerSections.map((section, idx) => (
                                 <div key={idx} className="flex flex-col gap-6">
                                     <div>
-                                        <h3 className="text-white text-base font-sans font-semibold mb-2">{section.title}</h3>
+                                        <h3 className="text-white text-lg font-sans font-medium mb-3">{section.title}</h3>
                                     </div>
                                     {'links' in section ? (
-                                        <ul className="flex flex-col gap-3.5">
+                                        <ul className="flex flex-col gap-4">
                                             {section.links.map((link, lIdx) => {
                                                 const isHighlight =
                                                     link.name === tf('eco_rai') ||
@@ -192,7 +192,7 @@ export default function Footer() {
                                         </ul>
                                     ) : (
                                         <>
-                                            <ul className="flex flex-col gap-3.5">
+                                            <ul className="flex flex-col gap-4">
                                                 {section.assets.map((link, lIdx) => (
                                                     <li key={`asset-${lIdx}`}>
                                                         <Link
@@ -209,7 +209,7 @@ export default function Footer() {
                                                 <h4 className="text-white/40 text-xs font-sans font-medium uppercase tracking-wider mb-4">
                                                     {section.ecosystemSubtitle}
                                                 </h4>
-                                                <ul className="flex flex-col gap-3.5">
+                                                <ul className="flex flex-col gap-4">
                                                     {section.ecosystemLinks.map((link, lIdx) => {
                                                         const isHighlight =
                                                             link.name === tf('eco_rai') ||
@@ -265,7 +265,7 @@ export default function Footer() {
                             alt="Luxor Standard"
                             className="w-8 h-8 rounded-full object-cover group-hover:rotate-12 transition-transform duration-500"
                         />
-                        <span className="text-lg font-sans font-semibold tracking-tight">Luxor Standard</span>
+                        <span className="text-lg font-sans font-medium tracking-tighter">Luxor Standard</span>
                     </div>
 
                     {/* Secondary Navigation */}

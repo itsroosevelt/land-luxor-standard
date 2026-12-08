@@ -77,6 +77,51 @@
             "desc": "El token ya está en Solana mainnet. El pool LXR/USDC está previsto en Meteora para el lanzamiento oficial. Mientras tanto, revisa la dirección oficial, la seguridad del lanzamiento y los datos on-chain en vivo.",
             "btn_join": "Ver el token LXR",
             "btn_buy": "Transparencia en vivo"
+        },
+        "ecosystem_label": "Ecosistema Luxor",
+        "join_cta": "Únete a la comunidad",
+        "brackets": {
+            "customers": {
+                "badge": "Clientes globales",
+                "title": "Un solo acceso",
+                "subtitle": "Usa las aplicaciones de Luxor con un mismo token.",
+                "btn": "Unirse a la comunidad"
+            },
+            "builders": {
+                "badge": "Constructores y freelancers",
+                "title": "Infraestructura de Élite",
+                "subtitle": "Tu talento merece una infraestructura a su nivel.",
+                "btn": "Empezar a construir"
+            },
+            "merchants": {
+                "badge": "Comercios y corporaciones",
+                "title": "Mercado Global",
+                "subtitle": "Transforma la forma en que tu empresa interactúa con el mercado global.",
+                "btn": "Ver Sterling Pay"
+            }
+        },
+        "join": {
+            "title": "El futuro no se mira, se construye.",
+            "subtitle": "Únete a Luxor, porque Luxor eres tú.",
+            "btn": "Únete hoy"
+        },
+        "showcase": {
+            "title": "Dónde se usa LXR",
+            "desc": "Productos de Luxor Intelligence que aceptan LXR como medio de pago y de acceso. Varios siguen en desarrollo.",
+            "items": [
+                {
+                    "title": "Roosevelt Super Intelligence",
+                    "desc": "Superinteligencia para personas y empresas."
+                },
+                {
+                    "title": "Royalty",
+                    "desc": "Wallet y app financiera cripto, en desarrollo. Tú controlas tus claves."
+                },
+                {
+                    "title": "Sterling Pay",
+                    "desc": "Pagos cripto, POS y lanzador de tokens, en desarrollo."
+                }
+            ]
         }
     },
     "IntegrationsPage": {
