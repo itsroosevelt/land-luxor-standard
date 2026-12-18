@@ -58,7 +58,9 @@ export function ArchitectureSection() {
                 <PingPongVideo 
                     src="https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/Untitled.mp4?alt=media&token=15be5543-6d82-416f-9337-c64985e77632"
                     className="absolute inset-0 w-full h-full"
-                    videoClassName="w-full h-full object-cover"
+                    // The video's background is a very dark grey (about 10-18 of 255); this level
+                    // adjustment maps it to pure black so it blends into the page.
+                    videoClassName="w-full h-full object-cover [filter:contrast(1.19)_brightness(0.91)]"
                 />
             </div>
         </section>
