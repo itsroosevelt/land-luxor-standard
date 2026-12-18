@@ -28,10 +28,10 @@ export function EcosystemSection() {
     const lang = useLang();
     const L = (en: string, es: string) => (lang === 'es' ? es : en);
     return (
-        <section className="py-32 md:py-40 px-4 md:px-8 bg-black">
-            <motion.div {...reveal} className="w-full max-w-[1600px] mx-auto text-center">
-                <h2 className={H2}>{L('An ever-growing ecosystem', 'Un ecosistema en crecimiento')}</h2>
-                <p className="mt-6 text-base leading-relaxed text-zinc-400 max-w-2xl mx-auto">
+        <section className="py-32 md:py-40 bg-black">
+            <motion.div {...reveal} className="w-full text-center">
+                <h2 className={`${H2} px-6`}>{L('An ever-growing ecosystem', 'Un ecosistema en crecimiento')}</h2>
+                <p className="mt-6 text-base leading-relaxed text-zinc-400 max-w-2xl mx-auto px-6">
                     {L('Projects and communities connected to Luxor across the Americas. Drag to explore.',
                        'Proyectos y comunidades conectados a Luxor en todas las Américas. Arrastra para explorar.')}
                 </p>
@@ -46,6 +46,15 @@ const CENTER_Z_INDEX = 700;
 const AUTO_ROTATION_SPEED = -0.05;
 const DRAG_SENSITIVITY = 0.15;
 const MOMENTUM_FRICTION = 0.95;
+// The orbit reaches to at most 3 cm (3 CSS cm = 113 px) from each side of the screen.
+const EDGE_GAP_PX = 113;
+
+function orbitRadius() {
+    const width = document.documentElement.clientWidth;
+    const itemHalf = width >= 768 ? 40 : 32; // w-20 / w-16 logos
+    const gap = Math.min(EDGE_GAP_PX, width * 0.06); // narrower on phones so the orbit still opens up
+    return { x: Math.max(0, width / 2 - gap - itemHalf), z: Math.min(400, width * 0.3) };
+}
 
 function EcosystemCarousel({ assets }: { assets: EcosystemAsset[] }) {
     const rotation = useMotionValue(0);
@@ -56,7 +65,7 @@ function EcosystemCarousel({ assets }: { assets: EcosystemAsset[] }) {
 
     useEffect(() => {
         setMounted(true);
-        const onResize = () => setRadius({ x: Math.min(800, window.innerWidth * 0.42), z: Math.min(400, window.innerWidth * 0.3) });
+        const onResize = () => setRadius(orbitRadius());
         onResize();
         window.addEventListener('resize', onResize);
         return () => window.removeEventListener('resize', onResize);
@@ -109,7 +118,7 @@ function CarouselItem({ asset, index, total, rotation, radius }: { asset: Ecosys
         <motion.div className="absolute top-1/2 left-1/2 pointer-events-none" style={{ x, y, scale, opacity, zIndex }}>
             <div className="pointer-events-auto relative -translate-x-1/2 -translate-y-1/2 group">
                 <a href={asset.href} target={asset.external ? '_blank' : undefined} rel={asset.external ? 'noopener noreferrer' : undefined}
-                    className="block w-16 h-16 md:w-20 md:h-20 rounded-full p-1 border border-white/10 hover:border-blue-500 hover:scale-110 transition-all duration-500 hover:drop-shadow-[0_0_28px_rgba(59,130,246,0.5)]">
+                    className="block w-16 h-16 md:w-20 md:h-20 hover:scale-110 transition-all duration-500 hover:drop-shadow-[0_0_28px_rgba(59,130,246,0.5)]">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={asset.image} alt={asset.title} className="w-full h-full rounded-full object-cover" />
                 </a>
