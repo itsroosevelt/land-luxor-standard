@@ -4,272 +4,190 @@ import { Link } from '@/i18n/routing';
 import { motion, useInView } from 'framer-motion';
 import { useEffect, useRef, useState } from 'react';
 
-type ShapeType = 'heart' | 'brackets' | 'circle' | null;
+type ShapeType = 'heart' | 'brackets' | 'globe' | null;
+type Point = { x: number; y: number };
+type Focus = { x: number; y: number; size: number } | null;
 
-function GlobalParticles({ activeShape, mousePos, isVisible }: { activeShape: ShapeType, mousePos: { x: number, y: number } | null, isVisible: boolean }) {
+const PARTICLE_COUNT = 4500;
+
+/* ------------------------------------------------------------------ */
+/* Shapes, drawn as clean outlines in a unit box (-1..1)               */
+/* ------------------------------------------------------------------ */
+
+function quad(a: Point, c: Point, b: Point, steps = 40): Point[] {
+    const out: Point[] = [];
+    for (let i = 0; i <= steps; i++) {
+        const t = i / steps, u = 1 - t;
+        out.push({ x: u * u * a.x + 2 * u * t * c.x + t * t * b.x, y: u * u * a.y + 2 * u * t * c.y + t * t * b.y });
+    }
+    return out;
+}
+
+function line(a: Point, b: Point, steps = 40): Point[] {
+    return Array.from({ length: steps + 1 }, (_, i) => ({ x: a.x + (b.x - a.x) * (i / steps), y: a.y + (b.y - a.y) * (i / steps) }));
+}
+
+function ellipse(rx: number, ry: number, steps = 160): Point[] {
+    return Array.from({ length: steps + 1 }, (_, i) => {
+        const t = (i / steps) * Math.PI * 2;
+        return { x: Math.cos(t) * rx, y: Math.sin(t) * ry };
+    });
+}
+
+/** Opening curly brace "{", tip pointing left, centred on x = 0. */
+function brace(): Point[] {
+    const w = 0.22, tip = -0.2;
+    return [
+        ...quad({ x: w, y: -1 }, { x: 0, y: -1 }, { x: 0, y: -0.78 }),
+        ...line({ x: 0, y: -0.78 }, { x: 0, y: -0.2 }),
+        ...quad({ x: 0, y: -0.2 }, { x: 0, y: 0 }, { x: tip, y: 0 }),
+        ...quad({ x: tip, y: 0 }, { x: 0, y: 0 }, { x: 0, y: 0.2 }),
+        ...line({ x: 0, y: 0.2 }, { x: 0, y: 0.78 }),
+        ...quad({ x: 0, y: 0.78 }, { x: 0, y: 1 }, { x: w, y: 1 }),
+    ];
+}
+
+function shapePaths(type: Exclude<ShapeType, null>): Point[][] {
+    if (type === 'heart') {
+        const pts = Array.from({ length: 400 }, (_, i) => {
+            const t = (i / 399) * Math.PI * 2;
+            const x = 16 * Math.sin(t) ** 3;
+            const y = -(13 * Math.cos(t) - 5 * Math.cos(2 * t) - 2 * Math.cos(3 * t) - Math.cos(4 * t));
+            return { x: x / 17, y: (y + 2.5) / 17 };
+        });
+        return [pts];
+    }
+    if (type === 'brackets') {
+        const left = brace().map((p) => ({ x: p.x - 0.62, y: p.y * 0.95 }));
+        const right = brace().map((p) => ({ x: -p.x + 0.62, y: p.y * 0.95 }));
+        const slash = line({ x: 0.16, y: -0.62 }, { x: -0.16, y: 0.62 });
+        return [left, slash, right];
+    }
+    // Globe: outline, meridians and parallels
+    const paths: Point[][] = [ellipse(1, 1), ellipse(0.38, 1), ellipse(0.75, 1), line({ x: 0, y: -1 }, { x: 0, y: 1 })];
+    for (const y of [-0.5, 0, 0.5]) {
+        const half = Math.sqrt(1 - y * y);
+        paths.push(line({ x: -half, y }, { x: half, y }));
+    }
+    return paths;
+}
+
+/** Spreads `count` targets evenly along the outline (by length), with a thin stroke. */
+function sampleShape(type: Exclude<ShapeType, null>, focus: NonNullable<Focus>, count: number): Point[] {
+    const scale = focus.size;
+    const segs: { a: Point; b: Point; len: number }[] = [];
+    let total = 0;
+    for (const path of shapePaths(type)) {
+        for (let i = 1; i < path.length; i++) {
+            const a = path[i - 1], b = path[i];
+            const len = Math.hypot(b.x - a.x, b.y - a.y);
+            if (len > 0) { segs.push({ a, b, len }); total += len; }
+        }
+    }
+    const out: Point[] = [];
+    const stroke = Math.max(2.5, scale * 0.025);
+    let s = 0, acc = 0;
+    for (let i = 0; i < count; i++) {
+        const d = ((i + 0.5) / count) * total;
+        while (s < segs.length - 1 && acc + segs[s].len < d) { acc += segs[s].len; s++; }
+        const { a, b, len } = segs[s];
+        const t = Math.min(1, Math.max(0, (d - acc) / len));
+        // small Gaussian-like offset gives the line some body without blurring it
+        const r = (Math.random() + Math.random() + Math.random() - 1.5) * stroke;
+        const ang = Math.random() * Math.PI * 2;
+        out.push({
+            x: focus.x + (a.x + (b.x - a.x) * t) * scale + Math.cos(ang) * r,
+            y: focus.y + (a.y + (b.y - a.y) * t) * scale + Math.sin(ang) * r,
+        });
+    }
+    // shuffle so particles travel from every direction instead of in a sweep
+    for (let i = out.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [out[i], out[j]] = [out[j], out[i]];
+    }
+    return out;
+}
+
+/* ------------------------------------------------------------------ */
+/* Particle field                                                      */
+/* ------------------------------------------------------------------ */
+
+function GlobalParticles({ activeShape, focus, isVisible }: { activeShape: ShapeType; focus: Focus; isVisible: boolean }) {
     const canvasRef = useRef<HTMLCanvasElement>(null);
+    const targetsRef = useRef<Point[] | null>(null);
+
+    // New shape or position: compute the targets once, not every frame
+    useEffect(() => {
+        targetsRef.current = activeShape && focus ? sampleShape(activeShape, focus, PARTICLE_COUNT) : null;
+    }, [activeShape, focus]);
 
     useEffect(() => {
         if (!isVisible) return;
         const canvas = canvasRef.current;
-        if (!canvas) return;
-        const ctx = canvas.getContext('2d');
-        if (!ctx) return;
+        const ctx = canvas?.getContext('2d');
+        if (!canvas || !ctx) return;
 
-        let animationFrameId: number;
-        let particles: Particle[] = [];
-        const particleCount = 4500; // Aún más partículas para una densidad extrema
-
-        const generateShapePoints = (w: number, h: number, type: ShapeType) => {
-            const points: { x: number, y: number }[] = [];
-            if (!type) return points;
-
-            const centerX = mousePos ? mousePos.x : w / 2;
-            const centerY = mousePos ? mousePos.y : h / 2;
-
-            if (type === 'heart') {
-                const addLine = (x1: number, y1: number, x2: number, y2: number, density: number) => {
-                    const dx = x2 - x1, dy = y2 - y1;
-                    const len = Math.sqrt(dx * dx + dy * dy);
-                    const count = Math.max(2, Math.floor(len * density));
-                    for (let i = 0; i <= count; i++) {
-                        const cx = x1 + dx * (i / count);
-                        const cy = y1 + dy * (i / count);
-                        for (let j = 0; j < 18; j++) {
-                            const r = Math.sqrt(Math.random()) * 45; // Grosor del trazo 90px
-                            const angle = Math.random() * Math.PI * 2;
-                            points.push({
-                                x: centerX + cx + Math.cos(angle) * r,
-                                y: centerY + cy + Math.sin(angle) * r
-                            });
-                        }
-                    }
-                };
-
-                const addArc = (cx: number, cy: number, rPath: number, startAngle: number, endAngle: number, density: number) => {
-                    const len = Math.abs(endAngle - startAngle) * rPath;
-                    const count = Math.max(2, Math.floor(len * density));
-                    for (let i = 0; i <= count; i++) {
-                        const t = startAngle + (endAngle - startAngle) * (i / count);
-                        const bx = cx + Math.cos(t) * rPath;
-                        const by = cy + Math.sin(t) * rPath;
-                        for (let j = 0; j < 18; j++) {
-                            const r = Math.sqrt(Math.random()) * 45; // Grosor en arcos idéntico
-                            const angle = Math.random() * Math.PI * 2;
-                            points.push({
-                                x: centerX + bx + Math.cos(angle) * r,
-                                y: centerY + by + Math.sin(angle) * r
-                            });
-                        }
-                    }
-                };
-
-                const size = 190; // Corazón un poco más grande
-                const d = 0.6; // density
-                const offsetY = 25; // Desplazado hacia abajo para estar más centrado con el texto
-
-                // Geometría clásica del corazón (bordes inferiores rectos, V perfecta)
-                addLine(0, size + offsetY, -size, 0 + offsetY, d);
-                addLine(size, 0 + offsetY, 0, size + offsetY, d);
-
-                // Arcos superiores semicirculares perfectos apuntando hacia arriba y hacia afuera
-                const R = Math.sqrt(2) * size / 2;
-                addArc(-size / 2, -size / 2 + offsetY, R, -5 * Math.PI / 4, -Math.PI / 4, d); // Izquierdo
-                addArc(size / 2, -size / 2 + offsetY, R, -3 * Math.PI / 4, Math.PI / 4, d);  // Derecho
-            } else if (type === 'brackets') {
-                const addLine = (x1: number, y1: number, x2: number, y2: number, density: number) => {
-                    const dx = x2 - x1, dy = y2 - y1;
-                    const len = Math.sqrt(dx * dx + dy * dy);
-                    const count = Math.max(2, Math.floor(len * density));
-                    for (let i = 0; i <= count; i++) {
-                        // Trazo grueso en la línea idéntico al pincel del corazón
-                        for (let j = 0; j < 6; j++) {
-                            const r = Math.sqrt(Math.random()) * 40; // Cepillo circular sólido
-                            const angle = Math.random() * Math.PI * 2;
-                            points.push({
-                                x: x1 + dx * (i / count) + Math.cos(angle) * r,
-                                y: y1 + dy * (i / count) + Math.sin(angle) * r
-                            });
-                        }
-                    }
-                };
-
-                // Hacer los corchetes grandes para igualar a las esferas
-                const size = 200, width = 100, th = 50, d = 0.5;
-
-                // Left Bracket
-                const lx = centerX - size + 20;
-                addLine(lx + width, centerY - size - th, lx - th, centerY - size - th, d);
-                addLine(lx - th, centerY - size - th, lx - th, centerY - 60, d);
-                addLine(lx - th, centerY - 60, lx - th - 40, centerY - 20, d);
-                addLine(lx - th - 40, centerY - 20, lx - th - 40, centerY + 20, d);
-                addLine(lx - th - 40, centerY + 20, lx - th, centerY + 60, d);
-                addLine(lx - th, centerY + 60, lx - th, centerY + size + th, d);
-                addLine(lx - th, centerY + size + th, lx + width, centerY + size + th, d);
-                addLine(lx + width, centerY - size, lx, centerY - size, d);
-                addLine(lx, centerY - size, lx, centerY - 40, d);
-                addLine(lx, centerY - 40, lx - 30, centerY - 10, d);
-                addLine(lx - 30, centerY - 10, lx - 30, centerY + 10, d);
-                addLine(lx - 30, centerY + 10, lx, centerY + 40, d);
-                addLine(lx, centerY + 40, lx, centerY + size, d);
-                addLine(lx, centerY + size, lx + width, centerY + size, d);
-                addLine(lx + width, centerY - size - th, lx + width, centerY - size, d);
-                addLine(lx + width, centerY + size + th, lx + width, centerY + size, d);
-
-                // Right Bracket
-                const rx = centerX + size - 20;
-                addLine(rx - width, centerY - size - th, rx + th, centerY - size - th, d);
-                addLine(rx + th, centerY - size - th, rx + th, centerY - 60, d);
-                addLine(rx + th, centerY - 60, rx + th + 40, centerY - 20, d);
-                addLine(rx + th + 40, centerY - 20, rx + th + 40, centerY + 20, d);
-                addLine(rx + th + 40, centerY + 20, rx + th, centerY + 60, d);
-                addLine(rx + th, centerY + 60, rx + th, centerY + size + th, d);
-                addLine(rx + th, centerY + size + th, rx - width, centerY + size + th, d);
-                addLine(rx - width, centerY - size, rx, centerY - size, d);
-                addLine(rx, centerY - size, rx, centerY - 40, d);
-                addLine(rx, centerY - 40, rx + 30, centerY - 10, d);
-                addLine(rx + 30, centerY - 10, rx + 30, centerY + 10, d);
-                addLine(rx + 30, centerY + 10, rx, centerY + 40, d);
-                addLine(rx, centerY + 40, rx, centerY + size, d);
-                addLine(rx, centerY + size, rx - width, centerY + size, d);
-                addLine(rx - width, centerY - size - th, rx - width, centerY - size, d);
-                addLine(rx - width, centerY + size + th, rx - width, centerY + size, d);
-
-            } else if (type === 'circle') {
-                const hexRadius = 200; // Distancia desde el centro reducida
-                const sphereRadius = 70; // Esferas más pequeñas
-
-                for (let i = 0; i < 6; i++) {
-                    const angle = (Math.PI / 3) * i - Math.PI / 2;
-                    const bx = centerX + Math.cos(angle) * hexRadius;
-                    const by = centerY + Math.sin(angle) * hexRadius;
-
-                    for (let t = 0; t < Math.PI * 2; t += 0.05) {
-                        // Trazo grueso circular para las esferas
-                        for (let j = 0; j < 4; j++) {
-                            const r = Math.sqrt(Math.random()) * 30; // Grosor sólido aumentado
-                            const jitterAngle = Math.random() * Math.PI * 2;
-                            const jx = Math.cos(jitterAngle) * r;
-                            const jy = Math.sin(jitterAngle) * r;
-
-                            // Exterior
-                            points.push({ x: bx + Math.cos(t) * sphereRadius + jx, y: by + Math.sin(t) * sphereRadius + jy });
-                            // Longitud
-                            points.push({ x: bx + Math.cos(t) * (sphereRadius * 0.4) + jx, y: by + Math.sin(t) * sphereRadius + jy });
-                            // Latitud
-                            points.push({ x: bx + Math.cos(t) * sphereRadius + jx, y: by + Math.sin(t) * (sphereRadius * 0.3) + jy });
-                        }
-                    }
-                }
-            }
-            return points;
-        };
-
-        class Particle {
-            x: number;
-            y: number;
-            baseX: number;
-            baseY: number;
-            targetX: number;
-            targetY: number;
-            size: number;
-            color: string;
-            opacity: number;
-            fixedId: number;
-            vx: number;
-            vy: number;
-            jitterX: number;
-            jitterY: number;
-
-            constructor(w: number, h: number, id: number) {
-                this.x = Math.random() * w;
-                this.y = Math.random() * h;
-                // Distribute base pos across the whole screen initially
-                this.baseX = this.x;
-                this.baseY = this.y;
-                this.targetX = this.x;
-                this.targetY = this.y;
-                this.fixedId = id;
-                this.size = Math.random() * 1.0 + 0.3; // White stardust
-                this.color = '#ffffff';
-                this.opacity = Math.random() * 0.2 + 0.05;
-                this.vx = (Math.random() - 0.5) * 0.3;
-                this.vy = (Math.random() - 0.5) * 0.3;
-                this.jitterX = (Math.random() - 0.5) * 15;
-                this.jitterY = (Math.random() - 0.5) * 15;
-            }
-
-            draw() {
-                if (!ctx) return;
-                ctx.globalAlpha = this.opacity;
-                ctx.fillStyle = this.color;
-                ctx.beginPath();
-                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                ctx.fill();
-            }
-
-            update(targetPoints: { x: number, y: number }[], totalParticles: number) {
-                if (activeShape && targetPoints.length > 0) {
-                    // Mapeo perfecto: Distribuye todas las partículas equitativamente sobre todos los puntos del target arrays
-                    const pointIdx = Math.floor((this.fixedId / totalParticles) * targetPoints.length) % targetPoints.length;
-                    const target = targetPoints[pointIdx];
-                    this.targetX = target.x + this.jitterX;
-                    this.targetY = target.y + this.jitterY;
-                    this.opacity = Math.random() * 0.4 + 0.3; // Más brillantes cuando forman figuras
-
-                    // Velocidad de agrupamiento 
-                    this.x += (this.targetX - this.x) * 0.05;
-                    this.y += (this.targetY - this.y) * 0.05;
-                } else {
-                    this.targetX = this.baseX;
-                    this.targetY = this.baseY;
-                    this.opacity = Math.random() * 0.15 + 0.05;
-                    this.baseX += this.vx;
-                    this.baseY += this.vy;
-
-                    // Bounce off walls for base positions
-                    if (this.baseX < 0 || this.baseX > canvas!.width) this.vx *= -1;
-                    if (this.baseY < 0 || this.baseY > canvas!.height) this.vy *= -1;
-
-                    // Vuelta calmada
-                    this.x += (this.targetX - this.x) * 0.02;
-                    this.y += (this.targetY - this.y) * 0.02;
-                }
-            }
-        }
+        let frame = 0;
+        let w = 0, h = 0;
+        const n = PARTICLE_COUNT;
+        const x = new Float32Array(n), y = new Float32Array(n);
+        const bx = new Float32Array(n), by = new Float32Array(n);
+        const vx = new Float32Array(n), vy = new Float32Array(n);
+        const size = new Float32Array(n), alpha = new Float32Array(n), glow = new Float32Array(n), speed = new Float32Array(n);
 
         const resize = () => {
-            canvas.width = canvas.offsetWidth;
-            canvas.height = canvas.offsetHeight;
-            init();
+            const dpr = Math.min(window.devicePixelRatio || 1, 2);
+            w = canvas.offsetWidth; h = canvas.offsetHeight;
+            canvas.width = w * dpr; canvas.height = h * dpr;
+            ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
         };
-
-        const init = () => {
-            particles = [];
-            for (let i = 0; i < particleCount; i++) {
-                particles.push(new Particle(canvas.width, canvas.height, i));
-            }
-        };
+        resize();
+        for (let i = 0; i < n; i++) {
+            x[i] = bx[i] = Math.random() * w;
+            y[i] = by[i] = Math.random() * h;
+            vx[i] = (Math.random() - 0.5) * 0.3;
+            vy[i] = (Math.random() - 0.5) * 0.3;
+            size[i] = Math.random() * 0.9 + 0.35;
+            alpha[i] = Math.random() * 0.15 + 0.05;
+            glow[i] = Math.random() * 0.45 + 0.45; // brightness once in a shape
+            speed[i] = 0.06 + Math.random() * 0.05; // slight stagger when gathering
+        }
 
         const render = () => {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            const targets = generateShapePoints(canvas.width, canvas.height, activeShape);
-            particles.forEach(p => {
-                p.update(targets, particleCount);
-                p.draw();
-            });
-            animationFrameId = requestAnimationFrame(render);
+            ctx.clearRect(0, 0, w, h);
+            ctx.fillStyle = '#ffffff';
+            const targets = targetsRef.current;
+            for (let i = 0; i < n; i++) {
+                bx[i] += vx[i]; by[i] += vy[i];
+                if (bx[i] < 0 || bx[i] > w) vx[i] *= -1;
+                if (by[i] < 0 || by[i] > h) vy[i] *= -1;
+                let a: number;
+                if (targets) {
+                    const t = targets[i];
+                    x[i] += (t.x - x[i]) * speed[i];
+                    y[i] += (t.y - y[i]) * speed[i];
+                    a = glow[i];
+                } else {
+                    x[i] += (bx[i] - x[i]) * 0.02;
+                    y[i] += (by[i] - y[i]) * 0.02;
+                    a = alpha[i];
+                }
+                ctx.globalAlpha = a;
+                ctx.beginPath();
+                ctx.arc(x[i], y[i], size[i], 0, Math.PI * 2);
+                ctx.fill();
+            }
+            ctx.globalAlpha = 1;
+            frame = requestAnimationFrame(render);
         };
 
         window.addEventListener('resize', resize);
-        resize();
         render();
-
         return () => {
             window.removeEventListener('resize', resize);
-            cancelAnimationFrame(animationFrameId);
+            cancelAnimationFrame(frame);
         };
-    }, [activeShape, mousePos, isVisible]);
+    }, [isVisible]);
 
     return <canvas ref={canvasRef} className="absolute inset-0 w-full h-full pointer-events-none z-0" />;
 }
@@ -277,14 +195,14 @@ function GlobalParticles({ activeShape, mousePos, isVisible }: { activeShape: Sh
 export function BracketsSection() {
     const t = useTranslations('HomePage');
     const [hoveredSide, setHoveredSide] = useState<string | null>(null);
-    const [centerPos, setCenterPos] = useState<{ x: number, y: number } | null>(null);
+    const [centerPos, setCenterPos] = useState<Focus>(null);
     const sectionRef = useRef<HTMLElement>(null);
     const isVisible = useInView(sectionRef, { amount: 0.1 });
 
     const categories = [
         { key: 'customers', shape: 'heart' as ShapeType, href: '/community', style: 'bg-zinc-800 text-white' },
         { key: 'builders', shape: 'brackets' as ShapeType, href: '/careers', style: 'bg-white text-black' },
-        { key: 'merchants', shape: 'circle' as ShapeType, href: '/sterling-pay', style: 'bg-white/10 text-white border border-white/10' }
+        { key: 'merchants', shape: 'globe' as ShapeType, href: '/sterling-pay', style: 'bg-white/10 text-white border border-white/10' }
     ];
 
     // Buscamos la forma activa dependiendo del hover
@@ -297,7 +215,9 @@ export function BracketsSection() {
             const childRect = e.currentTarget.getBoundingClientRect();
             setCenterPos({
                 x: childRect.left - sectionRect.left + (childRect.width / 2),
-                y: childRect.top - sectionRect.top + (childRect.height / 2)
+                y: childRect.top - sectionRect.top + (childRect.height / 2),
+                // shape radius: fits the column, never huge
+                size: Math.min(childRect.width * 0.48, 210),
             });
         }
     };
@@ -313,7 +233,7 @@ export function BracketsSection() {
         >
 
             {/* Canvas global de fondo para TODA la sección */}
-            <GlobalParticles activeShape={activeShape} mousePos={centerPos} isVisible={isVisible} />
+            <GlobalParticles activeShape={activeShape} focus={centerPos} isVisible={isVisible} />
 
             <motion.div 
                 initial={{ opacity: 0, scale: 0.85, y: 40 }}
