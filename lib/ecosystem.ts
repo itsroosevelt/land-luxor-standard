@@ -4,7 +4,7 @@ export type EcosystemAsset = { image: string; title: string; href: string; exter
 export function getEcosystemAssets(L: (en: string, es: string) => string): EcosystemAsset[] {
     return [
             {
-                image: '/assets/icons/luxor-logo.png',
+                image: '/assets/icons/esfera.png',
                 title: 'LUXOR STANDARD | $LXR',
                 href: 'https://luxorstandard.com/',
                 external: true,
