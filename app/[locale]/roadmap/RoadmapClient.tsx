@@ -507,7 +507,7 @@ export default function RoadmapPage() {
                                                             <div className="flex flex-col items-center gap-2">
                                                                 <div className="w-[300px] h-[300px] shrink-0">
                                                                     <img
-                                                                        src="https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/lxr_logo%20(1).png?alt=media&token=0b476957-bdc9-49fd-9e0b-c3d9021a5bb8"
+                                                                        src="/assets/icons/luxor-logo.png"
                                                                         className="w-full h-full object-contain mix-blend-screen opacity-90"
                                                                     />
                                                                 </div>
@@ -544,7 +544,7 @@ export default function RoadmapPage() {
                                                             <div className="flex flex-row gap-12">
                                                                 <div className="w-[300px] h-[300px] shrink-0">
                                                                     <img
-                                                                        src="https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/lxr_logo%20(1).png?alt=media&token=0b476957-bdc9-49fd-9e0b-c3d9021a5bb8"
+                                                                        src="/assets/icons/luxor-logo.png"
                                                                         className="w-full h-full object-contain mix-blend-screen opacity-90"
                                                                     />
                                                                 </div>
