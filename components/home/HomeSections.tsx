@@ -110,17 +110,16 @@ function CarouselItem({ asset, index, total, rotation, radius }: { asset: Ecosys
     const x = useTransform(rotation, (r) => Math.sin(((r + angleOffset) * Math.PI) / 180) * radius.x);
     const z = useTransform(rotation, (r) => Math.cos(((r + angleOffset) * Math.PI) / 180) * radius.z);
     const scale = useTransform(z, (zv) => (zv + PERSPECTIVE) / PERSPECTIVE);
-    const opacity = useTransform(z, (zv) => Math.min(1, Math.max(0.35, (zv + radius.z) / (2 * radius.z) + 0.3)));
     const y = useTransform(z, (zv) => 40 + zv * 0.2);
     const zIndex = useTransform(z, (zv) => Math.round(zv + CENTER_Z_INDEX));
 
     return (
-        <motion.div className="absolute top-1/2 left-1/2 pointer-events-none" style={{ x, y, scale, opacity, zIndex }}>
+        <motion.div className="absolute top-1/2 left-1/2 pointer-events-none" style={{ x, y, scale, zIndex }}>
             <div className="pointer-events-auto relative -translate-x-1/2 -translate-y-1/2 group">
                 <a href={asset.href} target={asset.external ? '_blank' : undefined} rel={asset.external ? 'noopener noreferrer' : undefined}
-                    className="block w-16 h-16 md:w-20 md:h-20 hover:scale-110 transition-all duration-500 hover:drop-shadow-[0_0_28px_rgba(59,130,246,0.5)]">
+                    className="block w-16 h-16 md:w-20 md:h-20">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={asset.image} alt={asset.title} className="w-full h-full rounded-full object-cover" />
+                    <img src={asset.image} alt={asset.title} className="w-full h-full object-contain" />
                 </a>
                 <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap bg-black/90 px-4 py-2 rounded-lg border border-white/10 text-xs font-semibold text-white pointer-events-none">
                     {asset.title}
