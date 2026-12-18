@@ -51,7 +51,7 @@ const EDGE_GAP_PX = 113;
 
 function orbitRadius() {
     const width = document.documentElement.clientWidth;
-    const itemHalf = width >= 768 ? 40 : 32; // w-20 / w-16 logos
+    const itemHalf = width >= 768 ? 56 : 40; // w-28 / w-20 logos
     const gap = Math.min(EDGE_GAP_PX, width * 0.06); // narrower on phones so the orbit still opens up
     return { x: Math.max(0, width / 2 - gap - itemHalf), z: Math.min(400, width * 0.3) };
 }
@@ -117,7 +117,7 @@ function CarouselItem({ asset, index, total, rotation, radius }: { asset: Ecosys
         <motion.div className="absolute top-1/2 left-1/2 pointer-events-none" style={{ x, y, scale, zIndex }}>
             <div className="pointer-events-auto relative -translate-x-1/2 -translate-y-1/2 group">
                 <a href={asset.href} target={asset.external ? '_blank' : undefined} rel={asset.external ? 'noopener noreferrer' : undefined}
-                    className="block w-16 h-16 md:w-20 md:h-20">
+                    className="block w-20 h-20 md:w-28 md:h-28">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={asset.image} alt={asset.title} className="w-full h-full object-contain" />
                 </a>
