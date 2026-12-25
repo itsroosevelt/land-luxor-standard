@@ -39,7 +39,7 @@ export default async function HomePage() {
   };
 
   return (
-    <div className="-mt-16 flex flex-col min-h-screen bg-black overflow-hidden font-sans">
+    <div className="-mt-16 flex flex-col gap-24 md:gap-48 min-h-screen bg-black overflow-hidden font-sans">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}
@@ -64,9 +64,7 @@ export default async function HomePage() {
       </section>
 
       <InnovationSection />
-      <div className="w-full h-16 md:h-32 bg-black" />
       <PhilosophySection />
-      <div className="w-full h-16 md:h-32 bg-black" />
       <ArchitectureSection />
       <ConnectAppButton />
 
