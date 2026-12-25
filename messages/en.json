@@ -91,7 +91,7 @@
         },
         "architecture": {
             "title": "How to acquire Luxor?",
-            "subtitle": "Luxor can be acquired from any wallet that supports Luxor, is compatible with the Solana network, or any blockchain where the token is deployed.",
+            "subtitle": "You can get LXR with any wallet compatible with the Solana network.",
             "intro": "To get LXR:",
             "items": [
                 {
@@ -100,7 +100,7 @@
                 },
                 {
                     "title": "2. Acquire LXR.",
-                    "desc": "Once the LXR/USDC pool opens on Meteora (planned for the official launch, January 1–5, 2027), you can swap USDC (or any other token, through Jupiter) for LXR from wallets such as Phantom or Royalty. Always check the official address: LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM."
+                    "desc": "Once the LXR/USDC pool opens on Meteora (planned for the official launch, January 1–5, 2027), you can swap USDC (or any other token, through Jupiter) for LXR from wallets such as Phantom. Always check the official address: LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM."
                 },
                 {
                     "title": "3. Connect your wallet to the Luxor Ecosystem.",
