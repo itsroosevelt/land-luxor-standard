@@ -12,9 +12,11 @@ interface HeroProps {
     subtitle: string;
     ctaText: string;
     ctaLink: string;
+    secondaryText: string;
+    secondaryLink: string;
 }
 
-export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) => {
+export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink, secondaryText, secondaryLink }: HeroProps) => {
     const locale = useLocale();
     const badgeText = locale === 'es' ? 'Lanzamiento oficial' : 'Official launch';
     const launchLabel = locale === 'es' ? 'Lanzamiento del token' : 'Token Launch';
@@ -107,7 +109,7 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                             <Fragment key={i}>
                                 {part}
                                 {i !== arr.length - 1 && (
-                                    <span className="bg-gradient-to-r from-blue-400 to-blue-500 bg-clip-text text-transparent">Luxor</span>
+                                    <span className="bg-gradient-to-r from-blue-600 to-blue-800 bg-clip-text text-transparent">Luxor</span>
                                 )}
                             </Fragment>
                         ))}
@@ -116,6 +118,15 @@ export const Hero = ({ eyebrow, title, subtitle, ctaText, ctaLink }: HeroProps) 
                     <p className="text-xs md:text-sm lg:text-[15px] text-white/60 mb-8 lg:mb-0 max-w-xl leading-relaxed font-sans font-light text-justify">
                         {subtitle}
                     </p>
+
+                    <div className="grid grid-cols-2 gap-3 w-full max-w-xl mb-8 lg:mb-0 lg:mt-6">
+                        <Link href={ctaLink} className="px-4 h-11 bg-white hover:bg-gray-100 text-black rounded-xl font-semibold text-sm transition-all flex items-center justify-center">
+                            {ctaText}
+                        </Link>
+                        <Link href={secondaryLink} className="px-4 h-11 border border-white/20 hover:border-white/40 text-blue-400 rounded-xl font-medium text-sm transition-all flex items-center justify-center">
+                            {secondaryText}
+                        </Link>
+                    </div>
 
                 </motion.div>
 

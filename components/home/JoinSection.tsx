@@ -1,7 +1,6 @@
 'use client';
 import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
-import { Link } from '@/i18n/routing';
 
 export function JoinSection() {
     const t = useTranslations('HomePage');
@@ -19,16 +18,11 @@ export function JoinSection() {
                     transition={{ duration: 0.8, type: "spring", bounce: 0.4 }}
                     className="space-y-6"
                 >
-                    <h2 className="text-3xl md:text-5xl font-normal text-white tracking-tight leading-tight">
+                    <h2 className="text-4xl md:text-6xl font-normal text-white tracking-tight leading-tight">
                         {t('join.title')} <br />
                         <span className="text-zinc-500">{t('join.subtitle')}</span>
                     </h2>
                     
-                    <div className="pt-10">
-                        <Link href="/community" className="inline-block bg-white text-black px-12 py-4 rounded-full text-sm font-medium hover:bg-zinc-200 hover:scale-105 active:scale-95 transition-all tracking-wide">
-                            {t('join.btn')}
-                        </Link>
-                    </div>
                 </motion.div>
             </div>
         </section>

@@ -1,7 +1,44 @@
 {
     "HomePage": {
+        "giants": {
+            "title": "Aligned with the Giants of Tomorrow",
+            "desc": "We walk toward the frontier of the possible, inspired by the vision of leaders who are redesigning our species today:",
+            "items": [
+                {
+                    "name": "Markets and Strategy",
+                    "desc": "Future vision on the movements of smart capital.",
+                    "videoId": "_L_OOxgXCTk"
+                },
+                {
+                    "name": "Elon Musk",
+                    "desc": "His quest for an interplanetary humanity teaches us that we shouldn't limit ourselves to earthly borders.",
+                    "videoId": "IgifEgm1-e0"
+                },
+                {
+                    "name": "Economic Perspective",
+                    "desc": "Deep analysis of macroeconomic variables and global technological impact.",
+                    "videoId": "jJBvQdfz1Z0"
+                },
+                {
+                    "name": "Mark Zuckerberg",
+                    "desc": "His focus on global connectivity shows us that the world is a single network.",
+                    "videoId": "gF12Xn3C-0c"
+                },
+                {
+                    "name": "Jensen Huang",
+                    "desc": "His goal is to democratize AI so that any human can be as productive as an entire company.",
+                    "videoId": "hoDYYCyxMuE"
+                },
+                {
+                    "name": "Alejandro Salomón",
+                    "desc": "Visionary entrepreneur discussing the future of digital assets and technological innovation.",
+                    "videoId": "ZWII5oAOt1Y"
+                }
+            ],
+            "disclaimer": "Videos of third parties, shown for inspiration only. They are not affiliated with Luxor and do not endorse Luxor or the LXR token."
+        },
         "title": "Luxor Equals Intelligence,\nFinance, and Web3 Security",
-        "subtitle": "Luxor Standard ($LXR) is the native utility token of the Luxor Intelligence ecosystem. Designed to maximize accessibility in the decentralized economy, $LXR serves as the preferred vehicle for payments and fees, unlocking significant discounts and exclusive access across the platform's core pillars: the Roosevelt Super Intelligence analytics suite, Royalty's financial services, and Sterling Pay's multisig and payment infrastructure, with a growing portfolio of new applications on the way.",
+        "subtitle": "Luxor Standard ($LXR) is the native utility token of the Luxor Intelligence ecosystem. Designed to maximize accessibility in the decentralized economy, $LXR serves as the preferred vehicle for payments and fees, unlocking significant discounts and exclusive access across the platform's core pillars: the Roosevelt Super Intelligence analytics suite, Royalty's financial services, and Sterling's multisig and payment infrastructure, with a growing portfolio of new applications on the way.",
         "cta_main": "Tokenomics",
         "cta_secondary": "Read the Whitepaper",
         "eyebrow": "",
@@ -10,7 +47,7 @@
             "title": "What exactly is Luxor?",
             "p1": "Luxor (LXR) is a utility token that functions as the access key to the Luxor Ecosystem.",
             "p2": "The ecosystem brings together applications, services, and tools designed to help individuals, entrepreneurs, businesses, and enterprises access a new digital economy with more efficient and accessible products and services.",
-            "p3": "LXR connects the user with the different solutions of the ecosystem: Roosevelt super intelligence, Royalty (our crypto wallet and financial app), Sterling Pay (crypto payments with multisig, token launcher and POS), business services, and future applications."
+            "p3": "LXR connects the user with the different solutions of the ecosystem: Roosevelt super intelligence, Royalty (our crypto wallet and financial app), Sterling (crypto payments with multisig, token launcher and POS), business services, and future applications."
         },
         "philosophy": {
             "title": "What is Luxor used for?",
@@ -39,7 +76,7 @@
                 },
                 {
                     "title": "",
-                    "desc": "Use Sterling Pay, our crypto payment gateway, POS and token launcher (in development)."
+                    "desc": "Use Sterling, our crypto payment gateway, POS and token launcher (in development)."
                 },
                 {
                     "title": "",
@@ -97,7 +134,7 @@
                 "badge": "Merchants and Corporations",
                 "title": "Global Market",
                 "subtitle": "Transform how your company interacts with the global market.",
-                "btn": "View Sterling Pay"
+                "btn": "View Sterling"
             }
         },
         "join": {
@@ -107,19 +144,23 @@
         },
         "showcase": {
             "title": "Where LXR is used",
-            "desc": "Luxor Intelligence products that accept LXR for payment and access. Several are still in development.",
+            "desc": "We're building the bridge between Web3 and the real world. That's why we created four products, each with its own expertise, all powered by LXR for payments and access. Several are still in development.",
             "items": [
                 {
                     "title": "Roosevelt Super Intelligence",
-                    "desc": "Super intelligence for people and businesses."
+                    "desc": "Our super intelligence for people and businesses. Its AI agents reason, use tools and connect to blockchain services to help you analyze, decide and automate everyday work. In development."
                 },
                 {
                     "title": "Royalty",
-                    "desc": "Crypto wallet and financial app, in development. You keep your keys."
+                    "desc": "Our crypto wallet and financial app built on blockchain: it brings Web3 money into everyday life around the world. You keep your keys. Royalty is not a bank. In development."
                 },
                 {
-                    "title": "Sterling Pay",
-                    "desc": "Crypto payments, POS and token launcher, in development."
+                    "title": "Sterling",
+                    "desc": "Multisig, token launcher and payments in one multichain platform: protect shared funds with multiple signatures, launch your own token and accept crypto payments, with point of sale for merchants. In development."
+                },
+                {
+                    "title": "Krown",
+                    "desc": "Our new social network, where Web3 technology meets social media and the real world, connecting people, communities and what they do offline. In development."
                 }
             ]
         }
@@ -296,7 +337,7 @@
         "col_onchain_title": "On-Chain Links",
         "col_onchain_desc": "Monitor Luxor in real-time.",
         "link_holders": "Holders (Orb)",
-        "link_integra": "Sterling Pay",
+        "link_integra": "Sterling",
         "link_verified": "Verified Contract",
         "link_jupiter": "Jupiter (Swap)",
         "link_certificates": "Certificates",
@@ -312,7 +353,7 @@
         "asset_lxr": "$LXR | Luxor Standard · utility token",
         "asset_xls": "$XLS | Excelsior · future",
         "asset_usdx": "$USDX | Stablecoin · future",
-        "eco_luxor_pay": "Sterling Pay",
+        "eco_luxor_pay": "Sterling",
         "eco_royalty": "Royalty",
         "eco_glasses": "RSI Glasses",
         "eco_rai": "Roosevelt Super Intelligence (RSI)",
@@ -352,7 +393,7 @@
                 },
                 {
                     "title": "Product Ecosystem",
-                    "desc": "We are building the physical and digital layer of our network. We are currently developing Roosevelt super intelligence (SI), accessible through byroosevelt.com. In parallel, we build Sterling Pay (our crypto payment gateway) and RSI Glasses. These products are connected natively to Roosevelt to unify the ecosystem experience."
+                    "desc": "We are building the physical and digital layer of our network. We are currently developing Roosevelt super intelligence (SI), accessible through byroosevelt.com. In parallel, we build Sterling (our crypto payment gateway) and RSI Glasses. These products are connected natively to Roosevelt to unify the ecosystem experience."
                 }
             ]
         },
@@ -532,7 +573,7 @@
                 },
                 {
                     "q": "How do super intelligence and hardware connect with the token?",
-                    "a": "LXR is the means of payment inside Luxor applications: you pay for Roosevelt super intelligence, Royalty and Sterling Pay services with LXR. Network gas (SOL) is paid by Luxor for its users, so you only need LXR."
+                    "a": "LXR is the means of payment inside Luxor applications: you pay for Roosevelt super intelligence, Royalty and Sterling services with LXR. Network gas (SOL) is paid by Luxor for its users, so you only need LXR."
                 },
                 {
                     "q": "When did the private sale end?",
@@ -653,10 +694,10 @@
     },
     "Metadata": {
         "title": "Luxor Standard | $LXR",
-        "description": "Connecting users, real world businesses & web3 technology. Discover the Luxor Intelligence ecosystem on Solana: Sterling Pay POS, Royalty, RSI Glasses, $LXR, $USDX, Roosevelt Super Intelligence (RSI), and Excelsior RWA ($XLS).",
+        "description": "Connecting users, real world businesses & web3 technology. Discover the Luxor Intelligence ecosystem on Solana: Sterling POS, Royalty, RSI Glasses, $LXR, $USDX, Roosevelt Super Intelligence (RSI), and Excelsior RWA ($XLS).",
         "luxorPay": {
-            "title": "Sterling Pay - Crypto payments | Luxor Standard",
-            "description": "Sterling Pay: crypto payment gateway, POS and token launcher on Solana, with multisig security. In development built on the Solana network."
+            "title": "Sterling - Crypto payments | Luxor Standard",
+            "description": "Sterling: crypto payment gateway, POS and token launcher on Solana, with multisig security. In development built on the Solana network."
         },
         "intelligentGlasses": {
             "title": "RSI Glasses - Super intelligence wearable | Luxor Standard",
@@ -730,7 +771,7 @@
             "addresses": "Official addresses",
             "pay_roosevelt": "Pay for Roosevelt Super Intelligence (RSI)",
             "pay_royalty": "Royalty wallet",
-            "pay_sterling": "Pay with Sterling Pay",
+            "pay_sterling": "Pay with Sterling",
             "holder_benefits": "Holder discounts and priority"
         },
         "f": {

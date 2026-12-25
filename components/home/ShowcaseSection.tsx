@@ -2,6 +2,7 @@
 import { useState, useRef, useEffect } from 'react';
 import { useInView, motion } from 'framer-motion';
 import { useTranslations } from 'next-intl';
+import Image from 'next/image';
 import { ChevronRight, ChevronLeft } from 'lucide-react';
 
 function ShowcaseVideo({ src, className }: { src: string, className: string }) {
@@ -38,19 +39,28 @@ export function ShowcaseSection() {
 
     const items = [
         {
-            title: t('showcase.items.0.title'),
-            desc: t('showcase.items.0.desc'),
-            videoSrc: "https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/anto.mp4?alt=media&token=c3f44782-2f93-4006-bf0d-25c86a6b32ec"
+            title: t('showcase.items.3.title'),
+            desc: t('showcase.items.3.desc'),
+            iconSrc: "/images/apps/krown.jpg",
+                        videoSrc: "https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/into.mp4?alt=media&token=b7b792eb-2f97-47d9-8e0e-6b9ed36232ad"
         },
         {
-            title: t('showcase.items.1.title'),
-            desc: t('showcase.items.1.desc'),
+            title: t('showcase.items.0.title'),
+            desc: t('showcase.items.0.desc'),
+            iconSrc: "/images/apps/roosevelt.jpg",
             videoSrc: "https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/ente.mp4?alt=media&token=9e649051-bf4e-44e4-af61-c0b6bac55c2c"
         },
         {
             title: t('showcase.items.2.title'),
             desc: t('showcase.items.2.desc'),
-            videoSrc: "https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/into.mp4?alt=media&token=b7b792eb-2f97-47d9-8e0e-6b9ed36232ad"
+            iconSrc: "/images/apps/sterling.jpg",
+            videoSrc: "https://firebasestorage.googleapis.com/v0/b/udreamms-platform-1.firebasestorage.app/o/anto.mp4?alt=media&token=c3f44782-2f93-4006-bf0d-25c86a6b32ec"
+        },
+        {
+            title: t('showcase.items.1.title'),
+            desc: t('showcase.items.1.desc'),
+            iconSrc: "/images/apps/royalty.jpg",
+            videoSrc: "https://firebasestorage.googleapis.com/v0/b/landluxor.firebasestorage.app/o/RJF%2F12647214_1920_1080_30fps.mp4?alt=media&token=2854ca2b-3566-4146-8854-d51094385776"
         }
     ];
 
@@ -76,7 +86,7 @@ export function ShowcaseSection() {
                             whileInView={{ opacity: 1, y: 0 }}
                             viewport={{ once: true }}
                             transition={{ delay: 0.1 }}
-                            className="text-zinc-500 text-base md:text-base leading-relaxed max-w-md lg:text-right font-light"
+                            className="text-white text-base md:text-lg leading-relaxed max-w-md lg:text-right font-light"
                         >
                             {t('showcase.desc')}
                         </motion.p>
@@ -89,15 +99,22 @@ export function ShowcaseSection() {
                         {items.map((item, idx) => (
                             <div key={idx} className="min-w-[85%] md:min-w-[48%] space-y-8 group">
                                 <div className="aspect-video w-full rounded-[40px] bg-black border border-white/10 overflow-hidden relative shadow-[0_0_50px_rgba(0,0,0,0.5)]">
-                                    <ShowcaseVideo 
+                                    <ShowcaseVideo
                                         src={item.videoSrc}
                                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                                     />
                                     <div className="absolute inset-0 bg-gradient-to-tr from-white/10 via-transparent to-black/40 pointer-events-none" />
+                                    <Image
+                                        src={item.iconSrc}
+                                        alt={`${item.title} icon`}
+                                        width={80}
+                                        height={80}
+                                        className="absolute top-4 left-4 md:top-6 md:left-6 w-14 h-14 md:w-20 md:h-20 rounded-2xl object-cover"
+                                    />
                                 </div>
                                 <div className={`space-y-4 px-2 transition-opacity duration-500 ${idx === activeIdx ? 'opacity-100' : 'opacity-40'}`}>
-                                    <h3 className="text-sm font-medium text-white tracking-wide">{item.title}</h3>
-                                    <p className="text-xs md:text-sm text-zinc-500 max-w-xs leading-relaxed">
+                                    <h3 className="text-lg md:text-xl font-medium text-white tracking-wide">{item.title}</h3>
+                                    <p className="text-sm md:text-base text-white max-w-md leading-relaxed">
                                         {item.desc}
                                     </p>
                                 </div>

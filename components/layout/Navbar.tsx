@@ -23,6 +23,7 @@ import Image from 'next/image';
 import { getSocialLinks } from '@/lib/social-links';
 import { RiskNotice } from '@/components/legal/RiskNotice';
 import { getEcosystemAssets } from '@/lib/ecosystem';
+import { inter } from '@/lib/fonts';
 
 const MULTISIG_WALLET = 'FEARFtN9VueEFVDCahtoWGu1A8Xdsmr2et3iWqAVo6hg';
 
@@ -149,7 +150,7 @@ export default function Navbar() {
         ecosystem: [
             { icon: Cpu, title: 'Roosevelt Super Intelligence (RSI)', desc: L('Super intelligence for people and businesses', 'Superinteligencia para personas y empresas'), href: 'https://www.byroosevelt.com/', external: true },
             { icon: Wallet, title: 'Royalty', desc: L('Crypto wallet and financial app', 'Wallet y app financiera cripto'), href: '/coming-soon' },
-            { icon: Store, title: 'Sterling Pay', desc: L('Crypto payments, POS and token launcher', 'Pagos cripto, POS y lanzador de tokens'), href: '/sterling-pay' },
+            { icon: Store, title: 'Sterling', desc: L('Crypto payments, POS and token launcher', 'Pagos cripto, POS y lanzador de tokens'), href: '/sterling-pay' },
             { icon: Compass, title: L('RSI Glasses', 'Gafas RSI'), desc: L('Smart glasses connected to RSI', 'Gafas inteligentes conectadas a RSI'), href: '/intelligent-glasses' },
             { icon: Sparkles, title: 'Luxor Origin (LXRO)', desc: L('Future token, in design', 'Token futuro, en diseño'), href: '/lux-origin' },
         ],
@@ -165,7 +166,7 @@ export default function Navbar() {
             { icon: Telescope, title: t('mega.util_title_3'), desc: t('solscan_desc'), href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', external: true },
         ],
         business: [
-            { icon: Store, title: 'Sterling Pay', desc: L('Accept crypto in your business', 'Acepta cripto en tu negocio'), href: '/sterling-pay' },
+            { icon: Store, title: 'Sterling', desc: L('Accept crypto in your business', 'Acepta cripto en tu negocio'), href: '/sterling-pay' },
             { icon: Handshake, title: L('Partnerships', 'Alianzas'), desc: 'partners@luxorstandard.com', href: 'mailto:partners@luxorstandard.com', external: true },
             { icon: Briefcase, title: L('Careers', 'Empleo'), desc: L('Open positions at Luxor', 'Vacantes en Luxor'), href: '/careers' },
         ],
@@ -284,24 +285,24 @@ export default function Navbar() {
                                     {/* Combined Price + Buy Button */}
                                     <Link
                                         href="/luxor"
-                                        className="flex items-center bg-white/5 border border-white/10 rounded-full h-9 hover:bg-white/10 hover:border-white/20 transition-all group overflow-hidden"
+                                        className="flex items-center bg-white/5 border border-white/10 rounded-xl h-9 hover:bg-white/10 hover:border-white/20 transition-all group overflow-hidden"
                                     >
                                         <div className="flex items-center gap-2 px-4 h-full">
                                             <div className="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse" />
                                             <span className="text-[10px] text-white/40 font-medium tracking-widest uppercase">LXR</span>
                                             <span className="text-xs text-white font-sans font-medium">Solana</span>
                                         </div>
-                                        <div className="bg-blue-800 group-hover:bg-blue-900 text-white px-5 h-full flex items-center justify-center text-xs font-sans font-medium border-l border-white/10 transition-colors">
+                                        <div className="bg-gradient-to-r from-blue-600 to-blue-800 group-hover:brightness-110 text-white px-5 h-full flex items-center justify-center text-xs font-sans font-medium border-l border-white/10 transition-all">
                                             {t('token_cta')}
                                         </div>
                                     </Link>
 
                                     <button
                                         onClick={handleConnectPhantom}
-                                        className="flex items-center gap-2 bg-[#AB9FF2] border border-transparent rounded-full h-9 px-4 hover:bg-[#9f93e6] transition-all text-white text-xs font-sans font-medium shadow-md shadow-[#AB9FF2]/20"
+                                        className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-blue-800 rounded-xl h-9 px-4 hover:brightness-110 transition-all text-white text-xs font-sans font-medium shadow-md shadow-blue-800/20"
                                     >
                                         <Wallet size={14} />
-                                        {connected ? (publicKey ? `${publicKey.toBase58().slice(0, 4)}...${publicKey.toBase58().slice(-4)}` : 'CONNECTED') : 'CONNECT PHANTOM'}
+                                        <span className={`${inter.className} text-white`}>{connected ? (publicKey ? `${publicKey.toBase58().slice(0, 4)}...${publicKey.toBase58().slice(-4)}` : 'CONNECTED') : 'CONNECT APP'}</span>
                                     </button>
 
                                 </div>
@@ -541,7 +542,7 @@ export default function Navbar() {
                                             initial={{ opacity: 0, scale: 0.95 }}
                                             animate={{ opacity: 1, scale: 1 }}
                                             transition={{ delay: 0.2 }}
-                                            className="w-full bg-blue-600 text-white rounded-full h-16 flex items-center justify-center font-semibold text-lg active:scale-95 transition-all shadow-2xl shadow-blue-600/20"
+                                            className="w-full bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-xl h-16 flex items-center justify-center font-semibold text-lg active:scale-95 transition-all shadow-2xl shadow-blue-800/20"
                                         >
                                             {t('token_cta')}
                                         </motion.button>
@@ -552,10 +553,10 @@ export default function Navbar() {
                                         animate={{ opacity: 1, scale: 1 }}
                                         transition={{ delay: 0.3 }}
                                         onClick={handleConnectPhantom}
-                                        className="w-full bg-[#AB9FF2] border border-transparent text-white rounded-full h-16 flex items-center justify-center gap-2 font-semibold text-lg active:scale-95 transition-all shadow-2xl shadow-[#AB9FF2]/30"
+                                        className="w-full bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-xl h-16 flex items-center justify-center gap-2 font-semibold text-lg active:scale-95 transition-all shadow-2xl shadow-blue-800/20"
                                     >
                                         <Wallet size={20} />
-                                        {connected ? (publicKey ? `${publicKey.toBase58().slice(0, 4)}...${publicKey.toBase58().slice(-4)}` : 'CONNECTED') : 'CONNECT PHANTOM'}
+                                        <span className={`${inter.className} text-white`}>{connected ? (publicKey ? `${publicKey.toBase58().slice(0, 4)}...${publicKey.toBase58().slice(-4)}` : 'CONNECTED') : 'CONNECT APP'}</span>
                                     </motion.button>
 
                                     <div onClick={() => setMobileMenuOpen(false)}>

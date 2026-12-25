@@ -15,8 +15,8 @@ export type LegalSection = { heading: string; paragraphs: string[] };
 export type LegalDoc = { title: string; summary: string; sections: LegalSection[] };
 
 export const LEGAL_LAST_UPDATED: Record<LegalLocale, string> = {
-    en: 'December 4, 2026',
-    es: '4 de diciembre de 2026',
+    en: 'December 25, 2026',
+    es: '25 de diciembre de 2026',
 };
 
 export const COMPANY = {
@@ -38,7 +38,8 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
             summary: `These Terms govern your use of this website and of the Luxor Standard (LXR) token information it contains. By using the website you accept them.`,
             sections: [
                 { heading: '1. Who we are', paragraphs: [
-                    `This website is operated by ${C.name}, a limited liability company organized in the State of ${C.state}, with its address at ${C.address} ("Luxor", "we"). Contact: ${C.email}.`,
+                    `This website is operated by ${C.name}, a limited liability company organized in the State of ${C.state}, with its address at ${C.address} ("Luxor Intelligence", "Luxor", "we"). Contact: ${C.email}.`,
+                    `Luxor Intelligence LLC and Luxor Standard are two different companies. Luxor Standard is the company of the LXR token. At present, Luxor Intelligence LLC controls and administers everything described on this website, including the website, the LXR token, its multisig vaults and the private sale. That control may be transferred gradually, and each change will be announced on this website.`,
                     `Luxor may assign these Terms and the administration of the LXR ecosystem to an affiliated entity. Any such change will be announced on this website.`,
                 ]},
                 { heading: '2. What LXR is', paragraphs: [
@@ -65,6 +66,8 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                 ]},
                 { heading: '7. Third-party services', paragraphs: [
                     `LXR works with third-party services such as the Solana network, wallets (for example Phantom), Squads, Streamflow and Meteora. Luxor does not control these services and is not responsible for their operation, availability or security.`,
+                    `When you use a third-party service, its own terms, risks and privacy policy apply. A mention or link does not mean that Luxor recommends or guarantees it.`,
+                    `Luxor may restrict or block access to parts of this website from any jurisdiction, at any time, when the law or risk requires it.`,
                 ]},
                 { heading: '8. No warranties', paragraphs: [
                     `The website and its content are provided "as is" and "as available", without warranties of any kind, express or implied, including accuracy, fitness for a particular purpose, or non-infringement.`,
@@ -115,7 +118,7 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                     `Depending on where you live (for example the EU GDPR, California CCPA, or the data protection laws of Latin American countries), you may have the right to access, correct, delete, restrict or object to the processing of your data, and to data portability. Write to ${C.email}. You may also complain to your local data protection authority.`,
                 ]},
                 { heading: '9. Cookies', paragraphs: [
-                    `We use cookies and similar technologies for analytics (Google Analytics) and for the website to work. You can block them in your browser settings.`,
+                    `We use technologies needed for the website to work. Google Analytics sets analytics cookies only if you accept them in the cookie notice. You can change your choice by clearing the site data in your browser.`,
                 ]},
                 { heading: '10. Minors', paragraphs: [
                     `The website is not intended for people under 18, and we do not knowingly collect their data.`,
@@ -160,7 +163,11 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                     `Private sale contributions are not refundable, even if the soft cap was not reached. Tokens are delivered gradually through vesting and are not available all at once.`,
                 ]},
                 { heading: 'Products under development', paragraphs: [
-                    `The utility of LXR depends on Luxor applications (such as Roosevelt Super Intelligence (RSI), Royalty, Sterling Pay and RSI Glasses) that are still in development. They may be delayed, change or never launch. XLS, USDX and Luxor Origin (LXRO) are not issued or available.`,
+                    `The utility of LXR depends on Luxor applications (such as Roosevelt Super Intelligence (RSI), Royalty, Sterling and RSI Glasses) that are still in development. They may be delayed, change or never launch. XLS, USDX and Luxor Origin (LXRO) are not issued or available.`,
+                ]},
+                { heading: 'Not money and not insured', paragraphs: [
+                    `LXR and other crypto-assets are not legal tender. They are not bank deposits and are not insured by the FDIC, SIPC or any government program.`,
+                    `Royalty is not a bank.`,
                 ]},
                 { heading: 'Token powers held by the multisig', paragraphs: [
                     `The Luxor multisig (4 of 6 signatures) holds the mint authority, the authority to change the transfer fee (public commitment: never above 2%), and the token metadata. A scheduled issuance of 50,625,000 LXR every 5 years from 2030 increases the supply. Tools such as Jupiter or RugCheck may show these powers as warnings.`,
@@ -170,6 +177,9 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                 ]},
                 { heading: 'Concentration of supply', paragraphs: [
                     `At creation, the entire supply of 2,025,000,000 LXR was distributed to vaults controlled by the Luxor multisig. Decisions to move those tokens are made by the team and may affect the market.`,
+                ]},
+                { heading: 'Transactions by the team', paragraphs: [
+                    `Luxor Intelligence LLC, its affiliates and members of the team may buy, sell or provide liquidity for LXR, and are under no obligation to do so. These transactions may affect the market price. Do not rely on past transactions as a sign of future ones.`,
                 ]},
                 { heading: 'Security and technology', paragraphs: [
                     `LXR uses the standard Solana Token-2022 program and third-party programs (Squads, Streamflow, Meteora). These, the Solana network or wallets may fail, be attacked or have errors. An independent security review of the setup is planned before the launch and has not been completed yet.`,
@@ -189,7 +199,8 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
             summary: `Estos Términos regulan el uso de esta web y de la información sobre el token Luxor Standard (LXR) que contiene. Al usar la web, los aceptas.`,
             sections: [
                 { heading: '1. Quiénes somos', paragraphs: [
-                    `Esta web la opera ${C.name}, una sociedad de responsabilidad limitada constituida en el estado de ${C.state}, con domicilio en ${C.address} ("Luxor", "nosotros"). Contacto: ${C.email}.`,
+                    `Esta web la opera ${C.name}, una sociedad de responsabilidad limitada constituida en el estado de ${C.state}, con domicilio en ${C.address} ("Luxor Intelligence", "Luxor", "nosotros"). Contacto: ${C.email}.`,
+                    `Luxor Intelligence LLC y Luxor Standard son dos empresas diferentes. Luxor Standard es la empresa del token LXR. Por el momento, Luxor Intelligence LLC controla y administra todo lo descrito en esta web, incluidos la web, el token LXR, sus vaults multisig y la venta privada. Ese control podrá transferirse de forma gradual, y cada cambio se anunciará en esta web.`,
                     `Luxor puede ceder estos Términos y la administración del ecosistema LXR a una entidad afiliada. Cualquier cambio de este tipo se anunciará en esta web.`,
                 ]},
                 { heading: '2. Qué es LXR', paragraphs: [
@@ -216,6 +227,8 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                 ]},
                 { heading: '7. Servicios de terceros', paragraphs: [
                     `LXR funciona con servicios de terceros como la red Solana, wallets (por ejemplo Phantom), Squads, Streamflow y Meteora. Luxor no controla estos servicios y no responde por su funcionamiento, disponibilidad ni seguridad.`,
+                    `Cuando usas un servicio de terceros, se aplican sus propios términos, riesgos y política de privacidad. Mencionarlo o enlazarlo no significa que Luxor lo recomiende ni lo garantice.`,
+                    `Luxor puede restringir o bloquear el acceso a partes de esta web desde cualquier jurisdicción, en cualquier momento, cuando la ley o el riesgo lo exijan.`,
                 ]},
                 { heading: '8. Sin garantías', paragraphs: [
                     `La web y su contenido se ofrecen "tal cual" y "según disponibilidad", sin garantías de ningún tipo, expresas o implícitas, incluidas las de exactitud, idoneidad para un fin concreto o no infracción.`,
@@ -266,7 +279,7 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                     `Según dónde vivas (por ejemplo el RGPD de la UE, la CCPA de California o las leyes de protección de datos de los países de Latinoamérica), puedes tener derecho a acceder, rectificar, suprimir, limitar u oponerte al tratamiento de tus datos, y a la portabilidad. Escríbenos a ${C.email}. También puedes reclamar ante la autoridad de protección de datos de tu país.`,
                 ]},
                 { heading: '9. Cookies', paragraphs: [
-                    `Usamos cookies y tecnologías similares para analítica (Google Analytics) y para que la web funcione. Puedes bloquearlas en la configuración de tu navegador.`,
+                    `Usamos las tecnologías necesarias para que la web funcione. Google Analytics solo guarda cookies de analítica si las aceptas en el aviso de cookies. Puedes cambiar tu elección borrando los datos del sitio en tu navegador.`,
                 ]},
                 { heading: '10. Menores', paragraphs: [
                     `La web no está dirigida a menores de 18 años y no recogemos sus datos de forma consciente.`,
@@ -311,7 +324,11 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                     `Los aportes a la venta privada no son reembolsables, aunque no se haya alcanzado el soft cap. Los tokens se entregan poco a poco mediante vesting y no están disponibles de una sola vez.`,
                 ]},
                 { heading: 'Productos en desarrollo', paragraphs: [
-                    `La utilidad de LXR depende de aplicaciones de Luxor (como Roosevelt Super Intelligence (RSI), Royalty, Sterling Pay y las gafas RSI) que siguen en desarrollo. Pueden retrasarse, cambiar o no lanzarse nunca. XLS, USDX y Luxor Origin (LXRO) no están emitidos ni disponibles.`,
+                    `La utilidad de LXR depende de aplicaciones de Luxor (como Roosevelt Super Intelligence (RSI), Royalty, Sterling y las gafas RSI) que siguen en desarrollo. Pueden retrasarse, cambiar o no lanzarse nunca. XLS, USDX y Luxor Origin (LXRO) no están emitidos ni disponibles.`,
+                ]},
+                { heading: 'No es dinero ni está asegurado', paragraphs: [
+                    `LXR y los demás criptoactivos no son moneda de curso legal. No son depósitos bancarios y no están asegurados por la FDIC, la SIPC ni ningún programa del gobierno.`,
+                    `Royalty no es un banco.`,
                 ]},
                 { heading: 'Poderes del token en el multisig', paragraphs: [
                     `El multisig de Luxor (4 de 6 firmas) tiene la autoridad de emisión, la de cambiar la comisión de transferencia (compromiso público: nunca más del 2%) y la de la metadata del token. Una emisión programada de 50.625.000 LXR cada 5 años desde 2030 aumenta el supply. Herramientas como Jupiter o RugCheck pueden mostrar estos poderes como alertas.`,
@@ -321,6 +338,9 @@ export const LEGAL_CONTENT: Record<LegalLocale, Record<LegalDocId, LegalDoc>> = 
                 ]},
                 { heading: 'Concentración del supply', paragraphs: [
                     `Al crearse, todo el supply de 2.025.000.000 LXR se repartió en vaults controlados por el multisig de Luxor. Las decisiones de mover esos tokens las toma el equipo y pueden afectar al mercado.`,
+                ]},
+                { heading: 'Operaciones del equipo', paragraphs: [
+                    `Luxor Intelligence LLC, sus afiliadas y miembros del equipo pueden comprar, vender o aportar liquidez de LXR, y no tienen obligación de hacerlo. Estas operaciones pueden afectar el precio de mercado. No tomes operaciones pasadas como señal de operaciones futuras.`,
                 ]},
                 { heading: 'Seguridad y tecnología', paragraphs: [
                     `LXR usa el programa estándar Token-2022 de Solana y programas de terceros (Squads, Streamflow, Meteora). Estos, la red Solana o las wallets pueden fallar, ser atacados o tener errores. Hay prevista una revisión de seguridad independiente antes del lanzamiento, que todavía no se ha hecho.`,

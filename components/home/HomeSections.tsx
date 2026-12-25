@@ -30,10 +30,10 @@ export function EcosystemSection() {
     return (
         <section className="py-32 md:py-40 bg-black">
             <motion.div {...reveal} className="w-full text-center">
-                <h2 className={`${H2} px-6`}>{L('An ever-growing ecosystem', 'Un ecosistema en crecimiento')}</h2>
-                <p className="mt-6 text-base leading-relaxed text-zinc-400 max-w-2xl mx-auto px-6">
-                    {L('Projects and communities connected to Luxor across the Americas. Drag to explore.',
-                       'Proyectos y comunidades conectados a Luxor en todas las Américas. Arrastra para explorar.')}
+                <h2 className="text-4xl md:text-6xl font-medium text-white tracking-tight leading-[1.1] px-6">{L('One ecosystem, built to grow', 'Un ecosistema creado para crecer')}</h2>
+                <p className="mt-6 text-lg md:text-xl leading-relaxed text-white max-w-2xl mx-auto px-6">
+                    {L('Discover the projects and communities connecting with Luxor across the Americas. Drag to explore.',
+                       'Descubre los proyectos y comunidades que se conectan con Luxor en todas las Américas. Arrastra para explorar.')}
                 </p>
                 <EcosystemCarousel assets={getEcosystemAssets(L)} />
             </motion.div>
@@ -117,9 +117,9 @@ function CarouselItem({ asset, index, total, rotation, radius }: { asset: Ecosys
         <motion.div className="absolute top-1/2 left-1/2 pointer-events-none" style={{ x, y, scale, zIndex }}>
             <div className="pointer-events-auto relative -translate-x-1/2 -translate-y-1/2 group">
                 <a href={asset.href} target={asset.external ? '_blank' : undefined} rel={asset.external ? 'noopener noreferrer' : undefined}
-                    className="block w-14 h-14 md:w-20 md:h-20">
+                    className="flex w-14 h-14 md:w-20 md:h-20 items-center justify-center overflow-hidden rounded-full border border-white/[0.07] bg-transparent">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={asset.image} alt={asset.title} className="w-full h-full object-contain" />
+                    <img src={asset.image} alt={asset.title} className={asset.round ? 'w-full h-full object-contain' : asset.small ? 'w-[62%] h-[62%] object-contain' : 'w-[76%] h-[76%] object-contain'} />
                 </a>
                 <div className="absolute top-full left-1/2 -translate-x-1/2 mt-4 opacity-0 group-hover:opacity-100 transition-opacity whitespace-nowrap bg-black/90 px-4 py-2 rounded-lg border border-white/10 text-xs font-semibold text-white pointer-events-none">
                     {asset.title}
@@ -146,7 +146,7 @@ export function FutureSection() {
             <motion.div {...reveal} className="max-w-6xl mx-auto">
                 <div className="text-center max-w-3xl mx-auto mb-20">
                     <span className={EYEBROW}>{L('What comes next', 'Lo que viene')}</span>
-                    <h2 className={`${H2} mb-6`}>{L('Future modules', 'Módulos futuros')}</h2>
+                    <h2 className="text-5xl md:text-7xl font-medium text-white tracking-tight leading-[1.1] mb-6">{L('Future modules', 'Módulos futuros')}</h2>
                     <p className="text-zinc-400 text-base leading-relaxed">
                         {L('None of these tokens exists yet. They will launch only with a final design, legal review and an audit. Any token using these names today is fake.',
                            'Ninguno de estos tokens existe todavía. Se lanzarán solo con diseño final, revisión legal y auditoría. Cualquier token con estos nombres hoy es falso.')}
@@ -157,7 +157,7 @@ export function FutureSection() {
                         <Link key={m.sym} href={m.href} className="group block">
                             <div className="text-5xl md:text-6xl font-semibold tracking-tight bg-gradient-to-b from-white to-white/30 bg-clip-text text-transparent">${m.sym}</div>
                             <h3 className="mt-5 text-xl font-semibold text-white">{m.name}</h3>
-                            <p className="mt-1 text-[11px] uppercase tracking-[0.18em] text-amber-300/80">{L('In design', 'En diseño')}</p>
+                            <p className="mt-1 text-[11px] uppercase tracking-[0.18em] text-blue-400">{L('In design', 'En diseño')}</p>
                             <p className="mt-4 text-sm text-zinc-400 leading-relaxed max-w-xs mx-auto">{m.d}</p>
                         </Link>
                     ))}

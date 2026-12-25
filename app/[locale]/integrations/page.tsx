@@ -6,7 +6,7 @@ import { getTranslations } from 'next-intl/server';
 const staticIntegrations = [
     {
         id: 'sterling-pay-pos',
-        title: { en: 'Sterling Pay POS', es: 'Sterling Pay POS' },
+        title: { en: 'Sterling POS', es: 'Sterling POS' },
         description: { en: 'Point of sale system integrated with Solana Pay, in development.', es: 'Sistema de punto de venta integrado con Solana Pay, en desarrollo.' },
         imageUrl: '/images/token-dark.png'
     },

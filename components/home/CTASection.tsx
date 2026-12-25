@@ -2,6 +2,7 @@
 import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
 import { Link } from '@/i18n/routing';
+import { ConnectAppButton } from './ConnectAppButton';
 
 export function CTASection() {
     const t = useTranslations('HomePage');
@@ -22,11 +23,11 @@ export function CTASection() {
                     {t('cta.desc')}
                 </p>
 
-                <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
-                    <Link href="/luxor" className="px-8 py-4 bg-white text-black font-semibold rounded-full hover:bg-zinc-200 transition-colors w-full sm:w-auto text-center">
-                        {t('cta.btn_join')}
+                <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <Link href="/luxor" className="h-9 text-sm px-8 inline-flex items-center justify-center rounded-xl bg-white text-black font-semibold hover:bg-zinc-200 transition-colors w-full sm:w-auto">
+                        Tokenomics
                     </Link>
-                    <Link href="/transparency" className="px-8 py-4 bg-transparent border border-white/30 text-white font-semibold rounded-full hover:bg-white/5 transition-colors w-full sm:w-auto inline-block">
+                    <Link href="/transparency" className="h-9 text-sm px-8 inline-flex items-center justify-center rounded-xl border border-white/30 text-white font-semibold hover:bg-white/5 transition-colors w-full sm:w-auto">
                         {t('cta.btn_buy')}
                     </Link>
                 </div>
@@ -39,6 +40,10 @@ export function CTASection() {
                             className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         />
                     </div>
+                </div>
+
+                <div className="mt-24 md:mt-32 flex justify-center">
+                    <ConnectAppButton inline />
                 </div>
             </motion.div>
         </section>

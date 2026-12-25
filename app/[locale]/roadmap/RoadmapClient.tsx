@@ -523,7 +523,7 @@ export default function RoadmapPage() {
                                                                     />
                                                                 </div>
                                                                 <span className="text-sm md:text-base font-medium text-white/40 whitespace-nowrap">
-                                                                    Sterling Pay
+                                                                    Sterling
                                                                 </span>
                                                             </div>
                                                         </div>

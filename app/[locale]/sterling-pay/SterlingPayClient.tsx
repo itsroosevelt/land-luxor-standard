@@ -25,7 +25,7 @@ export default function SterlingPayClient() {
                         <span className="text-white/20">{es ? 'Próximamente.' : 'Coming soon.'}</span>
                     </h1>
                     <p className="mt-8 text-white/40 text-sm md:text-base font-light max-w-lg mx-auto leading-relaxed">
-                        {es ? 'Estamos construyendo Sterling Pay, una pasarela de pagos en Solana para que los comercios acepten LXR y otros activos digitales de forma rápida y segura. Todavía está en desarrollo.' : 'We are building Sterling Pay, a payment gateway on Solana so merchants can accept LXR and other digital assets quickly and safely. It is still in development.'}
+                        {es ? 'Estamos construyendo Sterling, una pasarela de pagos en Solana para que los comercios acepten LXR y otros activos digitales de forma rápida y segura. Todavía está en desarrollo.' : 'We are building Sterling, a payment gateway on Solana so merchants can accept LXR and other digital assets quickly and safely. It is still in development.'}
                     </p>
                 </motion.div>
 
