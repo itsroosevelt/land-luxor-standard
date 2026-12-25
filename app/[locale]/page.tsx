@@ -6,11 +6,8 @@ import { IconMarquee } from '@/components/home/IconMarquee';
 import { InnovationSection } from '@/components/home/InnovationSection';
 import { PhilosophySection } from '@/components/home/PhilosophySection';
 import { ArchitectureSection } from '@/components/home/ArchitectureSection';
-import { CommunityChannels } from '@/components/home/CommunityChannels';
-import { FloatingJoinButton } from '@/components/home/FloatingJoinButton';
 import { ConnectAppButton } from '@/components/home/ConnectAppButton';
 import BracketsSectionClient from '@/components/home/BracketsSectionClient';
-import { RiskNotice } from '@/components/legal/RiskNotice';
 
 // Heavy/interactive sections loaded only when needed
 const JoinSection = dynamic(() => import('@/components/home/JoinSection').then(m => m.JoinSection));
@@ -56,30 +53,25 @@ export default async function HomePage() {
       <BlueParticles />
       <IconMarquee />
 
-      <section className="relative w-full flex flex-col justify-center py-32 md:py-48 px-6 bg-transparent z-20">
-        <div>
-          <CommunityChannels />
-        </div>
-        <RiskNotice className="mt-12" />
-      </section>
-
+      {/* What it is and what it is for */}
       <InnovationSection />
       <PhilosophySection />
+
+      {/* Products */}
+      <JoinSection />
+      <ShowcaseSection />
+      <BracketsSectionClient />
+
+      {/* How to get it */}
       <ArchitectureSection />
       <ConnectAppButton />
 
-      <BracketsSectionClient />
-
-      <JoinSection />
-      <ShowcaseSection />
-      <FloatingJoinButton />
-
+      {/* Trust, launch and what comes next */}
+      <TrustSection />
+      <CTASection />
       <FutureSection />
       <EcosystemSection />
-      <TrustSection />
       <GiantsSection />
-
-      <CTASection />
     </div>
   );
 }
