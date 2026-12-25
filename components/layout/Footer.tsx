@@ -40,20 +40,21 @@ export default function Footer() {
             ]
         },
         {
-            title: tf('col_assets_title'),
-            type: 'assets',
-            assets: [
-                { name: tf('asset_lxr'), href: '/luxor' },
-                { name: tf('asset_lxro'), href: '/lux-origin' },
-                { name: tf('asset_xls'), href: '/excelsior' },
-                { name: tf('asset_usdx'), href: '/stablecoin' },
-            ],
-            ecosystemSubtitle: tf('col_ecosystem_subtitle'),
-            ecosystemLinks: [
+            title: tf('col_apps_title'),
+            links: [
                 { name: tf('eco_luxor_pay'), href: '/sterling-pay' },
                 { name: tf('eco_royalty'), href: '/coming-soon' },
                 { name: tf('eco_glasses'), href: '/intelligent-glasses' },
                 { name: tf('eco_rai'), href: 'https://www.byroosevelt.com/', target: '_blank' },
+            ]
+        },
+        {
+            title: tf('col_assets_title'),
+            links: [
+                { name: tf('asset_lxr'), href: '/luxor' },
+                { name: tf('asset_lxro'), href: '/lux-origin' },
+                { name: tf('asset_xls'), href: '/excelsior' },
+                { name: tf('asset_usdx'), href: '/stablecoin' },
             ],
         },
         {
@@ -79,7 +80,7 @@ export default function Footer() {
             ]
         },
         {
-            title: tl('f.onchain_title'),
+            title: tf('col_tools_title'),
             links: [
                 { name: "Solscan", href: 'https://solscan.io/token/LXRSE83i1qPHw84vxhnsdF99Mkrgm4hEUi5up4GGGdM', target: '_blank' },
                 { name: "Squads (Multisig)", href: 'https://solscan.io/account/DEAhLQAFp39AvE5eiU47CRfPCnbjW9AW9Yjov5qDDXtC', target: '_blank' },
