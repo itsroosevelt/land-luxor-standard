@@ -3,6 +3,7 @@ import { useTranslations } from 'next-intl';
 import { motion } from 'framer-motion';
 import { Link } from '@/i18n/routing';
 import { ConnectAppButton } from './ConnectAppButton';
+import { LXR } from '@/lib/token/lxr';
 
 export function CTASection() {
     const t = useTranslations('HomePage');
@@ -33,12 +34,34 @@ export function CTASection() {
                 </div>
 
                 <div className="mt-32 md:mt-48 flex justify-center">
-                    <div className="w-64 h-64 md:w-80 md:h-80 relative rounded-full overflow-hidden shadow-[0_0_60px_rgba(59,130,246,0.15)] group">
+                    <div className="w-72 h-72 md:w-96 md:h-96 relative rounded-full overflow-hidden shadow-[0_0_60px_rgba(212,175,55,0.25)]">
                         <img
                             src="/images/token-lxr.webp"
                             alt="Luxor Token"
-                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            className="w-full h-full object-cover"
                         />
+                        {/* Gold rim over the image's grey one, with the contract address engraved inside it */}
+                        <svg viewBox="0 0 1000 1000" className="absolute inset-0 w-full h-full" role="img" aria-label={`The utility token of the Luxor Intelligence ecosystem. LXR ${LXR.mint} 2025`}>
+                            <defs>
+                                <linearGradient id="lxr-gold" x1="0" y1="0" x2="1" y2="1">
+                                    <stop offset="0" stopColor="#f9e7a1" />
+                                    <stop offset="0.3" stopColor="#d4af37" />
+                                    <stop offset="0.55" stopColor="#8a6d1d" />
+                                    <stop offset="0.75" stopColor="#f3d77a" />
+                                    <stop offset="1" stopColor="#b8912a" />
+                                </linearGradient>
+                                <path id="lxr-rim" d="M500,946 a446,446 0 1,1 0.01,0" />
+                            </defs>
+                            <circle cx="500" cy="500" r="486" fill="none" stroke="#060606" strokeWidth="28" />
+                            <circle cx="500" cy="500" r="495" fill="none" stroke="url(#lxr-gold)" strokeWidth="9" />
+                            {/* Phrase and address in one line around the top; the year sits in the gap at the bottom */}
+                            <g className="font-sans" fill="#ffffff" fontSize="28" fontWeight="400" textAnchor="middle">
+                                <text letterSpacing="3">
+                                    <textPath href="#lxr-rim" startOffset="50%">{`THE UTILITY TOKEN OF THE LUXOR INTELLIGENCE ECOSYSTEM  \u2022  ${LXR.mint}`}</textPath>
+                                </text>
+                                <text x="500" y="956">2025</text>
+                            </g>
+                        </svg>
                     </div>
                 </div>
 
