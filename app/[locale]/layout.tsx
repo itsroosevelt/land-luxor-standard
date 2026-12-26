@@ -34,22 +34,21 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: t('title'),
     description: t('description'),
+    // No title or description here: each page's own are used when it is shared.
     openGraph: {
-      title: t('title'),
-      description: t('description'),
+      url: './',
+      siteName: 'Luxor Standard',
+      type: 'website',
+      images: [{ url: '/images/og.png', width: 1200, height: 630, alt: 'Luxor Standard (LXR)' }],
     },
     twitter: {
       card: 'summary_large_image',
-      title: t('title'),
-      description: t('description'),
+      images: ['/images/og.png'],
     },
     metadataBase: new URL('https://www.luxorstandard.com'),
+    // './' resolves to each page's own address. The language alternates are sent by the middleware (Link header).
     alternates: {
-      canonical: `/${locale}`,
-      languages: {
-        en: '/en',
-        es: '/es',
-      },
+      canonical: './',
     },
     robots: {
       index: true,

@@ -646,10 +646,10 @@
     },
     "Metadata": {
         "title": "Luxor Standard | $LXR",
-        "description": "Conectando usuarios, negocios del mundo real y tecnología web3. Descubre el ecosistema de Luxor Intelligence en Solana: Sterling POS, Royalty, gafas RSI, Token $LXR, Stablecoin $USDX, Roosevelt Super Intelligence (RSI) y Excelsior RWA ($XLS).",
+        "description": "LXR es el token de utilidad del ecosistema Luxor Intelligence en Solana: pagos y acceso para Roosevelt Super Intelligence, Royalty, Sterling y Krown. Parte de sus comisiones alimenta las reservas de los futuros protocolos USDX y XLS.",
         "luxorPay": {
             "title": "Sterling - Pagos cripto | Luxor Standard",
-            "description": "Sterling: pasarela de pagos cripto, POS y lanzador de tokens en Solana, con seguridad multisig. En desarrollozadas integradas en la red Solana."
+            "description": "Sterling: pasarela de pagos cripto, POS y lanzador de tokens en Solana, con seguridad multisig. En desarrollo."
         },
         "intelligentGlasses": {
             "title": "Gafas RSI - Superinteligencia que se lleva puesta | Luxor Standard",
@@ -669,7 +669,7 @@
         },
         "team": {
             "title": "Nuestro Equipo - Fundadores y Expertos | Luxor Standard",
-            "description": "Conoce al equipo visionario, desarrolladores y asesores que impulsan el ecosistema Luxor Intelligence y la tokenización RWA en Solana."
+            "description": "Conoce al equipo detrás del ecosistema Luxor Intelligence y del token LXR."
         },
         "roadmap": {
             "title": "Ruta de Trabajo y Visión | Luxor Standard",

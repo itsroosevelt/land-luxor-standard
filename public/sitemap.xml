@@ -1,192 +1,310 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://www.luxorstandard.com/en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es"/>
     <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.luxorstandard.com/en/integrations</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/coming-soon</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/community</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/excelsior</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/intelligent-glasses</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/lux-origin</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/airdrop</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.luxorstandard.com/en/luxor</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/sterling-pay</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/roadmap</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/stablecoin</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/team</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/terms</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/privacy</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/disclaimer</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/risks</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/en/transparency</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/luxor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/luxor"/>
     <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.luxorstandard.com/en/whitepaper</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/whitepaper"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/whitepaper"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/transparency</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/transparency"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/transparency"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/private-sale</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/private-sale"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/private-sale"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/airdrop</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/airdrop"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/airdrop"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/roadmap"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/community</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/community"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/team</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/team"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/team"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/careers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/careers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/careers"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/sterling-pay</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/sterling-pay"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/sterling-pay"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/intelligent-glasses</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/intelligent-glasses"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/intelligent-glasses"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/integrations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/integrations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/integrations"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/integrations/sterling-pay-pos</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/integrations/sterling-pay-pos"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/integrations/sterling-pay-pos"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/integrations/intelligent-glasses-v1</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/integrations/intelligent-glasses-v1"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/integrations/intelligent-glasses-v1"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/stablecoin</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/stablecoin"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/stablecoin"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/excelsior</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/excelsior"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/excelsior"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/lux-origin</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/lux-origin"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/lux-origin"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/risks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/risks"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/risks"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/terms"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/privacy"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/en/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/disclaimer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/disclaimer"/>
     <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.luxorstandard.com/es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es"/>
     <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.luxorstandard.com/es/integrations</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/coming-soon</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/community</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/excelsior</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/intelligent-glasses</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/lux-origin</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/airdrop</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.luxorstandard.com/es/luxor</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/sterling-pay</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/roadmap</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/stablecoin</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/team</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/terms</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/privacy</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/disclaimer</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/risks</loc>
-    <lastmod>2026-12-26</lastmod>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.luxorstandard.com/es/transparency</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/luxor"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/luxor"/>
     <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.luxorstandard.com/es/whitepaper</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/whitepaper"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/whitepaper"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/transparency</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/transparency"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/transparency"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/private-sale</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/private-sale"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/private-sale"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/airdrop</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/airdrop"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/airdrop"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/roadmap</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/roadmap"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/roadmap"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/community</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/community"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/community"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/team</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/team"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/team"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/careers</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/careers"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/careers"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/sterling-pay</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/sterling-pay"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/sterling-pay"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/intelligent-glasses</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/intelligent-glasses"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/intelligent-glasses"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/integrations</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/integrations"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/integrations"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/integrations/sterling-pay-pos</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/integrations/sterling-pay-pos"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/integrations/sterling-pay-pos"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/integrations/intelligent-glasses-v1</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/integrations/intelligent-glasses-v1"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/integrations/intelligent-glasses-v1"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/stablecoin</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/stablecoin"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/stablecoin"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/excelsior</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/excelsior"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/excelsior"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/lux-origin</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/lux-origin"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/lux-origin"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/risks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/risks"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/risks"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/terms"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/privacy"/>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.luxorstandard.com/es/disclaimer</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.luxorstandard.com/en/disclaimer"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://www.luxorstandard.com/es/disclaimer"/>
     <lastmod>2026-12-26</lastmod>
     <priority>0.8</priority>
   </url>
