@@ -31,9 +31,9 @@ const APPS: App[] = [
     { label: 'Royalty', icon: '/assets/icons/royalty-square.webp', soon: true },
     { label: 'Phantom', icon: '/assets/icons/wallets/phantom.svg', desktop: TOKEN_URL, mobile: PHANTOM_URL },
     { label: 'Fuse', icon: '/assets/icons/wallets/fuse.webp', soon: true },
-    { label: 'SquadsX', desktop: TOKEN_URL },
+    { label: 'SquadsX', icon: '/assets/icons/wallets/squadsx.webp', desktop: TOKEN_URL },
     // The Jupiter app claims jup.ag/tokens/*, so the same link opens it on a phone.
-    { label: 'Jupiter', desktop: TOKEN_URL, mobile: TOKEN_URL },
+    { label: 'Jupiter', icon: '/assets/icons/wallets/jupiter.webp', desktop: TOKEN_URL, mobile: TOKEN_URL },
     { label: 'Robinhood Wallet', icon: '/assets/icons/wallets/robinhood-wallet.webp', soon: true },
     { label: 'Robinhood', icon: '/assets/icons/wallets/robinhood.webp', soon: true },
     {
