@@ -6,6 +6,7 @@ import { routing } from '../../i18n/routing';
 
 import Navbar from '../../components/layout/Navbar';
 import Footer from '../../components/layout/Footer';
+import { HideOnConnect } from '../../components/layout/HideOnConnect';
 import { WalletContextProvider } from '../../components/providers/WalletContextProvider';
 import '../globals.css';
 import { Montserrat, Outfit } from 'next/font/google';
@@ -107,11 +108,11 @@ export default async function LocaleLayout({
       <body className={`${montserrat.variable} ${outfit.variable} ${montserrat.className} bg-black text-white min-h-screen flex flex-col font-sans`}>
         <WalletContextProvider>
           <NextIntlClientProvider messages={messages}>
-            <Navbar />
+            <HideOnConnect><Navbar /></HideOnConnect>
             <main className="flex-grow pt-16">
               {children}
             </main>
-            <Footer />
+            <HideOnConnect><Footer /></HideOnConnect>
             <CookieNotice />
           </NextIntlClientProvider>
         </WalletContextProvider>

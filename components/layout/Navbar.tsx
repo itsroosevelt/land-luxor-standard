@@ -1,10 +1,9 @@
 'use client';
 
 import React, { useState, useEffect, useRef } from 'react';
-import { Link } from '@/i18n/routing';
+import { Link, useRouter } from '@/i18n/routing';
 import { useTranslations, useLocale } from 'next-intl';
 import { useWallet } from '@solana/wallet-adapter-react';
-import { useWalletModal } from '@solana/wallet-adapter-react-ui';
 import {
     Menu, X, Send, BarChart2, Disc,
     ChevronDown, ShieldCheck, PieChart,
@@ -39,20 +38,12 @@ export default function Navbar() {
     const [activeMega, setActiveMega] = useState<string | null>(null);
     const timeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-    const { disconnect, connected, publicKey, wallet } = useWallet();
-    const { setVisible } = useWalletModal();
+    const { connected, publicKey } = useWallet();
+    const router = useRouter();
 
-    const handleConnectPhantom = async () => {
-        try {
-            if (connected) {
-                await disconnect();
-            } else {
-                // Abrimos el modal oficial de Solana que maneja errores y descargas automáticamente
-                setVisible(true);
-            }
-        } catch (err) {
-            console.error("Failed to connect:", err);
-        }
+    const handleConnect = () => {
+        setMobileMenuOpen(false);
+        router.push('/connect');
     };
 
     useEffect(() => {
@@ -298,7 +289,7 @@ export default function Navbar() {
                                     </Link>
 
                                     <button
-                                        onClick={handleConnectPhantom}
+                                        onClick={handleConnect}
                                         className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-blue-800 rounded-xl h-9 px-4 hover:brightness-110 transition-all text-white text-xs font-sans font-medium shadow-md shadow-blue-800/20"
                                     >
                                         <Wallet size={14} />
@@ -552,7 +543,7 @@ export default function Navbar() {
                                         initial={{ opacity: 0, scale: 0.95 }}
                                         animate={{ opacity: 1, scale: 1 }}
                                         transition={{ delay: 0.3 }}
-                                        onClick={handleConnectPhantom}
+                                        onClick={handleConnect}
                                         className="w-full bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-xl h-16 flex items-center justify-center gap-2 font-semibold text-lg active:scale-95 transition-all shadow-2xl shadow-blue-800/20"
                                     >
                                         <Wallet size={20} />
