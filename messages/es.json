@@ -511,60 +511,10 @@
                 }
             ]
         },
-        "instructions": {
-            "title": "Cómo funcionó la participación",
-            "subtitle": "La venta privada (15 de mayo – 31 de octubre de 2026) siguió estos pasos. Está cerrada y no se aceptan nuevas solicitudes; este resumen queda como referencia para los participantes.",
-            "steps": [
-                {
-                    "step": "Paso 1",
-                    "title": "Inicie su Solicitud",
-                    "desc": "Haga clic en el botón <button>Participar Ahora</button>. Esto abrirá automáticamente una ventana de correo electrónico pre-redactada dirigida a nuestro equipo de atención."
-                },
-                {
-                    "step": "Paso 2",
-                    "title": "Complete la Información Básica",
-                    "desc": "Deberá completar los siguientes campos en el correo:",
-                    "fields": [
-                        "Monto (USDC/SOL)",
-                        "País de Residencia",
-                        "DNI o Pasaporte",
-                        "Billetera (Wallet)",
-                        "Prueba de Identidad (KYC)"
-                    ]
-                },
-                {
-                    "step": "Paso 3",
-                    "title": "Verificación y Contacto",
-                    "desc": "Una vez enviado el correo, nuestro equipo revisará su perfil. Nos pondremos en contacto con usted en un plazo de <hours>48 horas</hours> para coordinar los detalles finales."
-                },
-                {
-                    "step": "Paso 4",
-                    "title": "Seguridad y Depósito",
-                    "desc": "Seguiremos un protocolo estricto: primero una <test>transacción de prueba</test> para verificar su billetera, y luego el depósito a nuestra tesorería Multisig."
-                },
-                {
-                    "step": "Paso 5",
-                    "title": "Contrato de Distribución",
-                    "desc": "Creamos un contrato de emisión en <streamflow>Streamflow</streamflow>. Podrá reclamar sus tokens de forma transparente según el cronograma acordado."
-                }
-            ],
-            "details": {
-                "title": "Detalles Importantes",
-                "validity": "Vigencia: 15 de mayo – 31 de octubre de 2026 (cerrada).",
-                "launch": "Lanzamiento: El contrato se activa el 02 de enero de 2027.",
-                "support": "Soporte: Si tiene preguntas o dudas, puede resolverlas por medio del correo electrónico de contacto."
-            },
-            "quote": "Queremos asegurarnos de colaborar con participantes alineados a largo plazo.",
-            "cta_details": "Detalles Técnicos"
-        },
         "faq": {
             "title": "Preguntas Frecuentes",
             "subtitle": "Respuestas rápidas sobre seguridad, cumplimiento y procesos.",
             "items": [
-                {
-                    "q": "¿Cómo aplico para la venta privada?",
-                    "a": "El proceso inicia con una solicitud vía correo electrónico. Tras la verificación de perfil (KYC), recibirás las instrucciones finales para asegurar tu posición y realizar el depósito en nuestra tesorería Multisig."
-                },
                 {
                     "q": "¿Cuándo recibiré mis primeros tokens?",
                     "a": "No existe un TGE único; el desbloqueo es mensual. A partir del 02 de enero de 2027, podrás reclamar tus tokens en Streamflow de forma transparente, siguiendo el cronograma de liberación elegido en tu plan."

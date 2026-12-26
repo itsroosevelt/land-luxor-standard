@@ -33,6 +33,7 @@ export default function Footer() {
             links: [
                 { name: t('team'), href: '/team' },
                 { name: t('roadmap'), href: '/roadmap' },
+                { name: 'Whitepaper', href: '/whitepaper' },
                 { name: tl('f.token_sheet'), href: '/luxor' },
                 { name: t('community'), href: '/community' },
                 { name: tl('f.airdrop'), href: '/airdrop' },
@@ -44,6 +45,7 @@ export default function Footer() {
             links: [
                 { name: tf('eco_luxor_pay'), href: '/sterling-pay' },
                 { name: tf('eco_royalty'), href: '/coming-soon' },
+                { name: 'Krown', href: '/coming-soon' },
                 { name: tf('eco_glasses'), href: '/intelligent-glasses' },
                 { name: tf('eco_rai'), href: 'https://www.byroosevelt.com/', target: '_blank' },
             ]

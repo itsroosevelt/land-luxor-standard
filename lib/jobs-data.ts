@@ -1029,7 +1029,7 @@ export const JOBS_DATA: Job[] = [
             title: "Compliance Officer (KYC / AML Specialist)",
             compensation: COMPENSATION_EN,
             about: ABOUT_LUXOR_EN,
-            role: "You will design and implement Know Your Customer (KYC) and Anti-Money Laundering (AML) processes for users purchasing our tokens in pre-sales or using our B2B payment gateway services.\n\n" + PAY_NOTE_EN,
+            role: "You will design and implement Know Your Customer (KYC) and Anti-Money Laundering (AML) processes for users of Royalty and of our B2B payment gateway.\n\n" + PAY_NOTE_EN,
             own: [
                 "Establish and audit KYC onboarding verification procedures",
                 "Monitor transaction patterns and ensure compliance with AML directives",

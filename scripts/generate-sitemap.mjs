@@ -23,7 +23,8 @@ const staticSections = [
     '/privacy',
     '/disclaimer',
     '/risks',
-    '/transparency'
+    '/transparency',
+    '/whitepaper'
 ];
 
 async function generate() {

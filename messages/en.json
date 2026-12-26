@@ -511,60 +511,10 @@
                 }
             ]
         },
-        "instructions": {
-            "title": "How participation worked",
-            "subtitle": "The private sale (May 15 – October 31, 2026) followed these steps. It is closed and no new applications are accepted; this summary remains as a reference for participants.",
-            "steps": [
-                {
-                    "step": "Step 1",
-                    "title": "Start Your Application",
-                    "desc": "Click the <button>Participate Now</button> button. This will automatically open a pre-drafted email addressed to our support team."
-                },
-                {
-                    "step": "Step 2",
-                    "title": "Complete Basic Information",
-                    "desc": "You will need to complete the following fields in the email:",
-                    "fields": [
-                        "Amount (USDC/SOL)",
-                        "Country of Residence",
-                        "ID or Passport",
-                        "Wallet",
-                        "Proof of Identity (KYC)"
-                    ]
-                },
-                {
-                    "step": "Step 3",
-                    "title": "Verification and Contact",
-                    "desc": "Once the email is sent, our team will review your profile. We will contact you within <hours>48 hours</hours> to coordinate final details."
-                },
-                {
-                    "step": "Step 4",
-                    "title": "Security and Deposit",
-                    "desc": "We will follow a strict protocol: first a <test>test transaction</test> to verify your wallet, and then the deposit to our Multisig treasury."
-                },
-                {
-                    "step": "Step 5",
-                    "title": "Distribution Contract",
-                    "desc": "We create an emission contract on <streamflow>Streamflow</streamflow>. You will be able to claim your tokens transparently according to the agreed schedule."
-                }
-            ],
-            "details": {
-                "title": "Important Details",
-                "validity": "Validity: May 15 – October 31, 2026 (closed).",
-                "launch": "Launch: The contract activates on January 2, 2027.",
-                "support": "Support: If you have questions or doubts, you can resolve them through the contact email."
-            },
-            "quote": "We want to ensure we collaborate with long-term aligned participants.",
-            "cta_details": "Technical Details"
-        },
         "faq": {
             "title": "Frequently Asked Questions",
             "subtitle": "Quick answers regarding security, compliance, and processes.",
             "items": [
-                {
-                    "q": "How do I apply for the private sale?",
-                    "a": "The process begins with an application via email. Following profile verification (KYC), you will receive final instructions to secure your position and make the deposit into our Multisig treasury."
-                },
                 {
                     "q": "When will I receive my first tokens?",
                     "a": "There is no single TGE; unlocking is monthly. Starting January 2, 2027, you can transparently claim your tokens on Streamflow, following the release schedule chosen in your plan."

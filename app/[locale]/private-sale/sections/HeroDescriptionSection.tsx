@@ -26,8 +26,8 @@ export function HeroDescriptionSection() {
                     </p>
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
                         <SaleClosedBadge />
-                        <a href="#detalles" className="w-full sm:w-auto px-16 py-2 bg-black hover:bg-white/5 border border-white/20 text-white rounded-full font-normal transition-all flex items-center justify-center text-sm">
-                            {t('description.cta_whitepaper')}
+                        <a href="/whitepaper" className="w-full sm:w-auto px-16 py-2 bg-black hover:bg-white/5 border border-white/20 text-white rounded-full font-normal transition-all flex items-center justify-center text-sm">
+                            Whitepaper
                         </a>
                     </div>
                 </motion.div>

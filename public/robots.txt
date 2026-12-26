@@ -5,7 +5,7 @@ Disallow: /api/
 Disallow: /admin/
 
 # Host
-Host: https://byluxor.com
+Host: https://www.luxorstandard.com
 
 # Sitemaps
-Sitemap: https://byluxor.com/sitemap.xml
+Sitemap: https://www.luxorstandard.com/sitemap.xml

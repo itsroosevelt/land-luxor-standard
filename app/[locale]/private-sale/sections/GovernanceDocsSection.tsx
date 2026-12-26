@@ -40,7 +40,7 @@ export function GovernanceDocsSection() {
                         </p>
                         <div className="flex flex-wrap gap-3">
                             <a 
-                                href="/luxor" 
+                                href="/whitepaper" 
                                 className="px-6 py-2.5 rounded-full bg-white/5 border border-white/10 text-white hover:bg-white/10 transition-all text-[11px] uppercase tracking-wider font-medium"
                             >
                                 {t('technical.whitepaper')}
