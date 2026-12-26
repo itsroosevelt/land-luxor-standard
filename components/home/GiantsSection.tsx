@@ -6,7 +6,7 @@ import { PlaylistSection } from './PlaylistSection';
 export function GiantsSection() {
     const t = useTranslations('HomePage');
     return (
-        <section className="py-32 md:py-48 px-6 md:px-12 bg-black border-t border-white/5 relative">
+        <section className="py-16 md:py-24 lg:py-48 px-6 md:px-12 bg-black border-t border-white/5 relative">
             <motion.div 
                 initial={{ opacity: 0, scale: 0.85, y: 40 }}
                 whileInView={{ opacity: 1, scale: 1, y: 0 }}

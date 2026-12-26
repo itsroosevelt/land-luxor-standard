@@ -36,7 +36,7 @@ export default async function HomePage() {
   };
 
   return (
-    <div className="-mt-16 flex flex-col gap-24 md:gap-48 min-h-screen bg-black overflow-hidden font-sans">
+    <div className="-mt-16 flex flex-col gap-8 md:gap-16 lg:gap-48 min-h-screen bg-black overflow-hidden font-sans">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(orgSchema) }}

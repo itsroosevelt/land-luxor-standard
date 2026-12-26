@@ -68,7 +68,7 @@ export function ShowcaseSection() {
     const prevSlide = () => setActiveIdx((prev) => (prev - 1 + items.length) % items.length);
 
     return (
-        <section className="py-32 md:py-48 px-6 md:px-12 bg-black overflow-hidden">
+        <section className="py-16 md:py-24 lg:py-48 px-6 md:px-12 bg-black overflow-hidden">
             <div className="max-w-[1600px] mx-auto">
                 {/* Header Grid */}
                 <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 mb-16 md:mb-32 items-start">

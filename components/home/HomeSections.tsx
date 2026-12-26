@@ -28,7 +28,7 @@ export function EcosystemSection() {
     const lang = useLang();
     const L = (en: string, es: string) => (lang === 'es' ? es : en);
     return (
-        <section className="py-32 md:py-40 bg-black">
+        <section className="py-16 md:py-24 lg:py-40 bg-black">
             <motion.div {...reveal} className="w-full text-center">
                 <h2 className="text-4xl md:text-6xl font-medium text-white tracking-tight leading-[1.1] px-6">{L('One ecosystem, built to grow', 'Un ecosistema creado para crecer')}</h2>
                 <p className="mt-6 text-lg md:text-xl leading-relaxed text-white max-w-2xl mx-auto px-6">
@@ -142,7 +142,7 @@ export function FutureSection() {
         { name: 'Stablecoin', sym: 'USDX', href: '/stablecoin', d: L('Planned stablecoin. Its reserve receives 30% of fees.', 'Stablecoin prevista. Su reserva recibe el 30% de las comisiones.') },
     ];
     return (
-        <section className="py-32 md:py-40 px-6 bg-black">
+        <section className="py-16 md:py-24 lg:py-40 px-6 bg-black">
             <motion.div {...reveal} className="max-w-6xl mx-auto">
                 <div className="text-center max-w-3xl mx-auto mb-20">
                     <span className={EYEBROW}>{L('What comes next', 'Lo que viene')}</span>

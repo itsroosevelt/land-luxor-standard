@@ -8,7 +8,7 @@ import { LXR } from '@/lib/token/lxr';
 export function CTASection() {
     const t = useTranslations('HomePage');
     return (
-        <section className="py-32 md:py-48 px-4 md:px-8 relative overflow-hidden bg-black">
+        <section className="py-16 md:py-24 lg:py-48 px-4 md:px-8 relative overflow-hidden bg-black">
             <motion.div 
                 initial={{ opacity: 0, scale: 0.85, y: 40 }}
                 whileInView={{ opacity: 1, scale: 1, y: 0 }}
@@ -33,8 +33,8 @@ export function CTASection() {
                     </Link>
                 </div>
 
-                <div className="mt-32 md:mt-48 flex justify-center">
-                    <div className="w-72 h-72 md:w-96 md:h-96 relative rounded-full overflow-hidden shadow-[0_0_60px_rgba(212,175,55,0.25)]">
+                <div className="mt-16 md:mt-24 lg:mt-48 flex justify-center">
+                    <div className="w-[min(92vw,24rem)] aspect-square shrink-0 relative rounded-full overflow-hidden shadow-[0_0_60px_rgba(212,175,55,0.25)]">
                         <img
                             src="/images/token-lxr.webp"
                             alt="Luxor Token"
@@ -65,7 +65,7 @@ export function CTASection() {
                     </div>
                 </div>
 
-                <div className="mt-24 md:mt-32 flex justify-center">
+                <div className="mt-12 lg:mt-32 flex justify-center">
                     <ConnectAppButton inline />
                 </div>
             </motion.div>

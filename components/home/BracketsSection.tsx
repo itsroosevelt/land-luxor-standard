@@ -216,7 +216,7 @@ export function BracketsSection() {
     return (
         <section
             ref={sectionRef}
-            className="py-32 md:py-48 px-6 md:px-16 bg-black relative overflow-hidden min-h-[600px] flex items-center"
+            className="py-16 md:py-24 lg:py-48 px-6 md:px-16 bg-black relative overflow-hidden min-h-[600px] flex items-center"
             onMouseLeave={() => {
                 setHoveredSide(null);
                 setCenterPos(null);

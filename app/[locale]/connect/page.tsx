@@ -4,7 +4,7 @@ import { ConnectClient } from './ConnectClient';
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
     const { locale } = await params;
     return {
-        title: locale === 'es' ? 'Conectar wallet | Luxor' : 'Connect wallet | Luxor',
+        title: locale === 'es' ? 'Consigue LXR | Luxor' : 'Get LXR | Luxor',
         robots: { index: false, follow: false },
     };
 }

@@ -31,7 +31,7 @@ export function TrustSection() {
     const c = COPY[locale === 'es' ? 'es' : 'en'];
 
     return (
-        <section className="relative w-full bg-black px-6 py-32 md:py-40">
+        <section className="relative w-full bg-black px-6 py-16 md:py-24 lg:py-40">
             <div className="max-w-6xl mx-auto">
                 <p className="text-sm md:text-base font-semibold uppercase tracking-[0.2em] text-white/60 mb-5 text-center">{c.eyebrow}</p>
                 <h2 className="text-4xl md:text-6xl font-medium tracking-tight text-white text-center mb-20 leading-[1.1]">{c.title}</h2>

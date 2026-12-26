@@ -3,7 +3,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useRouter } from '@/i18n/routing';
 import { useTranslations, useLocale } from 'next-intl';
-import { useWallet } from '@solana/wallet-adapter-react';
 import {
     Menu, X, Send, BarChart2, Disc,
     ChevronDown, ShieldCheck, PieChart,
@@ -38,7 +37,6 @@ export default function Navbar() {
     const [activeMega, setActiveMega] = useState<string | null>(null);
     const timeoutRef = useRef<NodeJS.Timeout | null>(null);
 
-    const { connected, publicKey } = useWallet();
     const router = useRouter();
 
     const handleConnect = () => {
@@ -293,7 +291,7 @@ export default function Navbar() {
                                         className="flex items-center gap-2 bg-gradient-to-r from-blue-600 to-blue-800 rounded-xl h-9 px-4 hover:brightness-110 transition-all text-white text-xs font-sans font-medium shadow-md shadow-blue-800/20"
                                     >
                                         <Wallet size={14} />
-                                        <span className={`${inter.className} text-white`}>{connected ? (publicKey ? `${publicKey.toBase58().slice(0, 4)}...${publicKey.toBase58().slice(-4)}` : 'CONNECTED') : 'CONNECT APP'}</span>
+                                        <span className={`${inter.className} text-white`}>CONNECT APP</span>
                                     </button>
 
                                 </div>
@@ -547,7 +545,7 @@ export default function Navbar() {
                                         className="w-full bg-gradient-to-r from-blue-600 to-blue-800 text-white rounded-xl h-16 flex items-center justify-center gap-2 font-semibold text-lg active:scale-95 transition-all shadow-2xl shadow-blue-800/20"
                                     >
                                         <Wallet size={20} />
-                                        <span className={`${inter.className} text-white`}>{connected ? (publicKey ? `${publicKey.toBase58().slice(0, 4)}...${publicKey.toBase58().slice(-4)}` : 'CONNECTED') : 'CONNECT APP'}</span>
+                                        <span className={`${inter.className} text-white`}>CONNECT APP</span>
                                     </motion.button>
 
                                     <div onClick={() => setMobileMenuOpen(false)}>
